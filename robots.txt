@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mzrteknomuda-code.github.io/piksel-pop/sitemap.xml
+Sitemap: https://mzrteknomuda-code.github.io/sitemap.xml
