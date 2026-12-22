@@ -1,0 +1,6 @@
+# ads.txt — Piksel Pop
+# Baris di bawah memakai publisher ID AdSense (pub-..., tanpa awalan "ca-").
+# Jangan ubah ID sertifikasi Google f08c47fec0942fa0.
+# Berkas ini harus bisa diakses di https://domainmu.com/ads.txt
+
+google.com, pub-5758876849908095, DIRECT, f08c47fec0942fa0

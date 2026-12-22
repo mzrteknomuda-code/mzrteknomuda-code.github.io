@@ -1,0 +1,11 @@
+{
+  "sellers": [
+    {
+      "seller_id": "pub-5758876849908095",
+      "seller_type": "PUBLISHER",
+      "name": "Piksel Pop",
+      "domain": "piksel-pop.netlify.app",
+      "is_confidential": 0
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+/* Data artikel Piksel Pop.
+   Semua konten ditulis sebagai HTML agar bisa dirender di post.html.
+   Tambah artikel baru cukup tambah objek di array ini. */
+const ARTICLES = [
+  {
+    id: "grid-vs-flexbox",
+    title: "Grid atau Flexbox? Cara Cepat Memilih Layout",
+    excerpt: "Dua alat andalan CSS ini sering bikin bingung. Ada satu pertanyaan sederhana yang langsung menentukan pilihanmu.",
+    category: "Desain",
+    emoji: "📐",
+    colors: ["#7C5CFF", "#57C7FF"],
+    date: "2026-12-10",
+    readTime: 6,
+    author: "Rani",
+    tags: ["CSS", "Layout", "Dasar"],
+    content: `<p>Hampir setiap orang yang belajar CSS pernah bertanya: pakai Grid atau Flexbox? Jawaban singkatnya: <strong>dua-duanya, tergantung bentuk layout-nya.</strong> Tapi biar nggak bolak-balik ganti kode, ada satu pertanyaan yang bisa langsung memandu keputusanmu.</p>
+      <h2>Pertanyaannya: kamu mengatur baris atau mengatur dua sisi?</h2>
+      <p>Kalau kamu berpikir dalam dua dimensi — baris <em>dan</em> kolom sekaligus — pakai Grid. Kalau kamu cuma perlu menyusun elemen dalam satu garis, entah horizontal atau vertikal, Flexbox lebih ringan dan lebih luwes.</p>
+      <ul>
+        <li><strong>Grid:</strong> dashboard, galeri kartu, layout halaman dengan sidebar.</li>
+        <li><strong>Flexbox:</strong> navbar, deretan tombol, kartu dengan isi yang harus rata, footer.</li>
+      </ul>
+      <h2>Contoh: galeri kartu</h2>
+      <p>Untuk daftar artikel seperti di blog ini, Grid juara karena kita ingin kolom yang otomatis menyesuaikan lebar layar:</p>
+      <pre><code>.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+  gap: 26px;
+}</code></pre>
+      <p>Dua baris itu sudah cukup untuk membuat layout responsif tanpa satu pun media query. Coba bayangkan menulisnya dengan Flexbox — kamu butuh <code>flex-wrap</code>, <code>flex-basis</code>, dan masih harus menambal tinggi kartu yang berbeda.</p>
+      <h2>Contoh: isi kartu</h2>
+      <p>Di dalam kartu, kita justru butuh Flexbox supaya judul, deskripsi, dan metadata tersusun rapi dan bagian bawah kartu tetap rata:</p>
+      <pre><code>.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.card-meta { margin-top: auto; }</code></pre>
+      <blockquote>Aturan praktis: Grid untuk kerangka, Flexbox untuk isi. Keduanya dirancang untuk saling melengkapi, bukan bersaing.</blockquote>
+      <h2>Satu jebakan yang sering terjadi</h2>
+      <p>Jangan memaksa Grid untuk sesuatu yang isinya satu dimensi. Kamu akan menulis <code>grid-template-rows</code> yang rumit padahal <code>display: flex; align-items: center</code> sudah selesai. Sebaliknya, jangan memakai Flexbox untuk layout halaman penuh — kamu akan berakhir dengan <code>flex-basis</code> ajaib dan persentase yang rapuh.</p>
+      <p>Kalau masih ragu: buka DevTools, coba Grid dulu. Kalau terasa maksa, turunkan ke Flexbox. Semakin sering dipakai, semakin cepat instingmu bekerja.</p>`
+  },
+
+  {
+    id: "dark-mode-enak",
+    title: "Dark Mode yang Enak Dilihat, Bukan Sekadar Hitam",
+    excerpt: "Membalik warna jadi hitam-putih gampang. Bikin dark mode yang nyaman dipakai berjam-jam butuh beberapa trik kecil.",
+    category: "Desain",
+    emoji: "🌙",
+    colors: ["#221B33", "#7C5CFF"],
+    date: "2026-12-04",
+    readTime: 5,
+    author: "Rani",
+    tags: ["CSS", "Warna", "UI"],
+    content: `<p>Dark mode yang buruk terasa seperti menatap lampu neon di ruangan gelap: kontrasnya menusuk, teksnya bergetar, mata cepat lelah. Yang baik justru terasa tenang — seperti kertas abu-abu hangat, bukan layar mati.</p>
+      <h2>Jangan pakai hitam pekat</h2>
+      <p>Latar <code>#000000</code> membuat tepi teks terlihat kasar dan bayangan mustahil dibedakan. Mulailah dari abu-abu gelap dengan sedikit warna, misalnya <code>#171327</code>. Untuk permukaan kartu, naikkan satu tingkat: <code>#241E3A</code>. Perbedaan tipis ini yang menciptakan kedalaman.</p>
+      <pre><code>:root { --bg: #171327; --surface: #241E3A; }
+[data-theme="dark"] { --ink: #F6F1FF; --ink-soft: #B9B1D6; }</code></pre>
+      <h2>Turunkan kontras teks</h2>
+      <p>Teks putih murni di atas latar gelap terasa menyilaukan. Putih tulang seperti <code>#F6F1FF</code> lebih ramah, sementara teks sekunder cukup di kisaran <code>#B9B1D6</code>. Rasio kontras tetap di atas 4.5:1, jadi aksesibilitas aman.</p>
+      <h2>Warna aksen perlu disesuaikan</h2>
+      <p>Warna yang cerah di mode terang sering terlalu terang di mode gelap. Solusinya bukan mengganti palet, cukup menurunkan kecerahan atau menaikkan sedikit lightness-nya agar tetap terbaca:</p>
+      <ul>
+        <li>Gunakan warna aksen yang <em>lebih lembut</em>, bukan lebih menyala.</li>
+        <li>Hindari bayangan hitam — pakai bayangan yang lebih gelap dari latar, atau ganti dengan border tipis.</li>
+        <li>Turunkan saturasi gambar dan ilustrasi besar agar tidak jadi titik paling terang.</li>
+      </ul>
+      <h2>Simpan pilihan pengguna</h2>
+      <p>Hormati preferensi sistem lewat <code>prefers-color-scheme</code>, tapi tetap sediakan tombol manual. Simpan pilihan di <code>localStorage</code>, dan baca sebelum halaman dirender supaya tidak ada kedipan putih.</p>
+      <blockquote>Dark mode yang bagus tidak terasa seperti tema alternatif. Ia terasa seperti desain yang memang dirancang dari awal.</blockquote>
+      <p>Uji di ruangan gelap, dengan kecerahan layar rendah. Kalau matamu masih nyaman setelah dua puluh menit, berarti kamu sudah di jalur yang benar.</p>`
+  },
+
+  {
+    id: "async-await-pusing",
+    title: "Memahami async/await Tanpa Pusing",
+    excerpt: "Kenapa kode JavaScript kadang jalan tidak berurutan? Satu analogi sederhana soal antrean kopi bisa menjelaskannya.",
+    category: "Kode",
+    emoji: "⚡",
+    colors: ["#FFD93D", "#FF6B6B"],
+    date: "2026-11-26",
+    readTime: 7,
+    author: "Bagas",
+    tags: ["JavaScript", "Async"],
+    content: `<p>Bayangkan kamu memesan kopi. Kasir menerima pesananmu, lalu bilang, "Tunggu di sebelah." Kamu tidak menghalangi antrean — orang berikutnya tetap dilayani. Itulah inti dari kode asynchronous: pekerjaan yang butuh waktu tidak memblokir pekerjaan lain.</p>
+      <h2>Kenapa perlu async?</h2>
+      <p>Mengambil data dari server bisa memakan ratusan milidetik. Kalau JavaScript menunggu di tempat, seluruh halaman membeku: tombol tidak merespons, animasi berhenti. <code>async/await</code> membuat penantian itu terasa alami tanpa membekukan halaman.</p>
+      <pre><code>async function ambilArtikel() {
+  const res = await fetch("/api/artikel");
+  const data = await res.json();
+  return data;
+}</code></pre>
+      <p>Tanda <code>async</code> mengubah fungsi menjadi mesin yang selalu mengembalikan Promise. Kata <code>await</code> berarti: tunggu di sini, tapi izinkan hal lain berjalan selama menunggu.</p>
+      <h2>Tiga kesalahan yang paling sering</h2>
+      <ul>
+        <li><strong>Lupa menangani error.</strong> <code>fetch</code> tidak melempar error untuk status 404. Periksa <code>res.ok</code> secara manual.</li>
+        <li><strong>Await di dalam loop.</strong> Kalau urutannya tidak penting, pakai <code>Promise.all</code> agar berjalan paralel.</li>
+        <li><strong>Lupa bahwa fungsi async tetap mengembalikan Promise.</strong> Memanggilnya tanpa <code>await</code> berarti kamu hanya memegang janji, bukan hasilnya.</li>
+      </ul>
+      <h2>Versi yang lebih aman</h2>
+      <pre><code>async function ambilArtikel() {
+  try {
+    const res = await fetch("/api/artikel");
+    if (!res.ok) throw new Error("Gagal: " + res.status);
+    return await res.json();
+  } catch (err) {
+    console.error(err);
+    return [];
+  }
+}</code></pre>
+      <blockquote>Aturan sederhana: await hanya kalau langkah berikutnya benar-benar membutuhkan hasil langkah sebelumnya.</blockquote>
+      <p>Kalau kamu bisa menjelaskan kode ini ke teman tanpa menyebut kata "event loop", berarti pemahamanmu sudah cukup untuk mulai membangun sesuatu yang nyata.</p>`
+  },
+
+  {
+    id: "deep-work-notifikasi",
+    title: "Deep Work di Era Notifikasi: 4 Aturan Sederhana",
+    excerpt: "Fokus bukan soal disiplin baja. Fokus adalah soal mengurangi jumlah hal yang bisa mengganggumu.",
+    category: "Produktivitas",
+    emoji: "🧠",
+    colors: ["#4ECDC4", "#57C7FF"],
+    date: "2026-11-18",
+    readTime: 5,
+    author: "Sinta",
+    tags: ["Fokus", "Kebiasaan"],
+    content: `<p>Rata-rata orang membuka ponsel puluhan kali sehari tanpa sadar. Setiap kali itu terjadi, dibutuhkan sekitar dua puluh menit untuk kembali ke kedalaman berpikir sebelumnya. Kalau dihitung, waktu fokus kita habis bukan karena malas, tapi karena terpotong-potong.</p>
+      <h2>1. Tentukan satu blok, bukan satu hari</h2>
+      <p>Jangan bercita-cita "fokus seharian". Pilih satu blok 90 menit, letakkan di jam ketika energimu paling tinggi. Sisanya boleh berantakan — yang penting blok itu utuh.</p>
+      <h2>2. Buat gangguan jadi mahal</h2>
+      <p>Notifikasi yang muncul adalah gangguan murah: satu ketukan, langsung terbuka. Buat jadi mahal dengan memindahkan aplikasi ke folder kedua, mematikan badge, dan menaruh ponsel di ruangan lain saat blok fokus berjalan.</p>
+      <ul>
+        <li>Matikan notifikasi non-manusia selama blok fokus.</li>
+        <li>Tutup semua tab yang tidak berhubungan.</li>
+        <li>Siapkan air dan cemilan sebelum mulai, supaya tidak ada alasan berdiri.</li>
+      </ul>
+      <h2>3. Tulis "definisi selesai" dulu</h2>
+      <p>Kalau tujuanmu kabur, otak akan mencari pelarian. Sebelum mulai, tulis satu kalimat: "Blok ini selesai kalau bagian harga sudah bisa diklik." Kejelasan kecil ini mengubah 90 menit yang hampa menjadi kemajuan nyata.</p>
+      <h2>4. Akhiri dengan catatan</h2>
+      <p>Lima menit terakhir, tulis apa yang selesai dan langkah berikutnya. Ini memindahkan beban mengingat dari kepalamu ke kertas, dan membuat sesi berikutnya bisa langsung dimulai tanpa pemanasan panjang.</p>
+      <blockquote>Fokus bukan bakat. Fokus adalah hasil dari lingkungan yang kamu rancang dengan sengaja.</blockquote>
+      <p>Mulai dari satu blok per hari selama seminggu. Kalau berhasil, tambah jadi dua. Jangan sebaliknya.</p>`
+  },
+
+  {
+    id: "aksesibilitas-dasar",
+    title: "Website Ramah Semua Orang: Aksesibilitas dari Nol",
+    excerpt: "Aksesibilitas bukan fitur tambahan di akhir proyek. Lima kebiasaan ini bisa kamu terapkan sejak baris kode pertama.",
+    category: "Kode",
+    emoji: "♿",
+    colors: ["#FF7BA9", "#FFD93D"],
+    date: "2026-11-09",
+    readTime: 6,
+    author: "Bagas",
+    tags: ["HTML", "Aksesibilitas"],
+    content: `<p>Sekitar satu dari enam orang hidup dengan disabilitas. Artinya, website yang tidak aksesibel bukan cuma soal kepatuhan — ia benar-benar menutup pintu bagi banyak orang. Kabar baiknya: perbaikan terbesarnya justru sederhana.</p>
+      <h2>Mulai dari HTML yang benar</h2>
+      <p>Banyak masalah aksesibilitas hilang begitu kita berhenti memakai <code>div</code> untuk segalanya. Tombol pakai <code>button</code>, navigasi pakai <code>nav</code>, judul pakai <code>h1</code> sampai <code>h6</code> secara berurutan. Browser dan pembaca layar sudah tahu cara memperlakukannya.</p>
+      <pre><code>&lt;button class="chip" aria-pressed="true"&gt;Desain&lt;/button&gt;
+&lt;nav aria-label="Navigasi utama"&gt;...&lt;/nav&gt;</code></pre>
+      <h2>Kontras itu wajib, bukan selera</h2>
+      <p>Teks biasa butuh rasio kontras minimal 4.5:1 terhadap latarnya. Abu-abu tipis di atas putih terlihat elegan di Figma, tapi menyiksa di layar HP yang terkena matahari. Cek dengan alat kontras sebelum memilih warna final.</p>
+      <h2>Jangan hapus outline fokus</h2>
+      <p>Saat pengguna menekan Tab, mereka harus melihat di mana fokus berada. Kalau outline bawaan jelek, ganti — jangan dihapus. Gaya putus-putus seperti di blog ini juga sah, selama terlihat jelas.</p>
+      <ul>
+        <li>Pastikan semua elemen interaktif bisa dicapai dengan keyboard.</li>
+        <li>Beri <code>alt</code> bermakna untuk gambar penting, dan <code>alt=""</code> untuk dekorasi.</li>
+        <li>Gunakan <code>aria-label</code> untuk tombol yang isinya cuma ikon.</li>
+        <li>Hormati <code>prefers-reduced-motion</code> untuk animasi.</li>
+      </ul>
+      <h2>Uji dengan cara yang jujur</h2>
+      <p>Coba navigasikan halamanmu hanya dengan keyboard selama lima menit. Tutup mata dan nyalakan pembaca layar selama dua menit. Pengalaman itu mengajarkan lebih banyak daripada daftar periksa mana pun.</p>
+      <blockquote>Aksesibilitas yang baik hampir selalu berakhir jadi desain yang lebih baik untuk semua orang.</blockquote>
+      <p>Kamu tidak perlu memperbaiki semuanya sekaligus. Pilih satu kebiasaan minggu ini, lalu tambah satu lagi minggu depan.</p>`
+  },
+
+  {
+    id: "foto-makanan-hp",
+    title: "Foto Makanan Pakai HP: 5 Trik Cahaya yang Bikin Lapar",
+    excerpt: "Kamera HP sudah lebih dari cukup. Yang membedakan foto biasa dan foto menggoda biasanya cuma arah cahaya.",
+    category: "Kreatif",
+    emoji: "📸",
+    colors: ["#FF9F45", "#FF6B6B"],
+    date: "2026-10-30",
+    readTime: 4,
+    author: "Sinta",
+    tags: ["Fotografi", "HP"],
+    content: `<p>Kamu tidak butuh kamera mahal untuk membuat makanan terlihat lezat. Kamu butuh satu jendela, satu meja, dan kesabaran untuk tidak langsung menyantapnya.</p>
+      <h2>1. Dekatkan ke jendela, jangan ke lampu</h2>
+      <p>Cahaya jendela di pagi atau sore hari lembut dan berarah. Lampu ruangan di atas meja justru membuat bayangan tajam dan warna pucat. Letakkan piring di samping jendela, bukan menghadap langsung ke cahaya.</p>
+      <h2>2. Pilih sudut 45 derajat</h2>
+      <p>Foto dari atas memang rapi, tapi kehilangan dimensi. Sudut sekitar 45 derajat memperlihatkan tinggi makanan, tekstur, dan lapisan — trik klasik fotografi makanan.</p>
+      <h2>3. Cari sisi gelap</h2>
+      <p>Kontras membuat warna lebih hidup. Tempatkan sisi makanan yang paling menarik menghadap cahaya, dan biarkan sisi lain jatuh ke bayangan. Jangan takut bagian gelap.</p>
+      <ul>
+        <li>Gunakan latar polos: meja kayu, taplak, atau kertas.</li>
+        <li>Tambahkan satu elemen pendukung: sendok, serbet, atau tangan yang sedang menuang.</li>
+        <li>Bersihkan noda di piring sebelum memotret. Ini terdengar sepele, tapi berpengaruh besar.</li>
+      </ul>
+      <h2>4. Ketuk untuk mengunci eksposur</h2>
+      <p>Ketuk bagian paling terang di layar, lalu turunkan sedikit kecerahan. Foto yang sedikit lebih gelap terlihat lebih kaya daripada foto yang kelebihan cahaya.</p>
+      <h2>5. Edit seperlunya</h2>
+      <p>Naikkan sedikit kontras dan kehangatan, turunkan highlight. Hindari filter yang mengubah warna makanan jadi tidak wajar — selera makan dibangun dari warna yang jujur.</p>
+      <blockquote>Kalau fotonya membuatmu lapar saat melihatnya sendiri, berarti sudah cukup.</blockquote>
+      <p>Latih satu trik per minggu. Dalam sebulan, feed-mu akan terlihat seperti hasil studio kecil.</p>`
+  },
+
+  {
+    id: "skill-30-hari",
+    title: "Belajar Skill Baru dalam 30 Hari Tanpa Burnout",
+    excerpt: "Rencana belajar yang terlalu ambisius biasanya mati di hari keempat. Ini kerangka yang lebih manusiawi.",
+    category: "Produktivitas",
+    emoji: "🚀",
+    colors: ["#7C5CFF", "#FF7BA9"],
+    date: "2026-10-21",
+    readTime: 6,
+    author: "Sinta",
+    tags: ["Belajar", "Rutinitas"],
+    content: `<p>Setiap kali ingin belajar hal baru, kita cenderung menyusun rencana yang megah: dua jam sehari, tujuh hari seminggu, plus proyek sampingan. Rencana itu terasa luar biasa selama tiga hari, lalu runtuh karena satu hari sibuk.</p>
+      <h2>Minggu 1: kumpulkan dan tiru</h2>
+      <p>Jangan mulai dari teori panjang. Kumpulkan lima contoh hasil akhir yang kamu suka, lalu tiru salah satunya langkah demi langkah. Tujuannya bukan menghasilkan karya orisinal, tapi mengenali bentuk dan istilahnya.</p>
+      <h2>Minggu 2: pecah jadi bagian kecil</h2>
+      <p>Ambil satu keterampilan inti dan latih terpisah. Kalau belajar desain, mungkin ini soal tipografi. Kalau belajar koding, mungkin soal debugging. Latihan 20 menit yang terfokus mengalahkan dua jam menonton tutorial.</p>
+      <ul>
+        <li>Tulis satu hal yang ingin kamu bisa lakukan di akhir minggu.</li>
+        <li>Latih bagian tersulit lebih dulu, saat energi masih penuh.</li>
+        <li>Simpan catatan singkat setiap selesai latihan.</li>
+      </ul>
+      <h2>Minggu 3: buat versi jelek</h2>
+      <p>Ini bagian yang paling sering dilewati. Selesaikan satu proyek kecil, sejelek apa pun hasilnya. Proyek yang selesai mengajarkan hal yang tidak pernah muncul saat latihan terpisah: keputusan, kompromi, dan rasa cukup.</p>
+      <h2>Minggu 4: tunjukkan dan minta kritik</h2>
+      <p>Kirim hasilmu ke satu orang yang lebih berpengalaman. Minta satu hal yang harus diperbaiki, bukan pujian. Satu kritik konkret lebih berharga daripada sepuluh komentar "keren".</p>
+      <blockquote>Konsistensi kecil yang membosankan selalu menang atas semangat besar yang hanya bertahan tiga hari.</blockquote>
+      <p>Setelah 30 hari, kamu mungkin belum ahli. Tapi kamu sudah punya kebiasaan, satu karya nyata, dan peta jalan untuk 30 hari berikutnya. Itu jauh lebih berharga daripada rencana sempurna yang tidak pernah dimulai.</p>`
+  },
+
+  {
+    id: "padu-padan-font",
+    title: "Padu Padan Font: Rahasia Tampilan yang Rapi",
+    excerpt: "Dua font biasanya cukup. Masalahnya, banyak yang memilih dua font yang saling berebut perhatian.",
+    category: "Desain",
+    emoji: "🔤",
+    colors: ["#57C7FF", "#4ECDC4"],
+    date: "2026-10-12",
+    readTime: 5,
+    author: "Rani",
+    tags: ["Tipografi", "Desain"],
+    content: `<p>Tipografi adalah bagian desain yang paling sering diabaikan dan paling cepat terasa salah. Kabar baiknya: aturan dasarnya sederhana dan bisa dipelajari dalam satu sore.</p>
+      <h2>Kontras, bukan kesamaan</h2>
+      <p>Pasangan font yang baik punya perbedaan yang jelas. Font judul yang ekspresif dipasangkan dengan font isi yang tenang. Dua font sans-serif yang mirip justru terlihat seperti kesalahan, bukan pilihan.</p>
+      <ul>
+        <li><strong>Display + netral:</strong> judul berkarakter, isi mudah dibaca.</li>
+        <li><strong>Serif + sans:</strong> klasik dan hampir selalu aman.</li>
+        <li><strong>Satu keluarga, banyak bobot:</strong> paling aman untuk pemula.</li>
+      </ul>
+      <h2>Batasi jadi dua</h2>
+      <p>Tiga font sudah termasuk banyak. Kalau butuh variasi, gunakan bobot dan ukuran dari keluarga yang sama. Ini juga menghemat waktu muat halaman.</p>
+      <h2>Ukuran dan jarak lebih penting dari jenis font</h2>
+      <p>Banyak desain terasa berantakan bukan karena font-nya salah, tapi karena ukuran judul dan isi terlalu dekat. Beri jarak: judul jauh lebih besar, isi dengan tinggi baris sekitar 1.6 sampai 1.8.</p>
+      <pre><code>body { font-size: 17px; line-height: 1.65; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.05; }</code></pre>
+      <h2>Uji dengan teks asli</h2>
+      <p>Jangan menilai pasangan font dari kalimat contoh "Lorem ipsum". Coba dengan judul artikel sungguhan, paragraf panjang, tombol, dan angka. Di situlah masalah biasanya muncul: huruf yang terlalu rapat, angka yang sulit dibedakan, atau tanda baca yang aneh.</p>
+      <blockquote>Tipografi yang baik tidak membuat orang berkata "font-nya bagus". Ia membuat orang lupa bahwa mereka sedang membaca.</blockquote>
+      <p>Mulai dari satu keluarga font dengan tiga bobot. Setelah nyaman, baru bereksperimen dengan pasangan. Desain yang rapi tumbuh dari pembatasan, bukan dari banyak pilihan.</p>`
+  },
+
+  {
+    id: "ritual-10-menit-sebelum-mulai-kerja-kreatif",
+    title: "Ritual 10 Menit Sebelum Mulai Kerja Kreatif",
+    excerpt: "Pernah merasa bingung harus mulai dari mana saat duduk di depan layar? Coba ritual sepuluh menit ini agar otak siap berkarya tanpa stres.",
+    category: "Produktivitas",
+    emoji: "☕",
+    colors: ["#7C5CFF", "#FF9F45"],
+    date: "2026-12-13",
+    readTime: 3,
+    author: "Tim Piksel Pop",
+    tags: ["produktivitas", "kreatif", "kebiasaan", "fokus"],
+    content: `<p>Sering kali, bagian tersulit dari membuat sesuatu bukanlah proses pengerjaannya, melainkan saat pertama kali menatap layar kosong. Pikiran masih melayang ke mana-mana, sementara tenggat waktu diam-diam mengintai. Padahal, kamu hanya butuh transisi yang jelas antara mode santai dan mode kerja.</p><h2>Matikan Notifikasi dan Siapkan Ruang</h2><p>Langkah pertama dalam ritual sepuluh menit ini sangat sederhana: singkirkan gangguan fisik dan digital. Balikkan ponselmu, tutup tab browser yang tidak berkaitan dengan pekerjaan, dan rapikan meja kerja sebentar saja.</p><ul><li>Ambil napas dalam-dalam sebanyak tiga kali untuk merilekskan bahu.</li><li>Siapkan segelas air putih atau kopi hangat di dekatmu.</li><li>Nyalakan satu lagu instrumental yang sama setiap hari sebagai penanda fokus.</li></ul><h2>Tulis Tiga Target Kecil</h2><p>Jangan langsung membuka aplikasi desain atau editor kode. Ambil selembar kertas catatan kecil, lalu tulis tiga hal spesifik yang ingin kamu selesaikan dalam sesi ini. Hindari target besar seperti "menyelesaikan situs web". Ganti dengan target mikro yang ramah mental:</p><pre><code>1. Merapikan palet warna tombol utama
+2. Menulis fungsi untuk validasi form
+3. Mereview ulang margin di bagian footer</code></pre><blockquote>Target kecil memberi otak kita kemenangan-kemenangan cepat yang memicu dopamin. Dari sinilah momentum kreatif mulai terbangun secara alami.</blockquote><h2>Mulai Tanpa Menuntut Kesempurnaan</h2><p>Begitu waktu sepuluh menit habis, kamu tidak perlu merasa siap seratus persen. Cukup buka dokumen atau proyekmu, lalu tulis atau rancang apa saja. Baris kode pertama atau sketsa awal tidak harus bagus. Tugasmu sekarang hanyalah memecah dinding kebosanan awal agar tanganmu kembali terbiasa bergerak.</p>`
+  },
+
+  {
+    id: "berhenti-menebak-jarak-cara-membuat-sistem-spacing-css-yang",
+    title: "Berhenti Menebak Jarak: Cara Membuat Sistem Spacing CSS yang Konsisten",
+    excerpt: "Lelah menyesuaikan margin dan padding secara manual? Pelajari cara membangun sistem spacing berbasis skala yang membuat desainmu jauh lebih rapi dan terukur.",
+    category: "Desain",
+    emoji: "📏",
+    colors: ["#4ECDC4", "#7C5CFF"],
+    date: "2026-12-14",
+    readTime: 3,
+    author: "Tim Piksel Pop",
+    tags: ["css", "desain web", "spacing", "frontend"],
+    content: `<p>Pernah merasa desainmu terlihat 'kurang pas' meski sudah mengikuti grid? Sering kali, masalahnya bukan pada penempatan elemen, melainkan pada ketidakkonsistenan jarak antar komponen. Jika kamu masih menulis <code>margin: 13px</code> di satu tempat dan <code>17px</code> di tempat lain, saatnya beralih ke sistem yang lebih terukur.</p><h2>Gunakan Skala Berbasis Kelipatan</h2><p>Langkah termudah adalah menggunakan kelipatan angka 4 atau 8. Angka-angka ini adalah standar industri karena mudah dibagi dan terlihat proporsional di berbagai ukuran layar. Kamu tidak perlu menghafal semua angka, cukup buat skala sederhana.</p><ul><li><strong>4px</strong> (xs)</li><li><strong>8px</strong> (sm)</li><li><strong>16px</strong> (md)</li><li><strong>24px</strong> (lg)</li><li><strong>32px</strong> (xl)</li><li><strong>64px</strong> (2xl)</li></ul><p>Dengan membatasi pilihan jarakmu pada angka-angka di atas, desainmu akan otomatis memiliki ritme visual yang lebih harmonis.</p><h2>Implementasi dengan Custom Properties</h2><p>Jangan menulis angka langsung di CSS. Manfaatkan <em>CSS Custom Properties</em> agar kamu bisa mengubah skala jarak di seluruh situs hanya dengan satu perubahan kode. Ini adalah cara paling efisien untuk menjaga konsistensi.</p><pre><code>:root { --space-sm: 8px; --space-md: 16px; --space-lg: 32px; } .card { padding: var(--space-md); margin-bottom: var(--space-lg); }</code></pre><h2>Kurangi Keputusan Kecil</h2><p>Sistem ini bukan hanya soal estetika, tapi soal produktivitas. Saat kamu mendesain atau menulis kode, kamu tidak perlu lagi berpikir, "Apakah jarak ini harus 20px atau 22px?" Kamu cukup memilih dari skala yang sudah ada. Mengurangi keputusan kecil seperti ini akan membantumu fokus pada hal yang lebih penting, seperti struktur konten atau alur interaksi pengguna.</p><blockquote>Prinsip utamanya sederhana: batasi pilihanmu, maka kualitas desainmu akan meningkat dengan sendirinya.</blockquote><p>Mulailah dengan menerapkan skala ini pada proyek kecilmu berikutnya. Kamu akan terkejut melihat betapa bersihnya tampilan antarmuka yang dihasilkan hanya dengan disiplin menjaga jarak antar elemen.</p>`
+  },
+
+  {
+    id: "membaca-pesan-error-javascript-tanpa-harus-panik",
+    title: "Membaca Pesan Error JavaScript Tanpa Harus Panik",
+    excerpt: "Pesan error JavaScript bukan musuh, melainkan petunjuk arah. Pelajari cara tenang dan efektif membedah bug kode kamu tanpa harus stres berlebihan.",
+    category: "Kode",
+    emoji: "🚀",
+    colors: ["#57C7FF", "#FF6B6B"],
+    date: "2026-12-15",
+    readTime: 3,
+    author: "Tim Piksel Pop",
+    tags: ["javascript", "debugging", "pemrograman", "tips kode"],
+    content: `<p>Melihat layar konsol yang dipenuhi tulisan merah sering kali memicu rasa ingin menutup laptop dan pura-pura tidak terjadi apa-apa. Kamu tidak sendiri. Padahal, pesan error JavaScript dirancang untuk memberitahu kamu persis di mana letak masalahnya. Kuncinya adalah berhenti melihat warna merah sebagai kegagalan, dan mulai melihatnya sebagai peta harta karun yang salah lokasi.</p><h2>Pahami Anatomi Pesan Error</h2><p>Saat error muncul, jangan langsung melompat ke baris kode. Tarik napas, lalu baca tiga komponen utama ini:</p><ul><li><strong>Tipe Error:</strong> Contohnya <code>TypeError</code> atau <code>ReferenceError</code>. Ini memberi tahu kamu <em>apa</em> yang salah.</li><li><strong>Pesan Utama:</strong> Penjelasan singkat, misalnya <code>cannot read property 'map' of undefined</code>. Ini memberi tahu kamu <em>mengapa</em> itu salah.</li><li><strong>Stack Trace:</strong> Daftar baris kode yang dieksekusi. Ini memberi tahu kamu <em>di mana</em> lokasi pastinya.</li></ul><p>Jika kamu melihat <code>ReferenceError: x is not defined</code>, artinya kamu memanggil variabel yang belum kamu buat atau berada di luar cakupan fungsi (<em>scope</em>).</p><h2>Teknik Debugging yang Tenang</h2><p>Langkah paling praktis adalah menggunakan <code>console.log()</code> untuk memeriksa isi variabel sebelum error terjadi. Jika kamu bekerja dengan data dari API, pastikan data tersebut benar-benar ada sebelum diolah.</p><pre><code>// Contoh cara cek data sebelum diproses
+if (data) {
+  console.log(data);
+  process(data);
+} else {
+  console.error('Data tidak ditemukan!');
+}</code></pre><h2>Jangan Malu Bertanya pada Mesin Pencari</h2><p>Setelah membaca pesan error dan kamu masih buntu, salin pesan tersebut ke Google atau <a href="https://stackoverflow.com">Stack Overflow</a>. Ingat, hapus bagian spesifik seperti nama file lokal atau angka unik agar hasil pencarian lebih akurat. Hampir bisa dipastikan, seseorang di luar sana sudah pernah mengalami error yang sama persis tahun lalu.</p><blockquote>Error hanyalah cara bahasa pemrograman mengatakan bahwa ada logika yang belum lengkap.</blockquote><p>Tetaplah tenang. Setiap bug yang berhasil kamu perbaiki adalah investasi untuk pengetahuanmu di masa depan. Kamu pasti bisa melaluinya.</p>`
+  },
+
+  {
+    id: "berhenti-menulis-daftar-tugas-yang-hanya-menumpuk-debu",
+    title: "Berhenti Menulis Daftar Tugas yang Hanya Menumpuk Debu",
+    excerpt: "Pernah merasa daftar tugasmu justru membuat stres? Mari ubah cara kita mencatat agar setiap butir benar-benar tuntas dikerjakan, bukan sekadar pelipur lara.",
+    category: "Produktivitas",
+    emoji: "📝",
+    colors: ["#7C5CFF", "#FF9F45"],
+    date: "2026-12-22",
+    readTime: 3,
+    author: "Tim Piksel Pop",
+    tags: ["produktivitas", "manajemen waktu", "tips kerja"],
+    content: `<p>Kita sering terjebak dalam ilusi produktivitas. Rasanya puas sekali saat menulis daftar tugas yang panjang di pagi hari, padahal di sore hari hanya dua poin yang tercoret. Jika kamu sering merasa gagal karena daftar tugas yang tidak kunjung habis, mungkin masalahnya bukan pada kemalasanmu, tapi pada cara kamu menyusunnya.</p><h2>Pecah Tugas Menjadi Langkah Kecil</h2><p>Kesalahan umum adalah menulis tugas yang terlalu abstrak, misalnya <em>Riset Proyek</em>. Tugas ini terlalu besar dan menakutkan, sehingga otak kita cenderung menundanya. Coba ubah menjadi langkah konkret yang bisa selesai dalam waktu singkat:</p><ul><li>Buka dokumen baru untuk draf riset.</li><li>Cari tiga referensi artikel di Google.</li><li>Tulis poin-poin utama berdasarkan referensi tersebut.</li></ul><p>Semakin spesifik langkahnya, semakin kecil hambatan mental untuk memulainya.</p><h2>Gunakan Aturan 3-2-1</h2><p>Jangan mencoba menyelesaikan sepuluh hal dalam sehari. Kamu akan kewalahan. Cobalah metode sederhana ini:</p><ul><li><strong>3</strong> tugas besar yang harus selesai hari ini.</li><li><strong>2</strong> tugas menengah yang bisa dikerjakan jika ada waktu luang.</li><li><strong>1</strong> tugas administratif kecil (seperti membalas email) sebagai penutup.</li></ul><p>Dengan membatasi jumlah tugas, kamu memberikan izin pada dirimu sendiri untuk fokus pada kualitas, bukan sekadar kuantitas centang di aplikasi.</p><h2>Berhenti Mencatat, Mulai Mengeksekusi</h2><p>Terkadang kita terlalu asyik mengutak-atik aplikasi <em>to-do list</em> sampai lupa bekerja. Ingat, daftar tugas hanyalah alat bantu, bukan pekerjaan itu sendiri. Jika kamu merasa menghabiskan lebih dari 10 menit hanya untuk mengatur prioritas di aplikasi, itu tanda kamu sudah masuk ke fase <em>procrastination in disguise</em>.</p><blockquote>Daftar tugas yang baik adalah daftar yang membuatmu ingin segera bekerja, bukan yang membuatmu ingin menutup laptop dan tidur.</blockquote><p>Coba tulis daftar tugasmu di kertas fisik malam sebelumnya. Saat bangun pagi, kamu tidak perlu berpikir lagi harus mengerjakan apa. Langsung saja gas ke tugas pertama. Selamat mencoba!</p>`
+  },
+
+  {
+    id: "batas-bukan-penghalang-cara-kreatif-menghasilkan-ide",
+    title: "Batas Bukan Penghalang: Cara Kreatif Menghasilkan Ide",
+    excerpt: "Sering macet saat mencari ide? Mungkin kamu terlalu banyak pilihan. Simak bagaimana membatasi alat justru bisa memicu kreativitasmu.",
+    category: "Kreatif",
+    emoji: "🎨",
+    colors: ["#7C5CFF", "#FFD93D"],
+    date: "2026-12-22",
+    readTime: 3,
+    author: "Tim Piksel Pop",
+    tags: ["kreativitas", "ide", "produktivitas", "desain"],
+    content: `<p>Pernahkah kamu duduk di depan layar kosong dengan aplikasi desain penuh fitur, tapi justru bingung harus mulai dari mana? Semakin banyak pilihan alat yang kita punya, sering kali otak kita justru mengalami kelumpuhan dalam memilih. Alih-alih mendapatkan hasil, kita malah terjebak dalam eksperimen yang tidak berujung. Faktanya, batasan sering kali menjadi bahan bakar terbaik untuk inovasi.</p><h2>Ciptakan Batasan Buatan</h2><p>Saat kamu merasa buntu, berhentilah mencari aplikasi atau alat baru. Cobalah membatasi dirimu dengan aturan yang kaku. Misalnya, jika kamu seorang ilustrator, cobalah menggambar hanya dengan satu jenis kuas atau palet warna terbatas. Jika kamu seorang penulis, batasi dirimu hanya boleh menulis 100 kata dalam satu sesi. <strong>Batas memaksa kamu untuk mencari jalan keluar yang cerdas</strong>, bukan sekadar mengandalkan kecanggihan alat.</p><h2>Sederhanakan Alur Kerjamu</h2><p>Jangan biarkan pilihan fitur mengalihkan perhatianmu dari ide utama. Kamu bisa mencoba beberapa langkah praktis berikut:</p><ul><li><strong>Matikan fitur yang tidak perlu:</strong> Jika kamu menulis, gunakan aplikasi yang hanya menampilkan teks tanpa menu yang ramai.</li><li><strong>Tetapkan durasi:</strong> Berikan waktu 15 menit untuk menyelesaikan satu sketsa kasar tanpa boleh menghapus apa pun.</li><li><strong>Gunakan alat analog:</strong> Kadang, beralih ke kertas dan pensil bisa memutus ketergantungan pada tombol <em>undo</em> yang sering membuat kita terlalu perfeksionis.</li></ul><blockquote>Batas adalah teman baik kreativitas, bukan musuh yang menghambat langkahmu.</blockquote><p>Ingat, tujuan dari membatasi alat bukan untuk menyiksa dirimu sendiri. Tujuannya adalah untuk memangkas kebisingan visual dan teknis agar kamu bisa fokus pada inti pesan yang ingin disampaikan. Saat kamu tidak punya pilihan lain kecuali memaksimalkan apa yang ada di tangan, di situlah ide-ide paling jujur dan orisinal biasanya muncul. Jadi, cobalah kurangi pilihanmu hari ini dan lihat bagaimana kreativitasmu justru melompat lebih tinggi.</p>`
+  }
+];

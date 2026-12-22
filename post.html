@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="google-adsense-account" content="ca-pub-5758876849908095">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5758876849908095" crossorigin="anonymous"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artikel — Piksel Pop</title>
+  <meta name="description" content="Baca artikel Piksel Pop soal desain, kode, produktivitas, dan hal kreatif.">
+  <meta name="theme-color" content="#FFF7EC">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎈</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem('pp-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+  <a class="skip-link" href="#post">Lompat ke konten</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Piksel Pop, beranda">
+        <span class="brand-mark" aria-hidden="true">🎈</span>
+        <span class="brand-text">Piksel<span class="brand-pop">Pop</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="index.html#artikel">Artikel</a>
+        <a href="index.html#tentang">Tentang</a>
+        <a href="index.html#newsletter">Newsletter</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Ganti tema">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="post"></main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">🎈</span>
+          <span class="brand-text">Piksel<span class="brand-pop">Pop</span></span>
+        </a>
+        <p>Blog warna-warni soal desain, kode, dan hidup digital. Dibuat sambil ngopi.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Jelajahi</h3>
+        <a href="index.html#artikel">Artikel</a>
+        <a href="index.html#tentang">Tentang</a>
+        <a href="index.html#newsletter">Newsletter</a>
+        <a href="privasi.html">Privasi</a>
+      </div>
+      <div class="footer-col">
+        <h3>Ikuti</h3>
+        <a href="https://www.youtube.com/@PikselPop" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.instagram.com/pikselpop2026?avpt=MjVxdXNqdWMxazdy" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://tiktok.com/@mzr.cliper" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://x.com/zulhend57838788" target="_blank" rel="noopener">X / Twitter</a>
+        <a href="https://github.com/mzrteknomuda-code" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Piksel Pop. Dibuat dengan ☕ dan CSS.</span>
+      <span>100% HTML, CSS, JS polos.</span>
+    </div>
+  </footer>
+
+  <noscript>
+    <p style="text-align:center;padding:20px">Artikel dirender pakai JavaScript. Aktifkan JavaScript untuk membaca.</p>
+  </noscript>
+  <script src="js/articles.js"></script>
+  <script src="js/ads.js"></script>
+  <script>
+    /* URL lama ?id=... dialihkan ke halaman artikel statis yang sudah punya SEO lengkap. */
+    (function () {
+      var id = new URLSearchParams(window.location.search).get("id");
+      if (!id || !/^[a-z0-9-]+$/.test(id) || typeof ARTICLES === "undefined") return;
+      var known = ARTICLES.some(function (a) { return a.id === id; });
+      if (known) window.location.replace("post-" + id + ".html");
+    })();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

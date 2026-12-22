@@ -1,0 +1,6 @@
+# Berkas agent, backup, dan log tidak ikut ke GitHub Pages
+agent/
+*.bak
+*.bak-*
+*.log
+.DS_Store

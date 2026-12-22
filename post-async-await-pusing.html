@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="google-adsense-account" content="ca-pub-5758876849908095">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5758876849908095" crossorigin="anonymous"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memahami async/await Tanpa Pusing — Piksel Pop</title>
+  <meta name="description" content="Kenapa kode JavaScript kadang jalan tidak berurutan? Satu analogi sederhana soal antrean kopi bisa menjelaskannya.">
+  <meta name="theme-color" content="#FFF7EC">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎈</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem('pp-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+  <link rel="canonical" href="https://piksel-pop.netlify.app/post-async-await-pusing.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Piksel Pop">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Memahami async/await Tanpa Pusing">
+  <meta property="og:description" content="Kenapa kode JavaScript kadang jalan tidak berurutan? Satu analogi sederhana soal antrean kopi bisa menjelaskannya.">
+  <meta property="og:url" content="https://piksel-pop.netlify.app/post-async-await-pusing.html">
+  <meta property="og:image" content="https://piksel-pop.netlify.app/assets/og-piksel-pop.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Memahami async/await Tanpa Pusing">
+  <meta name="twitter:description" content="Kenapa kode JavaScript kadang jalan tidak berurutan? Satu analogi sederhana soal antrean kopi bisa menjelaskannya.">
+  <meta name="twitter:image" content="https://piksel-pop.netlify.app/assets/og-piksel-pop.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://piksel-pop.netlify.app/#website","url":"https://piksel-pop.netlify.app/","name":"Piksel Pop","inLanguage":"id"},{"@type":"Organization","@id":"https://piksel-pop.netlify.app/#organization","name":"Piksel Pop","url":"https://piksel-pop.netlify.app/"},{"@type":"WebPage","@id":"https://piksel-pop.netlify.app/post-async-await-pusing.html#webpage","url":"https://piksel-pop.netlify.app/post-async-await-pusing.html","name":"Memahami async/await Tanpa Pusing","description":"Kenapa kode JavaScript kadang jalan tidak berurutan? Satu analogi sederhana soal antrean kopi bisa menjelaskannya.","isPartOf":{"@id":"https://piksel-pop.netlify.app/#website"},"inLanguage":"id","datePublished":"2026-11-26","dateModified":"2026-11-26"},{"@type":"Article","@id":"https://piksel-pop.netlify.app/post-async-await-pusing.html#article","headline":"Memahami async/await Tanpa Pusing","description":"Kenapa kode JavaScript kadang jalan tidak berurutan? Satu analogi sederhana soal antrean kopi bisa menjelaskannya.","image":["https://piksel-pop.netlify.app/assets/og-piksel-pop.png"],"datePublished":"2026-11-26","dateModified":"2026-11-26","author":{"@type":"Organization","name":"Bagas"},"publisher":{"@id":"https://piksel-pop.netlify.app/#organization"},"mainEntityOfPage":{"@id":"https://piksel-pop.netlify.app/post-async-await-pusing.html#webpage"},"articleSection":"Kode","keywords":"JavaScript, Async","inLanguage":"id"}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#post">Lompat ke konten</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Piksel Pop, beranda">
+        <span class="brand-mark" aria-hidden="true">🎈</span>
+        <span class="brand-text">Piksel<span class="brand-pop">Pop</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="index.html#artikel">Artikel</a>
+        <a href="index.html#tentang">Tentang</a>
+        <a href="index.html#newsletter">Newsletter</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Ganti tema">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="post" data-static="true"><article class="post"><header class="post-hero wrap-narrow"><a class="back-link" href="index.html#artikel">← Semua artikel</a><div class="post-cat-row"><span class="post-cat" style="--g1:#FFD93D;--g2:#FF6B6B">Kode</span><span class="post-read">7 menit baca</span></div><h1 class="post-title">Memahami async/await Tanpa Pusing</h1><p class="post-lede">Kenapa kode JavaScript kadang jalan tidak berurutan? Satu analogi sederhana soal antrean kopi bisa menjelaskannya.</p><div class="post-meta"><span class="avatar" aria-hidden="true">B</span><div class="post-author"><strong>Bagas</strong><span>26 Nov 2026</span></div><button class="icon-btn share-btn" type="button" data-copy aria-label="Salin link artikel">🔗</button></div><div class="post-cover" style="--g1:#FFD93D;--g2:#FF6B6B"><span aria-hidden="true">⚡</span></div></header><div class="article-body wrap-narrow"><div class="prose"><p>Bayangkan kamu memesan kopi. Kasir menerima pesananmu, lalu bilang, "Tunggu di sebelah." Kamu tidak menghalangi antrean — orang berikutnya tetap dilayani. Itulah inti dari kode asynchronous: pekerjaan yang butuh waktu tidak memblokir pekerjaan lain.</p>
+      <h2>Kenapa perlu async?</h2>
+      <p>Mengambil data dari server bisa memakan ratusan milidetik. Kalau JavaScript menunggu di tempat, seluruh halaman membeku: tombol tidak merespons, animasi berhenti. <code>async/await</code> membuat penantian itu terasa alami tanpa membekukan halaman.</p>
+      <pre><code>async function ambilArtikel() {
+  const res = await fetch("/api/artikel");
+  const data = await res.json();
+  return data;
+}</code></pre>
+      <p>Tanda <code>async</code> mengubah fungsi menjadi mesin yang selalu mengembalikan Promise. Kata <code>await</code> berarti: tunggu di sini, tapi izinkan hal lain berjalan selama menunggu.</p>
+      <h2>Tiga kesalahan yang paling sering</h2>
+      <ul>
+        <li><strong>Lupa menangani error.</strong> <code>fetch</code> tidak melempar error untuk status 404. Periksa <code>res.ok</code> secara manual.</li>
+        <li><strong>Await di dalam loop.</strong> Kalau urutannya tidak penting, pakai <code>Promise.all</code> agar berjalan paralel.</li>
+        <li><strong>Lupa bahwa fungsi async tetap mengembalikan Promise.</strong> Memanggilnya tanpa <code>await</code> berarti kamu hanya memegang janji, bukan hasilnya.</li>
+      </ul>
+      <h2>Versi yang lebih aman</h2>
+      <pre><code>async function ambilArtikel() {
+  try {
+    const res = await fetch("/api/artikel");
+    if (!res.ok) throw new Error("Gagal: " + res.status);
+    return await res.json();
+  } catch (err) {
+    console.error(err);
+    return [];
+  }
+}</code></pre>
+      <blockquote>Aturan sederhana: await hanya kalau langkah berikutnya benar-benar membutuhkan hasil langkah sebelumnya.</blockquote>
+      <p>Kalau kamu bisa menjelaskan kode ini ke teman tanpa menyebut kata "event loop", berarti pemahamanmu sudah cukup untuk mulai membangun sesuatu yang nyata.</p></div><div class="post-end"><span class="post-end-emoji" aria-hidden="true">🎉</span><p>Selesai! Kalau tulisan ini berguna, bagikan ke satu teman ya.</p><div class="post-end-actions"><button class="btn btn-ghost" type="button" data-copy>🔗 Salin link</button><a class="btn btn-primary" href="index.html#artikel">Baca artikel lain</a></div></div></div></article><div class="wrap-narrow ad-after-article"><div class="ad-slot" data-ad="infeed" aria-label="Slot iklan"></div></div><section class="related"><div class="wrap related-inner"><div class="section-head"><h2 class="section-title">Masih hangat <span class="spark" aria-hidden="true">✺</span></h2><a class="link-more" href="index.html#artikel">Lihat semua</a></div><div class="grid"><article class="card reveal" style="transition-delay:0ms"><a class="card-link" href="post-membaca-pesan-error-javascript-tanpa-harus-panik.html"><div class="card-cover" style="--g1:#57C7FF;--g2:#FF6B6B"><span class="card-emoji" aria-hidden="true">🚀</span><span class="card-cat">Kode</span></div><div class="card-body"><h3 class="card-title">Membaca Pesan Error JavaScript Tanpa Harus Panik</h3><p class="card-excerpt">Pesan error JavaScript bukan musuh, melainkan petunjuk arah. Pelajari cara tenang dan efektif membedah bug kode kamu tanpa harus stres berlebihan.</p><div class="card-meta"><span>15 Des 2026</span><span class="dot-sep" aria-hidden="true">•</span><span>3 menit baca</span></div></div></a></article><article class="card reveal" style="transition-delay:55ms"><a class="card-link" href="post-aksesibilitas-dasar.html"><div class="card-cover" style="--g1:#FF7BA9;--g2:#FFD93D"><span class="card-emoji" aria-hidden="true">♿</span><span class="card-cat">Kode</span></div><div class="card-body"><h3 class="card-title">Website Ramah Semua Orang: Aksesibilitas dari Nol</h3><p class="card-excerpt">Aksesibilitas bukan fitur tambahan di akhir proyek. Lima kebiasaan ini bisa kamu terapkan sejak baris kode pertama.</p><div class="card-meta"><span>9 Nov 2026</span><span class="dot-sep" aria-hidden="true">•</span><span>6 menit baca</span></div></div></a></article><article class="card reveal" style="transition-delay:110ms"><a class="card-link" href="post-berhenti-menulis-daftar-tugas-yang-hanya-menumpuk-debu.html"><div class="card-cover" style="--g1:#7C5CFF;--g2:#FF9F45"><span class="card-emoji" aria-hidden="true">📝</span><span class="card-cat">Produktivitas</span></div><div class="card-body"><h3 class="card-title">Berhenti Menulis Daftar Tugas yang Hanya Menumpuk Debu</h3><p class="card-excerpt">Pernah merasa daftar tugasmu justru membuat stres? Mari ubah cara kita mencatat agar setiap butir benar-benar tuntas dikerjakan, bukan sekadar pelipur lara.</p><div class="card-meta"><span>22 Des 2026</span><span class="dot-sep" aria-hidden="true">•</span><span>3 menit baca</span></div></div></a></article></div></div></section></main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">🎈</span>
+          <span class="brand-text">Piksel<span class="brand-pop">Pop</span></span>
+        </a>
+        <p>Blog warna-warni soal desain, kode, dan hidup digital. Dibuat sambil ngopi.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Jelajahi</h3>
+        <a href="index.html#artikel">Artikel</a>
+        <a href="index.html#tentang">Tentang</a>
+        <a href="index.html#newsletter">Newsletter</a>
+        <a href="privasi.html">Privasi</a>
+      </div>
+      <div class="footer-col">
+        <h3>Ikuti</h3>
+        <a href="https://www.youtube.com/@PikselPop" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.instagram.com/pikselpop2026?avpt=MjVxdXNqdWMxazdy" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://tiktok.com/@mzr.cliper" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://x.com/zulhend57838788" target="_blank" rel="noopener">X / Twitter</a>
+        <a href="https://github.com/mzrteknomuda-code" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Piksel Pop. Dibuat dengan ☕ dan CSS.</span>
+      <span>100% HTML, CSS, JS polos.</span>
+    </div>
+  </footer>
+
+  <script src="js/ads.js"></script>
+  <script>
+    /* URL lama ?id=... dialihkan ke halaman artikel statis yang sudah punya SEO lengkap. */
+    (function () {
+      var id = new URLSearchParams(window.location.search).get("id");
+      if (!id || !/^[a-z0-9-]+$/.test(id) || typeof ARTICLES === "undefined") return;
+      var known = ARTICLES.some(function (a) { return a.id === id; });
+      if (known) window.location.replace("post-" + id + ".html");
+    })();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>
