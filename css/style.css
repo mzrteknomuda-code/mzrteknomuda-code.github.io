@@ -1337,3 +1337,14 @@ img { max-width: 100%; display: block; }
   }
   .reveal { opacity: 1; }
 }
+
+/* ---------- Berita (news feed) ---------- */
+.news-list { display: grid; gap: 18px; margin-top: 18px; }
+.news-card { background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); box-shadow: 6px 6px 0 var(--shadow); transition: transform .15s ease, box-shadow .15s ease; }
+.news-card:hover { transform: translate(-2px,-2px); box-shadow: 8px 8px 0 var(--shadow); }
+.news-link { display: block; padding: 20px 22px; text-decoration: none; color: inherit; }
+.news-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: .88rem; color: var(--ink-soft); margin-bottom: 8px; }
+.news-source { font-weight: 800; color: var(--primary); }
+.news-title { margin: 0 0 10px; font-size: 1.25rem; line-height: 1.35; }
+.news-cta { font-size: .9rem; font-weight: 800; color: var(--ink-soft); }
+.muted { color: var(--ink-soft); }
