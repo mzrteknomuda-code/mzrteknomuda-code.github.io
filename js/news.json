@@ -1,9 +1,17 @@
 {
-  "updatedAt": "2026-12-23T13:00:02.761Z",
+  "updatedAt": "2026-12-23T14:00:02.494Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
   "items": [
+    {
+      "title": "Insinyur Masa Depan Harus Kuasai Teknologi dan Etika",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTFFUeDVoS0xTX3BFZ1JGekctR2tYVWlhN1FGMnJyT2NxbVZFX1JsaUJtU1ppYTdfb0N6Rlg5WWFWZ2ZKWFBieEpxQmVRaWMwZW9TNg?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 13:41:00 GMT",
+      "isoDate": "2026-12-23T13:41:00.000Z",
+      "source": "UMY",
+      "sourceUrl": "https://www.umy.ac.id"
+    },
     {
       "title": "UMS Health Innovation Hackathon 2026 Matangkan Inovasi AI untuk Layanan Kesehatan",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUENKaTRkTzVudkl6MTlRNHhCYzNicUFLbTZobmpyMHV1YlhkcFpBalpYdnJuV0JDaWF3X2dobGlySnVJVmJmbVZUQ25WNnluZ3FLUEhKZUhodnlnamUwcnRwYmJlZC1lRTlOMlR2clJfSHNfY3oxQTA2Vko2a1JrUUtuazVOaUNWVnFNMjJ0MGxWT2ZSazhXNm5NaDBZREYya2FiaEtBOGlVU1Z5TnhhcGtpdk1QLVJUeDUwZGVFRk5UbzA?oc=5",
@@ -53,20 +61,28 @@
       "sourceUrl": "https://itb.ac.id"
     },
     {
-      "title": "Menakar Peran AI dalam Peradilan, Ketua Hakim Negara Malaysia Ingatkan Batas Kemampuan Teknologi",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT0E0Uk1oS05GWHFyaHNoZW5QSzZXbFlHWWxpOW9YSlBzQUR4N0dEVnlWeS1wdTVHTjBMRGZRVmpfN2dTX3JxWngwaFRxUkJGU2lGTDV1dnBRbnNnWU1uTnliZk1MOXprVEUtX00zbncwZkVRUW1PUDNkaGpxbG5HeFZOaWtFZzljRG5oazNrYkxHOTlCNUxNY2ZBS1E3RmoxM3VIWW9Td3h0LTNXU0NOcTIzeFRtdTQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 03:45:07 GMT",
-      "isoDate": "2026-12-23T03:45:07.000Z",
-      "source": "Universitas Airlangga",
-      "sourceUrl": "https://unair.ac.id"
-    },
-    {
       "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWmNKQnBUQ2Q0b2wzcGd4WWVZRGpUY25rNE9qZjVVS1k1Skd5UnlIQ1dQMktGWEVMXzQ4bXVBUzVPMDhGOEpMTlBfSTEwYmYteGhhMHZLajlyQi1jMTBsaFgwbTFrbllYM1N1MUhZRUthYkY1QlE2YXpYRE9EYzVmS1RpcmtvS1FPZ3JRTTVfUzZ4SkVPOVV2LVJDTVNmbDRNZXZKakVHdk9IVmRyTWhTTjlzTUlfTW8?oc=5",
       "pubDate": "Wed, 23 Dec 2026 11:45:00 GMT",
       "isoDate": "2026-12-23T11:45:00.000Z",
       "source": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
       "sourceUrl": "https://kemdiktisaintek.go.id"
+    },
+    {
+      "title": "LG Hadirkan Kulkas Mult Door Fit&Max Berkapasitas 580 Liter dengan Teknologi AI",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3BDRm0wSlBucE1ZaW1pSGhJbVFoWEQyc3RuTkdud3MxeHh2WXJFaGYya2lCbEhtc2FMWEg3NllKaWZ4V04ycE5NdWdSa3lKem5vUldMU2JrU3VPWEMtNVZLUUNrbHhVdkNkMHN4LU13OXBHbXk2bjVXS1RtSEhtcEx0S19nTFZ0c3NWZW9ONTRQc0RjZG5oa1B0MFBkTUpmNllEREtiTW80aDNqSXVMOG0xU0E1d9IBuwFBVV95cUxQTUNiZ05uZ0RDdy1CeUpzcThTeUplTjVGcGJOWml2OEhxREhfNzdZX2RzcHB5YU9XRXg2NjNNa1ZwYlk3cjhlbl9NVmszZnRfUHpPSXA5b3dFdXRtSWVSekYxaTZzQ2JPb0VmVUpXNERpWTVYZVFqcXVMRVpsVENDZ25GTHdJUkNlbUEtVFlrUkZLTlpuRVhOUzJyVVJKV0J0WGp4VjJ5N0dEVVJIZDBuY2k2MGQ1WWhqbV9j?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 13:30:00 GMT",
+      "isoDate": "2026-12-23T13:30:00.000Z",
+      "source": "Koran Jakarta",
+      "sourceUrl": "https://koran-jakarta.com"
+    },
+    {
+      "title": "Menakar Peran AI dalam Peradilan, Ketua Hakim Negara Malaysia Ingatkan Batas Kemampuan Teknologi",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT0E0Uk1oS05GWHFyaHNoZW5QSzZXbFlHWWxpOW9YSlBzQUR4N0dEVnlWeS1wdTVHTjBMRGZRVmpfN2dTX3JxWngwaFRxUkJGU2lGTDV1dnBRbnNnWU1uTnliZk1MOXprVEUtX00zbncwZkVRUW1PUDNkaGpxbG5HeFZOaWtFZzljRG5oazNrYkxHOTlCNUxNY2ZBS1E3RmoxM3VIWW9Td3h0LTNXU0NOcTIzeFRtdTQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 03:45:07 GMT",
+      "isoDate": "2026-12-23T03:45:07.000Z",
+      "source": "Universitas Airlangga",
+      "sourceUrl": "https://unair.ac.id"
     },
     {
       "title": "Morinaga Padukan AI dan Parenting untuk Dukung Generasi Masa Depan",
@@ -85,6 +101,14 @@
       "sourceUrl": "https://www.kompas.id"
     },
     {
+      "title": "Tokenisasi Buka Akses ke Saham Perusahaan AI Global Lewat Aset Kripto",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRUJaenQyUDdHdFpUeXBTYUlDZ243LWhBMERsbGR4bXgxT3BYNTgxQXVfMXlpbWtCUmFCYUU4STl2UVdKNkVrVWhBYTVQVDc3VUFEaDJKSEFqd2stdDNkeHdHTk8ycDJpTWloZHdKbW9EN3Vrb0hxMk9JaHMyMVZGd3FJYzA2Zm5UNmt0YkdONk0zeWRMTGZmLTB5UTE2QmVfb3B2YzBNMzBzcmZablBJdmhabThkY1U3RTZWYVZGWkRCS1pLMWpGMWlBQ2xGQ0h3TTdFZFFZYkl6UQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 13:17:00 GMT",
+      "isoDate": "2026-12-23T13:17:00.000Z",
+      "source": "Kompas.com",
+      "sourceUrl": "http://money.kompas.com"
+    },
+    {
       "title": "Kenali AI, Generasi Muda Jakarta Utara Dibekali Keterampilan Digital Masa Depan",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd3AyT2cxd0RlZ2hBQVFaQ1k5MEoxZ3NUNWYzT1lqcmdTUktXRUsycHVVek13QVlnQWJ5endVNDR3Rm4wb0N5R3FlSUdFSHdCdGlQMjhJT2cxTmxVYUMyM0Z6ci1ua2R3UFV3MHIwOTItcmxxOU9vdGRjY3lyMTRVMkREUGxEZUw3cjh4MnBNQ0YwcW95b1F4R2JXelpEdkZweDVwMFpOeHVBbVJrSnR5S1l2TFJSTXl6UGZF?oc=5",
       "pubDate": "Wed, 23 Dec 2026 05:21:54 GMT",
@@ -99,30 +123,6 @@
       "isoDate": "2026-12-23T05:04:20.000Z",
       "source": "ATR/BPN",
       "sourceUrl": "https://www.atrbpn.go.id"
-    },
-    {
-      "title": "AI, keamanan nasional , dan pergeseran geopolitik militer",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYWxfc3BYbWJ5NjMzYmVnTFVZOVRZcjVmS2NsdmhEak91WUFSajQwZ00zLWY1YkVVZDduMWgzMGtVdUVEM0ZKNC1OVXZmcFRubDhsdjFDc2VqcGd1NUZaVTNZWGJwLU9rVVNVaFpZNmNSS0owYTZvNDA3czMyVTF4QnJYT3pWb3Z2Y0Y2cDVYUWJZb1RZdjlhZjJxeTZVZw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 04:45:00 GMT",
-      "isoDate": "2026-12-23T04:45:00.000Z",
-      "source": "ANTARA News Yogyakarta",
-      "sourceUrl": "https://jogja.antaranews.com"
-    },
-    {
-      "title": "Pemerintah Menonaktifkan Layanan saat Peretas Berbasis AI Mengancam Natal",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaGNSVzZrOEdRZE1Mc01qZ2hSd1libDRqQXk0Z3lBU3gwdVpnYUZONlF5Z3BKekZRLWs4ZnhUbDVCNFRJdE9UVHRjbzdaOFlnbEZKSVAxTFREWnpDMTd0clpDaXJtT0lOa1E4X01ndG1CR1Zmd1FuYXRwc0M3dVFRUDBpWFRPdjNyenVyS2Q1VmI4bDY2by1ORWM0LVdKdFpnaHozbDBBcVB6cGh4VVZsVDhkcmRFNXFWb3NtcUsyNm9Fem1yNFlUTHlOeklOcVRNV1E?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 10:42:30 GMT",
-      "isoDate": "2026-12-23T10:42:30.000Z",
-      "source": "www.fxstreet-id.com",
-      "sourceUrl": "https://www.fxstreet-id.com"
-    },
-    {
-      "title": "ITB Perkuat Dana Lestari untuk Dukung Pendidikan dan Pengembangan Riset",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVWZHZlF4NGtxRHJxMmtaa3FuQ01WV21wVVlFdHpucVlSaWtVcGVCampCeDFiYi1HOFNLVl95ZTEzZXRITkFLankzRUZUcURSUWwzSWs1TTFRU0VrLTJ2M3hrNGxmbTNTS1ZwUkJaU3Z3Tlc3cWhCUzRvNzZQZDRoVlE2Z1VRUjMyTDVLMEhYZVVuS19QTkt3OS1od1BGUFN5cmNoaA?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 12:45:14 GMT",
-      "isoDate": "2026-12-23T12:45:14.000Z",
-      "source": "Institut Teknologi Bandung",
-      "sourceUrl": "https://itb.ac.id"
     }
   ]
 }
