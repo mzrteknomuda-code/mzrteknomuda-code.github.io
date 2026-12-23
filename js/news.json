@@ -1,9 +1,17 @@
 {
-  "updatedAt": "2026-12-23T17:00:28.579Z",
+  "updatedAt": "2026-12-23T18:01:07.420Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
   "items": [
+    {
+      "title": "Diskominfo SP Kota Cilegon Imbau Masyarakat Bijak Gunakan AI, Waspadai Penyalahgunaan Konten Digital",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSzZiODNGWjJ2SnJ0a2Y3STRWVEdGX0VQQjNLQjJ5dnZORXdSaVpSQ09iS3B0VFBOMEFfVTl0WThVREtRZnZDZDJZY1NSVnpremxOa1U4X2lIS0lZNnZwSTQ0cGZkaWlCV1NZdW5fTlhabGhJdmVNN3cyRzlBSXVCTEgydUxpWExwRGpEeXBYdkIyVnVST2tJOURVNEY4MWRsWDVpXzd5Wi05QjFxWmNNMHdkR29EblA0YUxUZEpBUC16WjdFbDJDYVF6Z2VLNHJQNHQ0UTE4MHlkVmJoTi1NXzFockM5djg?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 17:20:17 GMT",
+      "isoDate": "2026-12-23T17:20:17.000Z",
+      "source": "Berita Cilegon",
+      "sourceUrl": "https://berita.cilegon.go.id"
+    },
     {
       "title": "Insinyur Masa Depan Harus Kuasai Teknologi dan Etika",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTFFUeDVoS0xTX3BFZ1JGekctR2tYVWlhN1FGMnJyT2NxbVZFX1JsaUJtU1ppYTdfb0N6Rlg5WWFWZ2ZKWFBieEpxQmVRaWMwZW9TNg?oc=5",
@@ -11,30 +19,6 @@
       "isoDate": "2026-12-23T13:41:00.000Z",
       "source": "UMY",
       "sourceUrl": "https://www.umy.ac.id"
-    },
-    {
-      "title": "Sukamta Dorong Pembentukan UU AI, Indonesia Harus Jadi Pengguna Cerdas dan Menuju Kemandirian Teknologi",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLWpaVFQ1ZUt3VVVsR0RYa0RTbmdxaV9yaldDX0hQU0p6bUZ4Wmx0NkpyX3p5cE13RDVwalpNZ3puMzFLeUlLajhYWm5sNE1qcklGUi1TWUVfYm1aMHN0N2JLU1Uydk50TGUycXpPbmVRelV6aWdrRWN4bV9OQ3g4UzBfQlRwaUFDVE9xRVJEWUUteDZTbFBZYUFNVWVUaklqbFRaWnNjRWJ1STRhZEY2akhVb0Y3VEhZNHhNRUJGRmxmVDRaeUd1aVdSdWxVUHRIMEE?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 11:56:25 GMT",
-      "isoDate": "2026-12-23T11:56:25.000Z",
-      "source": "Fraksi PKS",
-      "sourceUrl": "https://fraksi.pks.id"
-    },
-    {
-      "title": "UMS Health Innovation Hackathon 2026 Matangkan Inovasi AI untuk Layanan Kesehatan",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUENKaTRkTzVudkl6MTlRNHhCYzNicUFLbTZobmpyMHV1YlhkcFpBalpYdnJuV0JDaWF3X2dobGlySnVJVmJmbVZUQ25WNnluZ3FLUEhKZUhodnlnamUwcnRwYmJlZC1lRTlOMlR2clJfSHNfY3oxQTA2Vko2a1JrUUtuazVOaUNWVnFNMjJ0MGxWT2ZSazhXNm5NaDBZREYya2FiaEtBOGlVU1Z5TnhhcGtpdk1QLVJUeDUwZGVFRk5UbzA?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 10:40:24 GMT",
-      "isoDate": "2026-12-23T10:40:24.000Z",
-      "source": "Universitas Muhammadiyah Surakarta",
-      "sourceUrl": "https://www.ums.ac.id"
-    },
-    {
-      "title": "TLKM Bekali UMKM Surabaya Keterampilan AI Pacu Daya Saing Produk Lokal di Pasar Digital",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVEtVS1h0OXQ0TGM3SXFUOFhnbmgyN1VQSjZTTzN3X2ZZNFpfX29yVlVjWVp5aGV1QUNja2RFMlJwcDU4NC1NSXJEb04xQ0dvM1pDN3hTZVNqa3lEelF4NjZXdkJHbnQxVmV4cjUzREl1Z2hPc2VTX19TR0k1b0dmNUpCZy0wcU1Fdmp6WndmS0tHNElrSTRSRFVCWnlYUXZTb2FKV2pkWDBJekVJaFREWEpYWk1hU1FMQUdpTWd6NTZUUQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 15:07:00 GMT",
-      "isoDate": "2026-12-23T15:07:00.000Z",
-      "source": "Pasardana",
-      "sourceUrl": "https://pasardana.id"
     },
     {
       "title": "Perkembangan AI Dorong Inovasi Aset Digital, Investor Perlu Pahami Risiko",
@@ -45,6 +29,30 @@
       "sourceUrl": "https://ekonomi.republika.co.id"
     },
     {
+      "title": "UMS Health Innovation Hackathon 2026 Matangkan Inovasi AI untuk Layanan Kesehatan",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUENKaTRkTzVudkl6MTlRNHhCYzNicUFLbTZobmpyMHV1YlhkcFpBalpYdnJuV0JDaWF3X2dobGlySnVJVmJmbVZUQ25WNnluZ3FLUEhKZUhodnlnamUwcnRwYmJlZC1lRTlOMlR2clJfSHNfY3oxQTA2Vko2a1JrUUtuazVOaUNWVnFNMjJ0MGxWT2ZSazhXNm5NaDBZREYya2FiaEtBOGlVU1Z5TnhhcGtpdk1QLVJUeDUwZGVFRk5UbzA?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 10:40:24 GMT",
+      "isoDate": "2026-12-23T10:40:24.000Z",
+      "source": "Universitas Muhammadiyah Surakarta",
+      "sourceUrl": "https://www.ums.ac.id"
+    },
+    {
+      "title": "Sukamta Dorong Pembentukan UU AI, Indonesia Harus Jadi Pengguna Cerdas dan Menuju Kemandirian Teknologi",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLWpaVFQ1ZUt3VVVsR0RYa0RTbmdxaV9yaldDX0hQU0p6bUZ4Wmx0NkpyX3p5cE13RDVwalpNZ3puMzFLeUlLajhYWm5sNE1qcklGUi1TWUVfYm1aMHN0N2JLU1Uydk50TGUycXpPbmVRelV6aWdrRWN4bV9OQ3g4UzBfQlRwaUFDVE9xRVJEWUUteDZTbFBZYUFNVWVUaklqbFRaWnNjRWJ1STRhZEY2akhVb0Y3VEhZNHhNRUJGRmxmVDRaeUd1aVdSdWxVUHRIMEE?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 11:56:25 GMT",
+      "isoDate": "2026-12-23T11:56:25.000Z",
+      "source": "Fraksi PKS",
+      "sourceUrl": "https://fraksi.pks.id"
+    },
+    {
+      "title": "TLKM Bekali UMKM Surabaya Keterampilan AI Pacu Daya Saing Produk Lokal di Pasar Digital",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVEtVS1h0OXQ0TGM3SXFUOFhnbmgyN1VQSjZTTzN3X2ZZNFpfX29yVlVjWVp5aGV1QUNja2RFMlJwcDU4NC1NSXJEb04xQ0dvM1pDN3hTZVNqa3lEelF4NjZXdkJHbnQxVmV4cjUzREl1Z2hPc2VTX19TR0k1b0dmNUpCZy0wcU1Fdmp6WndmS0tHNElrSTRSRFVCWnlYUXZTb2FKV2pkWDBJekVJaFREWEpYWk1hU1FMQUdpTWd6NTZUUQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 15:07:00 GMT",
+      "isoDate": "2026-12-23T15:07:00.000Z",
+      "source": "Pasardana",
+      "sourceUrl": "https://pasardana.id"
+    },
+    {
       "title": "China Threatens Retaliation Over US Restrictions on AI Chip Exports",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmRKN3NxR2lzYjFRMGhjSnBCY0ZEUXB2Z09ZbERtZVdIOGw1OEZlQkota3ZaSW9YbmljWFNWMnhKWmFuTUJiaXREVUM5TDRiOUptNXVNdkNSVFBHWFRhN080Q0RWeHVJbWRLQWxsM0Njb25uWUhZWXNHQk1Ob0JYd3d5aTdHajNyYUk1R2VqajFSTFpzeXJuWGxVUTZ4YlFSNGgzMDF0enB5SWk5d3dFcWloZw?oc=5",
       "pubDate": "Wed, 23 Dec 2026 14:42:00 GMT",
@@ -53,12 +61,12 @@
       "sourceUrl": "https://timesindonesia.co.id"
     },
     {
-      "title": "Telkom Bekali UMKM Surabaya Keterampilan AI untuk Perkuat Daya Saing Digital",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUFXMlQtVnBBX0M1Tm85MHdDbzdOWEJpd0FfVHpzRWVQQmt1bTctalN0WjJlQzlXQjBTdFFvakd4djFPc1c2dGR4NDZfbXZwbTkxU3NETmozekQxUTc4c21SbU9mRGNfQmYyVEtUNFpydm5ZWExnbHZzMUE0RHZpaEk1SmxPdXBBRjVMTkRUWlpDalNoVWRhM0ZNdE5HVzQ1aTZUcklDeF9VZ19adGQ2TVRMbU9GZw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 09:11:04 GMT",
-      "isoDate": "2026-12-23T09:11:04.000Z",
-      "source": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "sourceUrl": "https://kominfo.jatimprov.go.id"
+      "title": "Teknologi Bukan Lagi Pilihan, Melainkan Kebutuhan dalam Kehidupan Modern Halaman 1",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRThKckhLTldOcFZhaUZ6WnN6V0Z2aVNxUlJPczhVaXBocXFreHAtRUJBbGxlVEc2MEVXV042YjJYZ2s1RWxNVVZWZElGQklLbHgzZlM2Q0t1blBieW9xbU1zQ1NDYWtFRGlpdmdfZV95MUtxaEZiQWl4cWNNXy1wUUJjTnhDQWZGUlRydUZDUzZWeVlXRTZGbWhPNHBpZU9rOUhDbmZyYlB3T3Z6Ul9CUGpmeDRtMzZHNzZfZXF4dWkxS2ZLd05WeV91QUpHZmY1Z2lxRlBHVW4?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 15:19:30 GMT",
+      "isoDate": "2026-12-23T15:19:30.000Z",
+      "source": "Kompasiana.com",
+      "sourceUrl": "https://www.kompasiana.com"
     },
     {
       "title": "SMKN 1 Kalianget Gelar Spektakuler Teknologi dan Bazar, Tampilkan Inovasi dan Kreativitas Siswa",
@@ -69,12 +77,12 @@
       "sourceUrl": "https://sumenepkab.go.id"
     },
     {
-      "title": "Teknologi Bukan Lagi Pilihan, Melainkan Kebutuhan dalam Kehidupan Modern Halaman 1",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRThKckhLTldOcFZhaUZ6WnN6V0Z2aVNxUlJPczhVaXBocXFreHAtRUJBbGxlVEc2MEVXV042YjJYZ2s1RWxNVVZWZElGQklLbHgzZlM2Q0t1blBieW9xbU1zQ1NDYWtFRGlpdmdfZV95MUtxaEZiQWl4cWNNXy1wUUJjTnhDQWZGUlRydUZDUzZWeVlXRTZGbWhPNHBpZU9rOUhDbmZyYlB3T3Z6Ul9CUGpmeDRtMzZHNzZfZXF4dWkxS2ZLd05WeV91QUpHZmY1Z2lxRlBHVW4?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 15:19:30 GMT",
-      "isoDate": "2026-12-23T15:19:30.000Z",
-      "source": "Kompasiana.com",
-      "sourceUrl": "https://www.kompasiana.com"
+      "title": "Telkom Bekali UMKM Surabaya Keterampilan AI untuk Perkuat Daya Saing Digital",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUFXMlQtVnBBX0M1Tm85MHdDbzdOWEJpd0FfVHpzRWVQQmt1bTctalN0WjJlQzlXQjBTdFFvakd4djFPc1c2dGR4NDZfbXZwbTkxU3NETmozekQxUTc4c21SbU9mRGNfQmYyVEtUNFpydm5ZWExnbHZzMUE0RHZpaEk1SmxPdXBBRjVMTkRUWlpDalNoVWRhM0ZNdE5HVzQ1aTZUcklDeF9VZ19adGQ2TVRMbU9GZw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 09:11:04 GMT",
+      "isoDate": "2026-12-23T09:11:04.000Z",
+      "source": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+      "sourceUrl": "https://kominfo.jatimprov.go.id"
     },
     {
       "title": "Tim Mahasiswa dan Alumni ITB Rancang Sistem AI untuk Efisiensi Pemeriksaan Klaim JKN, Dahulukan Klaim Berisiko Tanpa Menggantikan Peran Manusia",
@@ -115,14 +123,6 @@
       "isoDate": "2026-12-23T11:45:00.000Z",
       "source": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
       "sourceUrl": "https://kemdiktisaintek.go.id"
-    },
-    {
-      "title": "Morinaga Padukan AI dan Parenting untuk Dukung Generasi Masa Depan",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWTZYX0E1S3djMEUycVllVUdyU0VWODVBT09BaDd4TjlTWnVwUGNfckFfMm9ydzJfUV9JNVpjOWJXalVzbE4wT2xMdFFxY3JUS2lBRmc4UDA3YWZzOC1kS09oT1ljTXlDYXh6Z0RyaENfVVl1aUtvZ2Fiajc1cFdrMS1tNzQ5WkNldFIxcWJwaE1Td3R3MC1LSFhIRUpFeGJrY184OGtSUGR2ZTI0VlpzOGdkMF9MeTJhWkFBZdIBwgFBVV95cUxNNF9McFZLUDctVHFVYmljZ0NvNlFGWDV2YnRDb2pmbGNwMWVuSXVhNThLUDZxamRPUlFhakFlYnhzcEh4TkExcjY3QU5KcDdyT3lEclZVcUVIU3BZY2U4Rnc3bnpEdURkdjFKTGlFa2d4bzdOY0RvWlZ2aDBTa01sYVUyRjIxbzVyN093ai1IYmgxU21vcE1TN19XWDlaUFJ1U0pIM0N3TDlrWGxWVDdMTXcxdDU1aVZjc0hvTnpKcm95Zw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 10:01:54 GMT",
-      "isoDate": "2026-12-23T10:01:54.000Z",
-      "source": "detikHealth",
-      "sourceUrl": "https://health.detik.com"
     }
   ]
 }
