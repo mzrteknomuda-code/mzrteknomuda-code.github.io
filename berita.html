@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=a6fe87e8">
+  <link rel="stylesheet" href="css/style.css?v=2d84a722">
   <script>try{var t=localStorage.getItem('pp-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
 <body>
@@ -39,7 +39,7 @@
       </a>
       <nav class="nav-links" aria-label="Navigasi utama">
         <a href="index.html#artikel">Artikel</a>
-        <a href="berita.html" aria-current="page">Berita Tekno</a>
+        <a href="berita.html?v=2d84a722" aria-current="page">Berita Tekno</a>
         <a href="index.html#tentang">Tentang</a>
       </nav>
       <div class="header-actions">
@@ -81,7 +81,7 @@
       <div class="footer-col">
         <h3>Jelajahi</h3>
         <a href="index.html#artikel">Artikel</a>
-        <a href="berita.html">Berita Tekno</a>
+        <a href="berita.html?v=2d84a722">Berita Tekno</a>
         <a href="index.html#tentang">Tentang</a>
         <a href="privasi.html">Privasi</a>
       </div>
@@ -100,46 +100,8 @@
     </div>
   </footer>
 
-  <script src="js/ads.js?v=a6fe87e8"></script>
-  <script src="js/main.js?v=a6fe87e8"></script>
-  <script>
-  (function(){
-    var list = document.getElementById('news-list');
-    var meta = document.getElementById('news-meta');
-    function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
-    function fmt(iso){
-      if(!iso) return '';
-      try{ return new Intl.DateTimeFormat('id-ID',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Asia/Jakarta'}).format(new Date(iso)); }
-      catch(e){ return iso; }
-    }
-    fetch('js/news.json?_=' + Date.now())
-      .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
-      .then(function(data){
-        var items = data.items || [];
-        if(meta) meta.textContent = items.length + ' berita · diperbarui ' + fmt(data.updatedAt);
-        if(!items.length){ list.innerHTML = '<p class="muted">Belum ada berita. Coba muat ulang sebentar lagi.</p>'; return; }
-        list.innerHTML = items.map(function(it){
-          var host = it.source || '';
-          var date = fmt(it.isoDate || it.pubDate);
-          return '<article class="news-card reveal">' +
-            '<a class="news-link" href="'+esc(it.link)+'" target="_blank" rel="noopener nofollow">' +
-              '<div class="news-body">' +
-                '<div class="news-meta"><span class="news-source">'+esc(host)+'</span>' + (date?'<span class="dot-sep" aria-hidden="true">•</span><time datetime="'+esc(it.isoDate||'')+'">'+esc(date)+'</time>':'') + '</div>' +
-                '<h2 class="news-title">'+esc(it.title)+'</h2>' +
-                '<span class="news-cta">Baca di sumber <span aria-hidden="true">↗</span></span>' +
-              '</div>' +
-            '</a>' +
-          '</article>';
-        }).join('');
-        if(typeof window.initReveal==='function') window.initReveal();
-        // trigger reveal manually for simple case
-        document.querySelectorAll('.news-card.reveal').forEach(function(el){ el.classList.add('is-visible'); });
-      })
-      .catch(function(e){
-        list.innerHTML = '<p class="muted">Gagal memuat berita. <button class="btn btn-ghost" type="button" onclick="location.reload()">Coba lagi</button></p>';
-        if(meta) meta.textContent = 'Gagal memuat.';
-      });
-  })();
-  </script>
+  <script src="js/ads.js?v=2d84a722"></script>
+  <script src="js/main.js?v=2d84a722"></script>
+  <script src="js/news-widget.js?v=2d84a722"></script>
 </body>
 </html>
