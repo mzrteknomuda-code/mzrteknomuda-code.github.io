@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="google-site-verification" content="-xG6SnWP4HLsCC2RNPR72CJ9ZoR-0XhbtYbgP0KOrJk" />
+  <meta name="google-adsense-account" content="ca-pub-5758876849908095">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5758876849908095" crossorigin="anonymous"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jinakkan Fetch API dengan State yang Rapi — Piksel Pop</title>
+  <meta name="description" content="Berhenti mengabaikan status request. Pelajari cara mengelola state loading, sukses, dan error saat menggunakan Fetch API agar aplikasi kamu tidak membingungkan pengguna.">
+  <meta name="theme-color" content="#FFF7EC">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎈</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2f69f4ac">
+  <script>try{var t=localStorage.getItem('pp-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+  <link rel="canonical" href="https://mzrteknomuda-code.github.io/post-jinakkan-fetch-api-dengan-state-yang-rapi.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Piksel Pop">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Jinakkan Fetch API dengan State yang Rapi">
+  <meta property="og:description" content="Berhenti mengabaikan status request. Pelajari cara mengelola state loading, sukses, dan error saat menggunakan Fetch API agar aplikasi kamu tidak membingungkan pengguna.">
+  <meta property="og:url" content="https://mzrteknomuda-code.github.io/post-jinakkan-fetch-api-dengan-state-yang-rapi.html">
+  <meta property="og:image" content="https://mzrteknomuda-code.github.io/assets/og-piksel-pop.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jinakkan Fetch API dengan State yang Rapi">
+  <meta name="twitter:description" content="Berhenti mengabaikan status request. Pelajari cara mengelola state loading, sukses, dan error saat menggunakan Fetch API agar aplikasi kamu tidak membingungkan pengguna.">
+  <meta name="twitter:image" content="https://mzrteknomuda-code.github.io/assets/og-piksel-pop.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://mzrteknomuda-code.github.io/#website","url":"https://mzrteknomuda-code.github.io/","name":"Piksel Pop","inLanguage":"id"},{"@type":"Organization","@id":"https://mzrteknomuda-code.github.io/#organization","name":"Piksel Pop","url":"https://mzrteknomuda-code.github.io/"},{"@type":"WebPage","@id":"https://mzrteknomuda-code.github.io/post-jinakkan-fetch-api-dengan-state-yang-rapi.html#webpage","url":"https://mzrteknomuda-code.github.io/post-jinakkan-fetch-api-dengan-state-yang-rapi.html","name":"Jinakkan Fetch API dengan State yang Rapi","description":"Berhenti mengabaikan status request. Pelajari cara mengelola state loading, sukses, dan error saat menggunakan Fetch API agar aplikasi kamu tidak membingungkan pengguna.","isPartOf":{"@id":"https://mzrteknomuda-code.github.io/#website"},"inLanguage":"id","datePublished":"2026-12-23","dateModified":"2026-12-23"},{"@type":"Article","@id":"https://mzrteknomuda-code.github.io/post-jinakkan-fetch-api-dengan-state-yang-rapi.html#article","headline":"Jinakkan Fetch API dengan State yang Rapi","description":"Berhenti mengabaikan status request. Pelajari cara mengelola state loading, sukses, dan error saat menggunakan Fetch API agar aplikasi kamu tidak membingungkan pengguna.","image":["https://mzrteknomuda-code.github.io/assets/og-piksel-pop.png"],"datePublished":"2026-12-23","dateModified":"2026-12-23","author":{"@type":"Organization","name":"Tim Piksel Pop"},"publisher":{"@id":"https://mzrteknomuda-code.github.io/#organization"},"mainEntityOfPage":{"@id":"https://mzrteknomuda-code.github.io/post-jinakkan-fetch-api-dengan-state-yang-rapi.html#webpage"},"articleSection":"Kode","keywords":"javascript, webdev, frontend, fetch-api","inLanguage":"id"}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#post">Lompat ke konten</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Piksel Pop, beranda">
+        <span class="brand-mark" aria-hidden="true">🎈</span>
+        <span class="brand-text">Piksel<span class="brand-pop">Pop</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="index.html#artikel">Artikel</a>
+        <a href="berita.html?v=2d84a722">Berita Tekno</a>
+        <a href="index.html#tentang">Tentang</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Ganti tema">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="post" data-static="true"><article class="post"><header class="post-hero wrap-narrow"><a class="back-link" href="index.html#artikel">← Semua artikel</a><div class="post-cat-row"><span class="post-cat" style="--g1:#57C7FF;--g2:#7C5CFF">Kode</span><span class="post-read">3 menit baca</span></div><h1 class="post-title">Jinakkan Fetch API dengan State yang Rapi</h1><p class="post-lede">Berhenti mengabaikan status request. Pelajari cara mengelola state loading, sukses, dan error saat menggunakan Fetch API agar aplikasi kamu tidak membingungkan pengguna.</p><div class="post-meta"><span class="avatar" aria-hidden="true">T</span><div class="post-author"><strong>Tim Piksel Pop</strong><span>23 Des 2026</span></div><button class="icon-btn share-btn" type="button" data-copy aria-label="Salin link artikel">🔗</button></div><div class="post-cover" style="--g1:#57C7FF;--g2:#7C5CFF"><span aria-hidden="true">🚀</span></div></header><div class="article-body wrap-narrow"><div class="prose"><p>Saat pertama kali belajar <code>fetch</code>, mungkin kamu hanya fokus pada mendapatkan data. Tapi, kenyataan di lapangan berkata lain. Koneksi internet bisa saja lemot, server bisa tumbang, atau data yang dikirim tidak sesuai harapan. Jika kamu tidak menangani status tersebut, aplikasi kamu akan terlihat rusak di mata pengguna.</p><h2>Satu State untuk Menguasai Semua</h2><p>Saya biasanya menggunakan <em>state</em> objek sederhana untuk memantau perjalanan data. Daripada membuat variabel terpisah untuk setiap status, gabungkan mereka agar logika kode lebih mudah diikuti:</p><pre><code>const [data, setData] = useState({ loading: false, result: null, error: null });</code></pre><h2>Tiga Langkah Menangani Request</h2><p>Setiap kali melakukan <em>fetch</em>, pastikan kamu melewati tiga tahapan ini:</p><ul><li><strong>Loading:</strong> Set <code>loading</code> menjadi <code>true</code> sebelum menjalankan <em>fetch</em>. Jangan lupa sembunyikan pesan error sebelumnya.</li><li><strong>Sukses:</strong> Jika respons OK, update <code>result</code> dengan data yang diterima dan ubah <code>loading</code> menjadi <code>false</code>.</li><li><strong>Gagal:</strong> Di blok <code>catch</code>, simpan pesan error agar pengguna tahu apa yang terjadi.</li></ul><p>Contoh implementasi sederhananya:</p><pre><code>async function fetchData() { setData({ loading: true, result: null, error: null }); try { const res = await fetch('https://api.contoh.com/data'); if (!res.ok) throw new Error('Gagal memuat data'); const json = await res.json(); setData({ loading: false, result: json, error: null }); } catch (err) { setData({ loading: false, result: null, error: err.message }); } }</code></pre><h2>Jangan Lupa Feedback Pengguna</h2><p>Kode di atas tidak akan berguna jika tidak ada UI yang merepresentasikan status tersebut. Selalu tampilkan indikator loading (seperti spinner) atau pesan error yang ramah. Ingat, pengguna tidak tahu apa yang terjadi di balik layar kecuali kamu memberitahu mereka. Cukup beri pesan singkat seperti <em>"Waduh, koneksi sedang bermasalah"</em> daripada membiarkan layar kosong begitu saja.</p><blockquote>Jangan biarkan aplikasi kamu membisu saat proses sedang berjalan. Berikan kepastian pada pengguna lewat antarmuka yang responsif.</blockquote><p>Dengan membiasakan pola ini, kode kamu akan jauh lebih tangguh dan mudah di-<em>debug</em> saat terjadi masalah di sisi server.</p></div><div class="post-end"><span class="post-end-emoji" aria-hidden="true">🎉</span><p>Selesai! Kalau tulisan ini berguna, bagikan ke satu teman ya.</p><div class="post-end-actions"><button class="btn btn-ghost" type="button" data-copy>🔗 Salin link</button><a class="btn btn-primary" href="index.html#artikel">Baca artikel lain</a></div></div></div></article><div class="wrap-narrow ad-after-article"><div class="ad-slot" data-ad="infeed" aria-label="Slot iklan"></div></div><section class="related"><div class="wrap related-inner"><div class="section-head"><h2 class="section-title">Masih hangat <span class="spark" aria-hidden="true">✺</span></h2><a class="link-more" href="index.html#artikel">Lihat semua</a></div><div class="grid"><article class="card reveal" style="transition-delay:0ms"><a class="card-link" href="post-termux-terminal-linux-di-android-untuk-belajar-dan-bekerja.html"><div class="card-cover" style="--g1:#10B981;--g2:#0F766E"><span class="card-emoji" aria-hidden="true">📱</span><span class="card-cat">Kode</span></div><div class="card-body"><h3 class="card-title">Termux: Terminal Linux di Android untuk Belajar dan Bekerja</h3><p class="card-excerpt">Panduan lengkap Termux di Android: instal paket, perintah dasar, Git/SSH, Python/Node, otomasi, tmux, backup, sampai tips aman—tanpa root.</p><div class="card-meta"><span>23 Des 2026</span><span class="dot-sep" aria-hidden="true">•</span><span>10 menit baca</span></div></div></a></article><article class="card reveal" style="transition-delay:55ms"><a class="card-link" href="post-membaca-pesan-error-javascript-tanpa-harus-panik.html"><div class="card-cover" style="--g1:#57C7FF;--g2:#FF6B6B"><span class="card-emoji" aria-hidden="true">🚀</span><span class="card-cat">Kode</span></div><div class="card-body"><h3 class="card-title">Membaca Pesan Error JavaScript Tanpa Harus Panik</h3><p class="card-excerpt">Pesan error JavaScript bukan musuh, melainkan petunjuk arah. Pelajari cara tenang dan efektif membedah bug kode kamu tanpa harus stres berlebihan.</p><div class="card-meta"><span>15 Des 2026</span><span class="dot-sep" aria-hidden="true">•</span><span>3 menit baca</span></div></div></a></article><article class="card reveal" style="transition-delay:110ms"><a class="card-link" href="post-async-await-pusing.html"><div class="card-cover" style="--g1:#FFD93D;--g2:#FF6B6B"><span class="card-emoji" aria-hidden="true">⚡</span><span class="card-cat">Kode</span></div><div class="card-body"><h3 class="card-title">Memahami async/await Tanpa Pusing</h3><p class="card-excerpt">Kenapa kode JavaScript kadang jalan tidak berurutan? Satu analogi sederhana soal antrean kopi bisa menjelaskannya.</p><div class="card-meta"><span>26 Nov 2026</span><span class="dot-sep" aria-hidden="true">•</span><span>7 menit baca</span></div></div></a></article></div></div></section></main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">🎈</span>
+          <span class="brand-text">Piksel<span class="brand-pop">Pop</span></span>
+        </a>
+        <p>Blog warna-warni soal desain, kode, dan hidup digital. Dibuat sambil ngopi.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Jelajahi</h3>
+        <a href="index.html#artikel">Artikel</a>
+        <a href="berita.html?v=2d84a722">Berita Tekno</a>
+        <a href="index.html#tentang">Tentang</a>
+        <a href="index.html#newsletter">Newsletter</a>
+        <a href="privasi.html">Privasi</a>
+      </div>
+      <div class="footer-col">
+        <h3>Ikuti</h3>
+        <a href="https://www.youtube.com/@PikselPop" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.instagram.com/pikselpop2026?avpt=MjVxdXNqdWMxazdy" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://tiktok.com/@mzr.cliper" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://x.com/zulhend57838788" target="_blank" rel="noopener">X / Twitter</a>
+        <a href="https://github.com/mzrteknomuda-code" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Piksel Pop. Dibuat dengan ☕ dan CSS.</span>
+      <span>100% HTML, CSS, JS polos.</span>
+    </div>
+  </footer>
+
+  <script src="js/articles.js?v=2f69f4ac"></script>
+  <script src="js/ads.js?v=2f69f4ac"></script>
+  <script>
+    /* URL lama ?id=... dialihkan ke halaman artikel statis yang sudah punya SEO lengkap. */
+    (function () {
+      var id = new URLSearchParams(window.location.search).get("id");
+      if (!id || !/^[a-z0-9-]+$/.test(id) || typeof ARTICLES === "undefined") return;
+      var known = ARTICLES.some(function (a) { return a.id === id; });
+      if (known) window.location.replace("post-" + id + ".html");
+    })();
+  </script>
+  <script src="js/main.js?v=2f69f4ac"></script>
+</body>
+</html>

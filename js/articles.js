@@ -459,5 +459,19 @@ pwd</code></pre>
       </ul>
       <blockquote>Termux bukan pengganti laptop untuk semua pekerjaan, tapi ia cara paling praktis untuk membiasakan diri dengan terminal—kapan saja, di perangkat yang selalu ada di tangan.</blockquote>
       <p>Mulailah dari satu tujuan kecil: atur paket dasar, buat folder proyek, lalu coba satu skrip atau satu repositori Git. Begitu perintah dasar terasa biasa, terminal jadi alat yang menenangkan, bukan menakutkan.</p>`
+  },
+
+  {
+    id: "jinakkan-fetch-api-dengan-state-yang-rapi",
+    title: "Jinakkan Fetch API dengan State yang Rapi",
+    excerpt: "Berhenti mengabaikan status request. Pelajari cara mengelola state loading, sukses, dan error saat menggunakan Fetch API agar aplikasi kamu tidak membingungkan pengguna.",
+    category: "Kode",
+    emoji: "🚀",
+    colors: ["#57C7FF", "#7C5CFF"],
+    date: "2026-12-23",
+    readTime: 3,
+    author: "Tim Piksel Pop",
+    tags: ["javascript", "webdev", "frontend", "fetch-api"],
+    content: `<p>Saat pertama kali belajar <code>fetch</code>, mungkin kamu hanya fokus pada mendapatkan data. Tapi, kenyataan di lapangan berkata lain. Koneksi internet bisa saja lemot, server bisa tumbang, atau data yang dikirim tidak sesuai harapan. Jika kamu tidak menangani status tersebut, aplikasi kamu akan terlihat rusak di mata pengguna.</p><h2>Satu State untuk Menguasai Semua</h2><p>Saya biasanya menggunakan <em>state</em> objek sederhana untuk memantau perjalanan data. Daripada membuat variabel terpisah untuk setiap status, gabungkan mereka agar logika kode lebih mudah diikuti:</p><pre><code>const [data, setData] = useState({ loading: false, result: null, error: null });</code></pre><h2>Tiga Langkah Menangani Request</h2><p>Setiap kali melakukan <em>fetch</em>, pastikan kamu melewati tiga tahapan ini:</p><ul><li><strong>Loading:</strong> Set <code>loading</code> menjadi <code>true</code> sebelum menjalankan <em>fetch</em>. Jangan lupa sembunyikan pesan error sebelumnya.</li><li><strong>Sukses:</strong> Jika respons OK, update <code>result</code> dengan data yang diterima dan ubah <code>loading</code> menjadi <code>false</code>.</li><li><strong>Gagal:</strong> Di blok <code>catch</code>, simpan pesan error agar pengguna tahu apa yang terjadi.</li></ul><p>Contoh implementasi sederhananya:</p><pre><code>async function fetchData() { setData({ loading: true, result: null, error: null }); try { const res = await fetch('https://api.contoh.com/data'); if (!res.ok) throw new Error('Gagal memuat data'); const json = await res.json(); setData({ loading: false, result: json, error: null }); } catch (err) { setData({ loading: false, result: null, error: err.message }); } }</code></pre><h2>Jangan Lupa Feedback Pengguna</h2><p>Kode di atas tidak akan berguna jika tidak ada UI yang merepresentasikan status tersebut. Selalu tampilkan indikator loading (seperti spinner) atau pesan error yang ramah. Ingat, pengguna tidak tahu apa yang terjadi di balik layar kecuali kamu memberitahu mereka. Cukup beri pesan singkat seperti <em>"Waduh, koneksi sedang bermasalah"</em> daripada membiarkan layar kosong begitu saja.</p><blockquote>Jangan biarkan aplikasi kamu membisu saat proses sedang berjalan. Berikan kepastian pada pengguna lewat antarmuka yang responsif.</blockquote><p>Dengan membiasakan pola ini, kode kamu akan jauh lebih tangguh dan mudah di-<em>debug</em> saat terjadi masalah di sisi server.</p>`
   }
 ];

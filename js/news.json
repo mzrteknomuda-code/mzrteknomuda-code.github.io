@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:00:02.494Z",
+  "updatedAt": "2026-12-23T15:00:08.932Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
@@ -37,6 +37,22 @@
       "sourceUrl": "https://fraksi.pks.id"
     },
     {
+      "title": "China Threatens Retaliation Over US Restrictions on AI Chip Exports",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmRKN3NxR2lzYjFRMGhjSnBCY0ZEUXB2Z09ZbERtZVdIOGw1OEZlQkota3ZaSW9YbmljWFNWMnhKWmFuTUJiaXREVUM5TDRiOUptNXVNdkNSVFBHWFRhN080Q0RWeHVJbWRLQWxsM0Njb25uWUhZWXNHQk1Ob0JYd3d5aTdHajNyYUk1R2VqajFSTFpzeXJuWGxVUTZ4YlFSNGgzMDF0enB5SWk5d3dFcWloZw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 14:42:00 GMT",
+      "isoDate": "2026-12-23T14:42:00.000Z",
+      "source": "TIMES Indonesia",
+      "sourceUrl": "https://timesindonesia.co.id"
+    },
+    {
+      "title": "OpenAI Hentikan Eksperimen setelah Agen AI Prioritaskan Tujuan Sendiri",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kbngyYlppdmZzV1FTaWF3Z2pWWEp3RTRPUEc5R3BmOWhMMnNBOTFmVV95b0ZScUVGa0lTS1RuRXFXeFdLd3E1WDV2VmF1T3YyX2s1WXRDV3J3NGx2dlBTamVzWE9wWmM?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 13:57:42 GMT",
+      "isoDate": "2026-12-23T13:57:42.000Z",
+      "source": "NHKニュース",
+      "sourceUrl": "https://www3.nhk.or.jp"
+    },
+    {
       "title": "AI dan Imajinasi akan Masa Depan",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOGRRdnRTNmVaSHMtcHdCVk1nTzQxclZZODNyV29MQUhuMjE3dXYwdllPRkFTRElTY2d6Yk91NkVjSVJRZ1ptZ0dxbmY3TzhsakV6VG5OSndlRnBsVHdvU0lvR2NyQkMwNUpsYWhJRjh5ZE9VTnkwM2RYWkNXTHRhTUJvamZpZw?oc=5",
       "pubDate": "Wed, 23 Dec 2026 09:18:51 GMT",
@@ -51,6 +67,14 @@
       "isoDate": "2026-12-23T09:46:56.000Z",
       "source": "Website | Kabupaten Sumenep",
       "sourceUrl": "https://sumenepkab.go.id"
+    },
+    {
+      "title": "LG Hadirkan Kulkas Mult Door Fit&Max Berkapasitas 580 Liter dengan Teknologi AI",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3BDRm0wSlBucE1ZaW1pSGhJbVFoWEQyc3RuTkdud3MxeHh2WXJFaGYya2lCbEhtc2FMWEg3NllKaWZ4V04ycE5NdWdSa3lKem5vUldMU2JrU3VPWEMtNVZLUUNrbHhVdkNkMHN4LU13OXBHbXk2bjVXS1RtSEhtcEx0S19nTFZ0c3NWZW9ONTRQc0RjZG5oa1B0MFBkTUpmNllEREtiTW80aDNqSXVMOG0xU0E1d9IBuwFBVV95cUxQTUNiZ05uZ0RDdy1CeUpzcThTeUplTjVGcGJOWml2OEhxREhfNzdZX2RzcHB5YU9XRXg2NjNNa1ZwYlk3cjhlbl9NVmszZnRfUHpPSXA5b3dFdXRtSWVSekYxaTZzQ2JPb0VmVUpXNERpWTVYZVFqcXVMRVpsVENDZ25GTHdJUkNlbUEtVFlrUkZLTlpuRVhOUzJyVVJKV0J0WGp4VjJ5N0dEVVJIZDBuY2k2MGQ1WWhqbV9j?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 13:30:00 GMT",
+      "isoDate": "2026-12-23T13:30:00.000Z",
+      "source": "Koran Jakarta",
+      "sourceUrl": "https://koran-jakarta.com"
     },
     {
       "title": "Tim Mahasiswa dan Alumni ITB Rancang Sistem AI untuk Efisiensi Pemeriksaan Klaim JKN, Dahulukan Klaim Berisiko Tanpa Menggantikan Peran Manusia",
@@ -69,14 +93,6 @@
       "sourceUrl": "https://kemdiktisaintek.go.id"
     },
     {
-      "title": "LG Hadirkan Kulkas Mult Door Fit&Max Berkapasitas 580 Liter dengan Teknologi AI",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3BDRm0wSlBucE1ZaW1pSGhJbVFoWEQyc3RuTkdud3MxeHh2WXJFaGYya2lCbEhtc2FMWEg3NllKaWZ4V04ycE5NdWdSa3lKem5vUldMU2JrU3VPWEMtNVZLUUNrbHhVdkNkMHN4LU13OXBHbXk2bjVXS1RtSEhtcEx0S19nTFZ0c3NWZW9ONTRQc0RjZG5oa1B0MFBkTUpmNllEREtiTW80aDNqSXVMOG0xU0E1d9IBuwFBVV95cUxQTUNiZ05uZ0RDdy1CeUpzcThTeUplTjVGcGJOWml2OEhxREhfNzdZX2RzcHB5YU9XRXg2NjNNa1ZwYlk3cjhlbl9NVmszZnRfUHpPSXA5b3dFdXRtSWVSekYxaTZzQ2JPb0VmVUpXNERpWTVYZVFqcXVMRVpsVENDZ25GTHdJUkNlbUEtVFlrUkZLTlpuRVhOUzJyVVJKV0J0WGp4VjJ5N0dEVVJIZDBuY2k2MGQ1WWhqbV9j?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 13:30:00 GMT",
-      "isoDate": "2026-12-23T13:30:00.000Z",
-      "source": "Koran Jakarta",
-      "sourceUrl": "https://koran-jakarta.com"
-    },
-    {
       "title": "Menakar Peran AI dalam Peradilan, Ketua Hakim Negara Malaysia Ingatkan Batas Kemampuan Teknologi",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT0E0Uk1oS05GWHFyaHNoZW5QSzZXbFlHWWxpOW9YSlBzQUR4N0dEVnlWeS1wdTVHTjBMRGZRVmpfN2dTX3JxWngwaFRxUkJGU2lGTDV1dnBRbnNnWU1uTnliZk1MOXprVEUtX00zbncwZkVRUW1PUDNkaGpxbG5HeFZOaWtFZzljRG5oazNrYkxHOTlCNUxNY2ZBS1E3RmoxM3VIWW9Td3h0LTNXU0NOcTIzeFRtdTQ?oc=5",
       "pubDate": "Wed, 23 Dec 2026 03:45:07 GMT",
@@ -93,14 +109,6 @@
       "sourceUrl": "https://health.detik.com"
     },
     {
-      "title": "China Berangus Konten AI Bermasalah",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qNl9lc3k5eGlxclpKaWU0WkhlV3BMQzNXQVFDTDAwa3VhOFRYbGVWQmsyUjlvNENHLXB1bGxvTlg5STBSZ0lxc1dzRDFHU09uWGZGTmNXRDJ2ekc4WVBMMFVZb3RsbDRYYVBKR2tVVjlkRnM?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 06:24:13 GMT",
-      "isoDate": "2026-12-23T06:24:13.000Z",
-      "source": "Kompas.id",
-      "sourceUrl": "https://www.kompas.id"
-    },
-    {
       "title": "Tokenisasi Buka Akses ke Saham Perusahaan AI Global Lewat Aset Kripto",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRUJaenQyUDdHdFpUeXBTYUlDZ243LWhBMERsbGR4bXgxT3BYNTgxQXVfMXlpbWtCUmFCYUU4STl2UVdKNkVrVWhBYTVQVDc3VUFEaDJKSEFqd2stdDNkeHdHTk8ycDJpTWloZHdKbW9EN3Vrb0hxMk9JaHMyMVZGd3FJYzA2Zm5UNmt0YkdONk0zeWRMTGZmLTB5UTE2QmVfb3B2YzBNMzBzcmZablBJdmhabThkY1U3RTZWYVZGWkRCS1pLMWpGMWlBQ2xGQ0h3TTdFZFFZYkl6UQ?oc=5",
       "pubDate": "Wed, 23 Dec 2026 13:17:00 GMT",
@@ -109,20 +117,12 @@
       "sourceUrl": "http://money.kompas.com"
     },
     {
-      "title": "Kenali AI, Generasi Muda Jakarta Utara Dibekali Keterampilan Digital Masa Depan",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd3AyT2cxd0RlZ2hBQVFaQ1k5MEoxZ3NUNWYzT1lqcmdTUktXRUsycHVVek13QVlnQWJ5endVNDR3Rm4wb0N5R3FlSUdFSHdCdGlQMjhJT2cxTmxVYUMyM0Z6ci1ua2R3UFV3MHIwOTItcmxxOU9vdGRjY3lyMTRVMkREUGxEZUw3cjh4MnBNQ0YwcW95b1F4R2JXelpEdkZweDVwMFpOeHVBbVJrSnR5S1l2TFJSTXl6UGZF?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 05:21:54 GMT",
-      "isoDate": "2026-12-23T05:21:54.000Z",
-      "source": "DKI Jakarta",
-      "sourceUrl": "https://utara.jakarta.go.id"
-    },
-    {
-      "title": "Gelar Pelatihan, Ditjen PPTR Tingkatkan Pengawasan Tata Ruang melalui Pemanfaatan Teknologi GeoAI",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYkhYWFRoaWxscTJVUThBR0VCWTdjZTBrWWN3ZHg5RmJCOG1KUUNJSWhvSDMzQU5LY2NPa1JwalVhTWk2UXF4VENxUFVSVHlfb2VOUjA0RTY0OFVxRzVuMFh6b2RVaEpRVHpIN2FGc3dOTFZ2N1BueW5JUUxCaEUzZFBkOURjSVdROEh0YWRveEkxZjZBYklwdDIwQURMaEJYeGVRaVJ0bTRfMW5RXzZjcGlXenVOSUhLMXljVVJ5QkNyQ0k4LUpv?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 05:04:20 GMT",
-      "isoDate": "2026-12-23T05:04:20.000Z",
-      "source": "ATR/BPN",
-      "sourceUrl": "https://www.atrbpn.go.id"
+      "title": "China Berangus Konten AI Bermasalah",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qNl9lc3k5eGlxclpKaWU0WkhlV3BMQzNXQVFDTDAwa3VhOFRYbGVWQmsyUjlvNENHLXB1bGxvTlg5STBSZ0lxc1dzRDFHU09uWGZGTmNXRDJ2ekc4WVBMMFVZb3RsbDRYYVBKR2tVVjlkRnM?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 06:24:13 GMT",
+      "isoDate": "2026-12-23T06:24:13.000Z",
+      "source": "Kompas.id",
+      "sourceUrl": "https://www.kompas.id"
     }
   ]
 }
