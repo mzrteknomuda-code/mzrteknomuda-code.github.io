@@ -1,88 +1,16 @@
 {
-  "updatedAt": "2026-12-23T09:23:36.484Z",
+  "updatedAt": "2026-12-23T12:01:49.330Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
   "items": [
     {
-      "title": "Tim Mahasiswa dan Alumni ITB Rancang Sistem AI untuk Efisiensi Pemeriksaan Klaim JKN, Dahulukan Klaim Berisiko Tanpa Menggantikan Peran Manusia",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSlM4ZVJRWUViSG91VGV6V3g4OGVvWUZyRFRZR3lNZ0hBWmNGeGJTNWozaFpJWjJTTkYyd3VIeS1IMG1FTWR6UzNTd3JINWdNc3NieGJsNDRCR0x4d3ZqQTZ0XzFwWlR6em54MXI2UllTOW5OU2MwX1A2Q2w1c2RZVENSLUFrSzVra0NoR05JTmotdUFxZ0pJM2ZfZE4xWkZhUDRkbTF1WnJpOHZsSlA0REhQaEJqYlA3QThiekp6WFMwOUJsMGFHUnJXc1I3XzRNZ0o3MWRVdWloQ01rU3JKc3IyaUdtRHI4dnlpLVdQUnZWOUdEQkRvcXdwc1VDTFdBaFdv?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 03:06:34 GMT",
-      "isoDate": "2026-12-23T03:06:34.000Z",
-      "source": "Institut Teknologi Bandung",
-      "sourceUrl": "https://itb.ac.id"
-    },
-    {
-      "title": "Rektor UNAIR Tekankan Pentingnya Nurani Kemanusiaan dalam Peradilan Era AI",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjNoQldGWHluam1pUVdBclA4SGVDMm5SdkhybHJEeTZtNUhTWFhJRDNfeFN1MHltSlZFWG9KV0luOURHYkxLVlZ0T1ptRTBHTmtWbEdMX2lnS054N19PWE1RYWJNT0RPUnd0XzRnRm5MemxWOF90bFR6SUFQWjUyUEFCRC1wT09SMENPOHlyM3VpVlFTLUt2MjdWYw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 03:19:57 GMT",
-      "isoDate": "2026-12-23T03:19:57.000Z",
-      "source": "Universitas Airlangga",
-      "sourceUrl": "https://unair.ac.id"
-    },
-    {
-      "title": "Kenali AI, Generasi Muda Jakarta Utara Dibekali Keterampilan Digital Masa Depan",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd3AyT2cxd0RlZ2hBQVFaQ1k5MEoxZ3NUNWYzT1lqcmdTUktXRUsycHVVek13QVlnQWJ5endVNDR3Rm4wb0N5R3FlSUdFSHdCdGlQMjhJT2cxTmxVYUMyM0Z6ci1ua2R3UFV3MHIwOTItcmxxOU9vdGRjY3lyMTRVMkREUGxEZUw3cjh4MnBNQ0YwcW95b1F4R2JXelpEdkZweDVwMFpOeHVBbVJrSnR5S1l2TFJSTXl6UGZF?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 05:21:54 GMT",
-      "isoDate": "2026-12-23T05:21:54.000Z",
-      "source": "DKI Jakarta",
-      "sourceUrl": "https://utara.jakarta.go.id"
-    },
-    {
       "title": "UMS Health Innovation Hackathon 2026 Matangkan Inovasi AI untuk Layanan Kesehatan",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUENKaTRkTzVudkl6MTlRNHhCYzNicUFLbTZobmpyMHV1YlhkcFpBalpYdnJuV0JDaWF3X2dobGlySnVJVmJmbVZUQ25WNnluZ3FLUEhKZUhodnlnamUwcnRwYmJlZC1lRTlOMlR2clJfSHNfY3oxQTA2Vko2a1JrUUtuazVOaUNWVnFNMjJ0MGxWT2ZSazhXNm5NaDBZREYya2FiaEtBOGlVU1Z5TnhhcGtpdk1QLVJUeDUwZGVFRk5UbzA?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 04:49:53 GMT",
-      "isoDate": "2026-12-23T04:49:53.000Z",
+      "pubDate": "Wed, 23 Dec 2026 10:40:24 GMT",
+      "isoDate": "2026-12-23T10:40:24.000Z",
       "source": "Universitas Muhammadiyah Surakarta",
       "sourceUrl": "https://www.ums.ac.id"
-    },
-    {
-      "title": "Kampoeng AI Jepara Resmi Diluncurkan, Jadi Ruang Belajar dan Pengembangan Digital bagi Pelaku UMKM",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMDgyNmxBUmVMQi02Sl9GR1U3M0VQWFh3MnFwNnZ3N0pLQjVfd3VsVGdBVm1sUVpRamgxQ0ZJc1NYWWNDMVd2YVNqTWI4ZnN6R1I2SE5ZekNFWGtlanJmUDAwTEViYTZWNlBVUnoxcnNCeWpJYlY4U0lFeTdjemhPRGJDeWJlSklCMlFEVGFZSGNoZzM2bEpjUWFDVVpPS3NremRtX3NadUkxWk42dlQzU0Y3Y05iSEVvVldGbEtIZ1ZZMHI0?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 08:53:01 GMT",
-      "isoDate": "2026-12-23T08:53:01.000Z",
-      "source": "Jepara Go ID",
-      "sourceUrl": "https://berita.jepara.go.id"
-    },
-    {
-      "title": "AI dan Ruang Tidur Raja di Quai d’Orsay",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb29UZ1JwbXpqczZhbm93R1JEYnk1Z3dzc1lrT0hscDVHazhPc20xVFJsU2hJVjJ4eFdSYlVhRkhkaUFuc0w2YnpqaEVXYUV2ZFJlZ2xjUXhQWE51TnVuaWUzMXZRNWt6dmtpdjYyb09jTnRxRENFUUJwMUZ1cGJDVEhNR1QxbkdfN2Zr?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 07:14:20 GMT",
-      "isoDate": "2026-12-23T07:14:20.000Z",
-      "source": "Kompas.id",
-      "sourceUrl": "https://www.kompas.id"
-    },
-    {
-      "title": "Itera Gandeng RS Urip Sumoharjo Perkuat Pendidikan dan Riset Teknologi Kesehatan",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMk1uWFZ6RmJmUDkwMUR3WHVBckFNblJQTUNLeW5CZ1l5VWdCdFNqMFZzejJReVhFQXlvbEpDTjRaVHBNMExWd2ROTU5pbS1yLXRIRWwxSTZVMmZUaldOSEJHTlBWVnUtNjhsRkhjU0JVYWJvTE9hdXBwaFJzQWNJUjVNNEI0dllRREpEcFZaMFl2VFRVbW93X2NXbmVyTVd2eTFQMnFjUjlkR0M2?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 05:55:53 GMT",
-      "isoDate": "2026-12-23T05:55:53.000Z",
-      "source": "Halaman Utama - ITERA",
-      "sourceUrl": "https://www.itera.ac.id"
-    },
-    {
-      "title": "Government24 Perluas Layanan Publik Berbasis AI dan Dukung Enam Bahasa",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tVFZCN2FHX04wVHlEeERxaG5aTG5haTJSY01LUjNuWDUzNHMzVUxlZjROYTFpRDlMaGExekJnV25OaWFIQ01KdjJoQU4xc3QwWkE4U2x2YkI5a0ZoeDRNbnBiZFVScUg1al9yd0Z6ek1GYnZ0c0hNLQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 05:58:19 GMT",
-      "isoDate": "2026-12-23T05:58:19.000Z",
-      "source": "Korea.net",
-      "sourceUrl": "https://indonesian.korea.net"
-    },
-    {
-      "title": "Pengurus PWI Pokja Banjarbaru Dikukuhkan, AI Jadi Tantangan Baru Dunia Pers",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ0ZaaFlqTnMwRFVrSjh6el9Kbk84NkhfQUI5UldWQk9yeU9aX1ExdmdFd0gwWmt3UnY0cGc5azBYcTNMNGVRQXVfSWlYcXllSlJRZmRZVkNIMWIyLXFLUjFZN3cyejdDcXFRVnhoNnBiOWF0NVBYWnNFYXFTcEx2WWRJXzh2UWxxbFM3cnZUQllNRnc1blFYX0lxV2hWVVRuYkdtRmFJWjh3UXlsUVFya1pPY1BmUDhEVm5NcGlYV3VFT1EtNXc?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 03:31:42 GMT",
-      "isoDate": "2026-12-23T03:31:42.000Z",
-      "source": "Media Center Banjarbaru",
-      "sourceUrl": "https://mediacenter.banjarbarukota.go.id"
-    },
-    {
-      "title": "Dorong Kreativitas Digital, KKN 15 UMKU Latih Siswa MTs Desain Grafis Berbasis AI",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVTFNTllvSzlmSW9NSEdDdUM1MERXSkdDRWp6NUowNVA3azJHSlRnQXhObWFMbXV5WmQtQUJjdTVtV2M5NEhvTU9zQ2dRRGpHZnB4eEIwc2FzQmlsb1J2QjBJVFhKS04ybkNFamZ5RkNEQnk3OUJkaVR4Y2pCLTVsTUhDaDZRcFdZM3Q2ZEI3TDQtTVVGcEVMTFVZbUhhaXl3cVR6enhEZw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 04:57:00 GMT",
-      "isoDate": "2026-12-23T04:57:00.000Z",
-      "source": "Universitas Muhammadiyah Kudus",
-      "sourceUrl": "https://www.umku.ac.id"
     },
     {
       "title": "AI dan Imajinasi akan Masa Depan",
@@ -93,12 +21,12 @@
       "sourceUrl": "https://opini.republika.co.id"
     },
     {
-      "title": "Telkom Dorong UMKM Surabaya Manfaatkan AI untuk Perluas Pasar",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmJLX1Q1d0NKOG5nV2c5NnRIamZ4YnZwUGtBTGtJSndHLTJHMGRYMDhNY1ZGd1ZHa0gyUUJjT01STTMzYjUydHhMaHczOG1iRzhILW5rdjRRT1lmOWdSZVpDT3ZSSlgwU2xOUmdLZ3VsR1NrMkVKQ25mMnVlQ2tNUTFLZTVMNzBJOE5qbDRRYWlFRy1fSmh2M1dackJvajlXZ2FlTzJ5SzhZT2ZLY0dJZXdn0gG3AUFVX3lxTE91MDh2TnhnTmI5QmhSc0Rlb1BINDJQREdpblltSXM2ci1EamZocWo4cTlGaGxFRW9Jam1TSTYtXy1OaTVTdk8xT2xIeHdRUF8yMFNQR3BBcmhNbzhxeU93WGZGTHNtZ1NTMnJiMXZvRllpaE9GSHRQNGEtV1ZGbDEtb180MlNoZFZCVkVmWUZ2eUpMbm1wUjBxcGFTMmdkTWR6WUpFM1R0V0o4YklBM1hGNDBqVFk3Yw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 06:52:16 GMT",
-      "isoDate": "2026-12-23T06:52:16.000Z",
-      "source": "detikInet",
-      "sourceUrl": "https://inet.detik.com"
+      "title": "Sukamta Dorong Pembentukan UU AI, Indonesia Harus Jadi Pengguna Cerdas dan Menuju Kemandirian Teknologi",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLWpaVFQ1ZUt3VVVsR0RYa0RTbmdxaV9yaldDX0hQU0p6bUZ4Wmx0NkpyX3p5cE13RDVwalpNZ3puMzFLeUlLajhYWm5sNE1qcklGUi1TWUVfYm1aMHN0N2JLU1Uydk50TGUycXpPbmVRelV6aWdrRWN4bV9OQ3g4UzBfQlRwaUFDVE9xRVJEWUUteDZTbFBZYUFNVWVUaklqbFRaWnNjRWJ1STRhZEY2akhVb0Y3VEhZNHhNRUJGRmxmVDRaeUd1aVdSdWxVUHRIMEE?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 11:56:25 GMT",
+      "isoDate": "2026-12-23T11:56:25.000Z",
+      "source": "Fraksi PKS",
+      "sourceUrl": "https://fraksi.pks.id"
     },
     {
       "title": "Menakar Peran AI dalam Peradilan, Ketua Hakim Negara Malaysia Ingatkan Batas Kemampuan Teknologi",
@@ -109,18 +37,90 @@
       "sourceUrl": "https://unair.ac.id"
     },
     {
-      "title": "ITB Student Team Designs AI System to Streamline JKN Claims Review, Prioritizing High-Risk Claims Without Replacing Human Decision-Making",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORldkYzYycExZTHlPeEJycUVsSHdLWXRWeEFVdk1seEpROUtmX3VqVmJOUERKRVFIRFhMeHctY3VrNmM4QUNwYlpONk5hVjJ4bXBJNEtTS0ZYcGxYT0NteVB0cnBpODNocEpYZTBxTmtPcVlGYXlvYnc3Tm53Q3FIR1Jzam9SM2doeElfd3BUZ245Vzd6VUlKb0F3dWVudDczYkxOUkxRZ0tOZ3RUbUtwYlYyUUhLTjJNZ3ZWTG5kamh4R2NjaWl3ZU56Z19udkREZm5XbzEyY3YzS294MzFYNmZONHowWVlPRXo2VHIyTkZieGRLLVlOTg?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 03:08:28 GMT",
-      "isoDate": "2026-12-23T03:08:28.000Z",
+      "title": "Tim Mahasiswa dan Alumni ITB Rancang Sistem AI untuk Efisiensi Pemeriksaan Klaim JKN, Dahulukan Klaim Berisiko Tanpa Menggantikan Peran Manusia",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSlM4ZVJRWUViSG91VGV6V3g4OGVvWUZyRFRZR3lNZ0hBWmNGeGJTNWozaFpJWjJTTkYyd3VIeS1IMG1FTWR6UzNTd3JINWdNc3NieGJsNDRCR0x4d3ZqQTZ0XzFwWlR6em54MXI2UllTOW5OU2MwX1A2Q2w1c2RZVENSLUFrSzVra0NoR05JTmotdUFxZ0pJM2ZfZE4xWkZhUDRkbTF1WnJpOHZsSlA0REhQaEJqYlA3QThiekp6WFMwOUJsMGFHUnJXc1I3XzRNZ0o3MWRVdWloQ01rU3JKc3IyaUdtRHI4dnlpLVdQUnZWOUdEQkRvcXdwc1VDTFdBaFdv?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 03:06:34 GMT",
+      "isoDate": "2026-12-23T03:06:34.000Z",
       "source": "Institut Teknologi Bandung",
       "sourceUrl": "https://itb.ac.id"
     },
     {
-      "title": "Teknologi Tidak Bisa Menggantikan Nurani",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yWlJzSXBGWnRDNkhlbS14aENabGtlc2NqVlRMQS12dV94N0hUN0YwZ2hXQWJEMHhfRHJjSGRydGpNbi1kLXFaYXVlTFZ3cGhqZ1luSFhkSGVENHdIb2liTnZQbUdad2pPcWN5cUtn?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 03:24:30 GMT",
-      "isoDate": "2026-12-23T03:24:30.000Z",
+      "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWmNKQnBUQ2Q0b2wzcGd4WWVZRGpUY25rNE9qZjVVS1k1Skd5UnlIQ1dQMktGWEVMXzQ4bXVBUzVPMDhGOEpMTlBfSTEwYmYteGhhMHZLajlyQi1jMTBsaFgwbTFrbllYM1N1MUhZRUthYkY1QlE2YXpYRE9EYzVmS1RpcmtvS1FPZ3JRTTVfUzZ4SkVPOVV2LVJDTVNmbDRNZXZKakVHdk9IVmRyTWhTTjlzTUlfTW8?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 11:45:00 GMT",
+      "isoDate": "2026-12-23T11:45:00.000Z",
+      "source": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "sourceUrl": "https://kemdiktisaintek.go.id"
+    },
+    {
+      "title": "SMKN 1 Kalianget Gelar Spektakuler Teknologi dan Bazar, Tampilkan Inovasi dan Kreativitas Siswa",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObWc5Nl9nYW96ZEJTWF9MX2F4V0hhd0Y5VHgtUU5GYnctekI5dWZCZ2lNSkJqQl9ONDdTNDU3eTI4R2QtUllrSE9KbUd1ODJJRnMxSDBnZnJ6bk9ISnBYNTduZTR5aUNCNVpCczFHVUpKNW1XdmszMGpNOW52M0FOVzhWVW1fb2Z5aXNEa2taVHJLdmFaTVpBLWtlczBUaHFTRlhnTng1bFlnRGl1eG52dTI5NlhpdlJZdVA2aHQyUUtoSTFPTDJBQTJsRQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 09:46:39 GMT",
+      "isoDate": "2026-12-23T09:46:39.000Z",
+      "source": "Website | Kabupaten Sumenep",
+      "sourceUrl": "https://sumenepkab.go.id"
+    },
+    {
+      "title": "Morinaga Padukan AI dan Parenting untuk Dukung Generasi Masa Depan",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWTZYX0E1S3djMEUycVllVUdyU0VWODVBT09BaDd4TjlTWnVwUGNfckFfMm9ydzJfUV9JNVpjOWJXalVzbE4wT2xMdFFxY3JUS2lBRmc4UDA3YWZzOC1kS09oT1ljTXlDYXh6Z0RyaENfVVl1aUtvZ2Fiajc1cFdrMS1tNzQ5WkNldFIxcWJwaE1Td3R3MC1LSFhIRUpFeGJrY184OGtSUGR2ZTI0VlpzOGdkMF9MeTJhWkFBZdIBwgFBVV95cUxNNF9McFZLUDctVHFVYmljZ0NvNlFGWDV2YnRDb2pmbGNwMWVuSXVhNThLUDZxamRPUlFhakFlYnhzcEh4TkExcjY3QU5KcDdyT3lEclZVcUVIU3BZY2U4Rnc3bnpEdURkdjFKTGlFa2d4bzdOY0RvWlZ2aDBTa01sYVUyRjIxbzVyN093ai1IYmgxU21vcE1TN19XWDlaUFJ1U0pIM0N3TDlrWGxWVDdMTXcxdDU1aVZjc0hvTnpKcm95Zw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 10:01:54 GMT",
+      "isoDate": "2026-12-23T10:01:54.000Z",
+      "source": "detikHealth",
+      "sourceUrl": "https://health.detik.com"
+    },
+    {
+      "title": "China Berangus Konten AI Bermasalah",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qNl9lc3k5eGlxclpKaWU0WkhlV3BMQzNXQVFDTDAwa3VhOFRYbGVWQmsyUjlvNENHLXB1bGxvTlg5STBSZ0lxc1dzRDFHU09uWGZGTmNXRDJ2ekc4WVBMMFVZb3RsbDRYYVBKR2tVVjlkRnM?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 06:24:13 GMT",
+      "isoDate": "2026-12-23T06:24:13.000Z",
+      "source": "Kompas.id",
+      "sourceUrl": "https://www.kompas.id"
+    },
+    {
+      "title": "Kenali AI, Generasi Muda Jakarta Utara Dibekali Keterampilan Digital Masa Depan",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd3AyT2cxd0RlZ2hBQVFaQ1k5MEoxZ3NUNWYzT1lqcmdTUktXRUsycHVVek13QVlnQWJ5endVNDR3Rm4wb0N5R3FlSUdFSHdCdGlQMjhJT2cxTmxVYUMyM0Z6ci1ua2R3UFV3MHIwOTItcmxxOU9vdGRjY3lyMTRVMkREUGxEZUw3cjh4MnBNQ0YwcW95b1F4R2JXelpEdkZweDVwMFpOeHVBbVJrSnR5S1l2TFJSTXl6UGZF?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 05:21:54 GMT",
+      "isoDate": "2026-12-23T05:21:54.000Z",
+      "source": "DKI Jakarta",
+      "sourceUrl": "https://utara.jakarta.go.id"
+    },
+    {
+      "title": "Kampoeng AI Jepara Resmi Diluncurkan, Jadi Ruang Belajar dan Pengembangan Digital bagi Pelaku UMKM",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMDgyNmxBUmVMQi02Sl9GR1U3M0VQWFh3MnFwNnZ3N0pLQjVfd3VsVGdBVm1sUVpRamgxQ0ZJc1NYWWNDMVd2YVNqTWI4ZnN6R1I2SE5ZekNFWGtlanJmUDAwTEViYTZWNlBVUnoxcnNCeWpJYlY4U0lFeTdjemhPRGJDeWJlSklCMlFEVGFZSGNoZzM2bEpjUWFDVVpPS3NremRtX3NadUkxWk42dlQzU0Y3Y05iSEVvVldGbEtIZ1ZZMHI0?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 08:53:01 GMT",
+      "isoDate": "2026-12-23T08:53:01.000Z",
+      "source": "Jepara Go ID",
+      "sourceUrl": "https://berita.jepara.go.id"
+    },
+    {
+      "title": "AI, keamanan nasional , dan pergeseran geopolitik militer",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYWxfc3BYbWJ5NjMzYmVnTFVZOVRZcjVmS2NsdmhEak91WUFSajQwZ00zLWY1YkVVZDduMWgzMGtVdUVEM0ZKNC1OVXZmcFRubDhsdjFDc2VqcGd1NUZaVTNZWGJwLU9rVVNVaFpZNmNSS0owYTZvNDA3czMyVTF4QnJYT3pWb3Z2Y0Y2cDVYUWJZb1RZdjlhZjJxeTZVZw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 04:45:00 GMT",
+      "isoDate": "2026-12-23T04:45:00.000Z",
+      "source": "ANTARA News Yogyakarta",
+      "sourceUrl": "https://jogja.antaranews.com"
+    },
+    {
+      "title": "Pemerintah Menonaktifkan Layanan saat Peretas Berbasis AI Mengancam Natal",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaGNSVzZrOEdRZE1Mc01qZ2hSd1libDRqQXk0Z3lBU3gwdVpnYUZONlF5Z3BKekZRLWs4ZnhUbDVCNFRJdE9UVHRjbzdaOFlnbEZKSVAxTFREWnpDMTd0clpDaXJtT0lOa1E4X01ndG1CR1Zmd1FuYXRwc0M3dVFRUDBpWFRPdjNyenVyS2Q1VmI4bDY2by1ORWM0LVdKdFpnaHozbDBBcVB6cGh4VVZsVDhkcmRFNXFWb3NtcUsyNm9Fem1yNFlUTHlOeklOcVRNV1E?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 10:42:30 GMT",
+      "isoDate": "2026-12-23T10:42:30.000Z",
+      "source": "www.fxstreet-id.com",
+      "sourceUrl": "https://www.fxstreet-id.com"
+    },
+    {
+      "title": "Indo Premier Kembangkan Platform Investasi Berbasis AI",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQmFTa0RkYlRJV1ppUExja0RuT3pCdzB4OGp4ZnpKSU5RaW41UXo3blRLVzlUTFRsVjh6WF9KS0w0OEFpend2OHp6Njk3WHY5NHpYX0RzVzNiX0hVaVNuSi1oUTMwSEZGcXZhU2cyWjU2eTRmMV9GM0VGaEIyRzhWNnQ1UFZFUExRc29DS0djTElSdw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 11:32:31 GMT",
+      "isoDate": "2026-12-23T11:32:31.000Z",
+      "source": "investor.id",
+      "sourceUrl": "https://investor.id"
+    },
+    {
+      "title": "Rektor UNAIR Tekankan Pentingnya Nurani Kemanusiaan dalam Peradilan Era AI",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjNoQldGWHluam1pUVdBclA4SGVDMm5SdkhybHJEeTZtNUhTWFhJRDNfeFN1MHltSlZFWG9KV0luOURHYkxLVlZ0T1ptRTBHTmtWbEdMX2lnS054N19PWE1RYWJNT0RPUnd0XzRnRm5MemxWOF90bFR6SUFQWjUyUEFCRC1wT09SMENPOHlyM3VpVlFTLUt2MjdWYw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 03:19:57 GMT",
+      "isoDate": "2026-12-23T03:19:57.000Z",
       "source": "Universitas Airlangga",
       "sourceUrl": "https://unair.ac.id"
     }
