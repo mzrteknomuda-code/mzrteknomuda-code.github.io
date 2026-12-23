@@ -361,50 +361,103 @@ if (data) {
   {
     id: "termux-terminal-linux-di-android-untuk-belajar-dan-bekerja",
     title: "Termux: Terminal Linux di Android untuk Belajar dan Bekerja",
-    excerpt: "Termux mengubah HP Android jadi lingkungan Linux ringan. Mulai dari perintah dasar, instal paket, sampai otomasi kecil—tanpa root.",
+    excerpt: "Panduan lengkap Termux di Android: instal paket, perintah dasar, Git/SSH, Python/Node, otomasi, tmux, backup, sampai tips aman—tanpa root.",
     category: "Kode",
     emoji: "📱",
     colors: ["#10B981", "#0F766E"],
     date: "2026-12-23",
-    readTime: 7,
+    readTime: 10,
     author: "Tim Piksel Pop",
     tags: ["termux", "android", "linux", "cli"],
-    content: `<p>Siapa bilang belajar baris perintah harus pakai laptop? Dengan <strong>Termux</strong>, HP Android kamu bisa jadi terminal Linux yang ringan. Cocok untuk belajar perintah dasar, mengelola file, mencoba Git, sampai menjalankan skrip kecil—semuanya dari saku.</p>
-      <h2>Apa itu Termux?</h2>
-      <p>Termux adalah aplikasi terminal dan lingkungan Linux untuk Android. Ia memakai pengelola paket <code>pkg</code> (kompatibel dengan <code>apt</code>) sehingga kamu bisa memasang alat seperti Python, Node.js, Git, atau OpenSSH. Yang penting: <strong>tidak perlu root</strong>.</p>
-      <p>Catatan keamanan: pasang Termux dari sumber tepercaya (misalnya F-Droid). Versi lama di toko aplikasi tertentu bisa tidak lagi diperbarui.</p>
+    content: `<p>Siapa bilang belajar baris perintah harus pakai laptop? Dengan <strong>Termux</strong>, HP Android kamu bisa jadi terminal Linux yang ringan. Cocok untuk belajar perintah dasar, mengelola file, mencoba Git, menjalankan Python/Node.js, sampai otomasi kecil—semuanya dari saku, tanpa root.</p>
+      <h2>Apa itu Termux dan apa yang bisa dilakukan</h2>
+      <p>Termux adalah aplikasi terminal sekaligus lingkungan Linux untuk Android. Ia memakai pengelola paket <code>pkg</code> (kompatibel dengan <code>apt</code>) sehingga kamu bisa memasang ribuan alat baris perintah. Contoh kegunaan nyata:</p>
+      <ul>
+        <li>Belajar perintah Linux/CLI dengan aman.</li>
+        <li>Menulis dan menjalankan skrip Python, Node.js, atau Bash.</li>
+        <li>Mengelola proyek Git (commit, push, pull) langsung dari HP.</li>
+        <li>Terhubung ke server lewat SSH.</li>
+        <li>Mengotomatiskan tugas kecil seperti merapikan file atau backup.</li>
+      </ul>
+      <p>Catatan penting: pasang Termux dari sumber tepercaya seperti <a href="https://f-droid.org/en/packages/com.termux/">F-Droid</a>. Versi lama di toko aplikasi tertentu bisa tidak lagi diperbarui, sehingga paketnya gagal dipasang.</p>
       <h2>Langkah awal setelah instal</h2>
-      <p>Buka Termux lalu segarkan daftar paket. Jalankan perintah ini satu per satu:</p>
+      <p>Buka Termux, lalu segarkan daftar paket dan perbarui sistem. Jalankan satu per satu:</p>
       <pre><code>pkg update
 pkg upgrade
-pkg install git python</code></pre>
-      <p>Kalau diminta konfirmasi, ketik <code>y</code> lalu Enter. Setelah itu cek versi untuk memastikan pemasangan berhasil:</p>
+pkg install -y git python nodejs openssh curl wget nano</code></pre>
+      <p>Kalau diminta konfirmasi repositori, tekan Enter atau ketik <code>y</code>. Setelah selesai, cek versi untuk memastikan pemasangan berhasil:</p>
       <pre><code>git --version
-python --version</code></pre>
+python --version
+node -v
+ssh -V</code></pre>
+      <p>Perintah berguna lain: <code>pkg search nama</code> untuk mencari paket, <code>pkg show nama</code> untuk melihat detail, dan <code>pkg uninstall nama</code> untuk menghapus.</p>
       <h2>Perintah dasar yang wajib kenal</h2>
       <ul>
-        <li><strong><code>pwd</code></strong> — lihat kamu sedang di folder mana.</li>
-        <li><strong><code>ls</code></strong> — tampilkan isi folder.</li>
-        <li><strong><code>cd nama-folder</code></strong> — pindah folder.</li>
+        <li><strong><code>pwd</code></strong> — lihat folder aktif sekarang.</li>
+        <li><strong><code>ls -la</code></strong> — tampilkan isi folder (termasuk file tersembunyi).</li>
+        <li><strong><code>cd nama-folder</code></strong> — pindah folder (<code>cd ..</code> untuk naik satu level, <code>cd ~</code> ke home).</li>
         <li><strong><code>mkdir proyek</code></strong> — buat folder baru.</li>
-        <li><strong><code>nano catatan.txt</code></strong> — edit file teks sederhana.</li>
+        <li><strong><code>cp sumber tujuan</code></strong> / <strong><code>mv sumber tujuan</code></strong> — salin atau pindah/rename file.</li>
+        <li><strong><code>cat file.txt</code></strong> — lihat isi file cepat.</li>
+        <li><strong><code>nano file.txt</code></strong> — edit file teks (simpan: <code>Ctrl+O</code>, keluar: <code>Ctrl+X</code>).</li>
       </ul>
-      <p>Tip kecil: tombol <code>Tab</code> di keyboard Termux (baris tambahan di atas keyboard) membantu melengkapi nama file otomatis.</p>
+      <p>Tip: tombol <code>Tab</code> di baris tambahan Termux melengkapi nama file/folder otomatis, dan tombol panah atas memanggil perintah sebelumnya.</p>
       <h2>Mengakses penyimpanan HP</h2>
-      <p>Secara default Termux punya folder sendiri. Untuk mengakses foto/unduhan, jalankan:</p>
+      <p>Secara default Termux punya folder sendiri di <code>$HOME</code>. Untuk mengakses foto, unduhan, atau dokumen, jalankan:</p>
       <pre><code>termux-setup-storage</code></pre>
-      <p>Izinkan akses saat diminta. Setelah itu folder <code>~/storage</code> akan terhubung ke penyimpanan perangkat. Tetap hati-hati saat memakai perintah hapus seperti <code>rm</code>, karena file yang terhapus tidak masuk tong sampah.</p>
-      <h2>Contoh kecil: otomasi sederhana</h2>
-      <p>Kamu bisa membuat skrip untuk merapikan file. Contoh, buat file bernama <code>halo.sh</code>:</p>
-      <pre><code>#!/usr/bin/env bash
+      <p>Izinkan akses saat diminta Android. Setelah itu folder <code>~/storage</code> akan berisi tautan seperti <code>downloads</code>, <code>pictures</code>, dan <code>shared</code>. Contoh menyalin file:</p>
+      <pre><code>cp ~/storage/downloads/catatan.txt ~/proyek/</code></pre>
+      <p>Hati-hati dengan perintah hapus: <code>rm file</code> menghapus permanen (tidak ke tong sampah). Pakai <code>rm -i</code> agar dimintai konfirmasi, dan hindari <code>rm -rf</code> kecuali kamu benar-benar yakin targetnya.</p>
+      <h2>Git dan SSH untuk kerja proyek</h2>
+      <p>Termux enak dipakai untuk mengelola repositori. Atur identitas Git sekali saja:</p>
+      <pre><code>git config --global user.name "Nama Kamu"
+git config --global user.email "kamu@email.com"</code></pre>
+      <p>Lalu clone dan kerja seperti biasa:</p>
+      <pre><code>git clone https://github.com/user/repo.git
+cd repo
+git status
+git add .
+git commit -m "catatan perubahan"
+git push</code></pre>
+      <p>Untuk login SSH ke server:</p>
+      <pre><code>ssh user@alamat-server</code></pre>
+      <p>Kamu juga bisa membuat kunci SSH dengan <code>ssh-keygen</code> lalu menaruh public key di layanan Git/server agar tidak mengetik sandi terus-menerus.</p>
+      <h2>Python dan Node.js cepat jalan</h2>
+      <p>Karena interpreter sudah terpasang, kamu bisa langsung mencoba kode. Contoh Python:</p>
+      <pre><code>python -c "print('Halo dari Python')"</code></pre>
+      <p>Atau buat file <code>app.py</code> lalu jalankan <code>python app.py</code>. Untuk Node.js:</p>
+      <pre><code>node -e "console.log('Halo dari Node')"</code></pre>
+      <p>Kalau butuh paket Python, gunakan <code>pip install nama-paket</code>. Untuk proyek Node, <code>npm init -y</code> lalu <code>npm install</code> seperti biasa.</p>
+      <h2>Otomasi kecil dengan skrip Bash</h2>
+      <p>Skrip shell menghemat waktu untuk tugas berulang. Buat file <code>halo.sh</code>:</p>
+      <pre><code>#!/data/data/com.termux/files/usr/bin/bash
 echo "Halo dari Termux!"
-date</code></pre>
-      <p>Lalu jalankan:</p>
+date
+pwd</code></pre>
+      <p>Jalankan:</p>
       <pre><code>chmod +x halo.sh
 ./halo.sh</code></pre>
+      <p>Contoh berguna lain: skrip backup folder proyek ke <code>~/storage/downloads</code>, atau skrip yang menjalankan <code>git pull</code> lalu build.</p>
+      <h2>Shortcut, sesi, dan tampilan</h2>
+      <p>Beberapa hal yang bikin Termux lebih nyaman:</p>
+      <ul>
+        <li><strong>Baris ekstra</strong> (Ctrl, Alt, Tab, Esc, panah) bisa diatur lewat <code>~/.termux/termux.properties</code>.</li>
+        <li><strong>Menjaga sesi tetap hidup</strong> saat menjalankan proses lama: pasang <code>tmux</code> (<code>pkg install tmux</code>), lalu jalankan <code>tmux</code>. Lepas sesi dengan <code>Ctrl+B</code> lalu <code>D</code>, sambung lagi dengan <code>tmux attach</code>.</li>
+        <li><strong>Font/warna</strong>: jalankan <code>termux-style</code> (jika tersedia) atau atur manual lewat properti Termux.</li>
+        <li><strong>Keluar</strong> dari shell dengan <code>exit</code> atau <code>Ctrl+D</code>.</li>
+      </ul>
+      <h2>Backup dan pemulihan</h2>
+      <p>Karena data Termux ada di ruang aplikasi, backup itu penting sebelum ganti HP/reset. Cara sederhana: arsipkan folder home lalu salin ke penyimpanan bersama.</p>
+      <pre><code>tar -czvf ~/storage/downloads/termux-home-backup.tar.gz -C /data/data/com.termux/files ./home</code></pre>
+      <p>Simpan file arsip itu di tempat aman (cloud/PC). Untuk memulihkan, ekstrak kembali ke lokasi yang sesuai.</p>
+      <h2>Batasan dan tips aman</h2>
+      <ul>
+        <li><strong>Bukan distro Linux penuh.</strong> Beberapa paket/fitur kernel tidak tersedia karena Android membatasi akses sistem.</li>
+        <li><strong>Proses bisa dimatikan.</strong> Android bisa menghentikan proses latar saat hemat baterai; matikan pembatasan baterai untuk Termux bila perlu proses lama.</li>
+        <li><strong>Jaga perintah berbahaya.</strong> Pahami sebelum menjalankan perintah <code>rm -rf</code>, <code>curl ... | bash</code>, atau skrip dari sumber tidak dikenal.</li>
+        <li><strong>Perbarui rutin.</strong> Jalankan <code>pkg update &amp;&amp; pkg upgrade</code> secara berkala.</li>
+      </ul>
       <blockquote>Termux bukan pengganti laptop untuk semua pekerjaan, tapi ia cara paling praktis untuk membiasakan diri dengan terminal—kapan saja, di perangkat yang selalu ada di tangan.</blockquote>
-      <h2>Batasan yang perlu diketahui</h2>
-      <p>Karena berjalan di Android, ada beberapa perbedaan: bukan distro Linux penuh, beberapa paket tidak tersedia, dan proses latar bisa dihentikan sistem saat hemat baterai. Untuk belajar, prototipe, dan otomasi ringan, itu sudah lebih dari cukup.</p>
-      <p>Mulailah dari satu tujuan kecil: misalnya membuat folder proyek, menulis catatan dengan <code>nano</code>, atau meng-clone repositori Git. Begitu perintah dasar terasa biasa, terminal jadi alat yang menenangkan, bukan menakutkan.</p>`
+      <p>Mulailah dari satu tujuan kecil: atur paket dasar, buat folder proyek, lalu coba satu skrip atau satu repositori Git. Begitu perintah dasar terasa biasa, terminal jadi alat yang menenangkan, bukan menakutkan.</p>`
   }
 ];
