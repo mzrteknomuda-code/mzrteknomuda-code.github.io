@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:00:08.932Z",
+  "updatedAt": "2026-12-23T16:01:57.769Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
@@ -21,14 +21,6 @@
       "sourceUrl": "https://www.ums.ac.id"
     },
     {
-      "title": "Telkom Bekali UMKM Surabaya Keterampilan AI untuk Perkuat Daya Saing Digital",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUFXMlQtVnBBX0M1Tm85MHdDbzdOWEJpd0FfVHpzRWVQQmt1bTctalN0WjJlQzlXQjBTdFFvakd4djFPc1c2dGR4NDZfbXZwbTkxU3NETmozekQxUTc4c21SbU9mRGNfQmYyVEtUNFpydm5ZWExnbHZzMUE0RHZpaEk1SmxPdXBBRjVMTkRUWlpDalNoVWRhM0ZNdE5HVzQ1aTZUcklDeF9VZ19adGQ2TVRMbU9GZw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 12:29:37 GMT",
-      "isoDate": "2026-12-23T12:29:37.000Z",
-      "source": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "sourceUrl": "https://kominfo.jatimprov.go.id"
-    },
-    {
       "title": "Sukamta Dorong Pembentukan UU AI, Indonesia Harus Jadi Pengguna Cerdas dan Menuju Kemandirian Teknologi",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLWpaVFQ1ZUt3VVVsR0RYa0RTbmdxaV9yaldDX0hQU0p6bUZ4Wmx0NkpyX3p5cE13RDVwalpNZ3puMzFLeUlLajhYWm5sNE1qcklGUi1TWUVfYm1aMHN0N2JLU1Uydk50TGUycXpPbmVRelV6aWdrRWN4bV9OQ3g4UzBfQlRwaUFDVE9xRVJEWUUteDZTbFBZYUFNVWVUaklqbFRaWnNjRWJ1STRhZEY2akhVb0Y3VEhZNHhNRUJGRmxmVDRaeUd1aVdSdWxVUHRIMEE?oc=5",
       "pubDate": "Wed, 23 Dec 2026 11:56:25 GMT",
@@ -37,12 +29,44 @@
       "sourceUrl": "https://fraksi.pks.id"
     },
     {
+      "title": "TLKM Bekali UMKM Surabaya Keterampilan AI Pacu Daya Saing Produk Lokal di Pasar Digital",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVEtVS1h0OXQ0TGM3SXFUOFhnbmgyN1VQSjZTTzN3X2ZZNFpfX29yVlVjWVp5aGV1QUNja2RFMlJwcDU4NC1NSXJEb04xQ0dvM1pDN3hTZVNqa3lEelF4NjZXdkJHbnQxVmV4cjUzREl1Z2hPc2VTX19TR0k1b0dmNUpCZy0wcU1Fdmp6WndmS0tHNElrSTRSRFVCWnlYUXZTb2FKV2pkWDBJekVJaFREWEpYWk1hU1FMQUdpTWd6NTZUUQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 15:07:00 GMT",
+      "isoDate": "2026-12-23T15:07:00.000Z",
+      "source": "Pasardana",
+      "sourceUrl": "https://pasardana.id"
+    },
+    {
       "title": "China Threatens Retaliation Over US Restrictions on AI Chip Exports",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmRKN3NxR2lzYjFRMGhjSnBCY0ZEUXB2Z09ZbERtZVdIOGw1OEZlQkota3ZaSW9YbmljWFNWMnhKWmFuTUJiaXREVUM5TDRiOUptNXVNdkNSVFBHWFRhN080Q0RWeHVJbWRLQWxsM0Njb25uWUhZWXNHQk1Ob0JYd3d5aTdHajNyYUk1R2VqajFSTFpzeXJuWGxVUTZ4YlFSNGgzMDF0enB5SWk5d3dFcWloZw?oc=5",
       "pubDate": "Wed, 23 Dec 2026 14:42:00 GMT",
       "isoDate": "2026-12-23T14:42:00.000Z",
       "source": "TIMES Indonesia",
       "sourceUrl": "https://timesindonesia.co.id"
+    },
+    {
+      "title": "Teknologi Bukan Lagi Pilihan, Melainkan Kebutuhan dalam Kehidupan Modern Halaman 1",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRThKckhLTldOcFZhaUZ6WnN6V0Z2aVNxUlJPczhVaXBocXFreHAtRUJBbGxlVEc2MEVXV042YjJYZ2s1RWxNVVZWZElGQklLbHgzZlM2Q0t1blBieW9xbU1zQ1NDYWtFRGlpdmdfZV95MUtxaEZiQWl4cWNNXy1wUUJjTnhDQWZGUlRydUZDUzZWeVlXRTZGbWhPNHBpZU9rOUhDbmZyYlB3T3Z6Ul9CUGpmeDRtMzZHNzZfZXF4dWkxS2ZLd05WeV91QUpHZmY1Z2lxRlBHVW4?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 15:19:30 GMT",
+      "isoDate": "2026-12-23T15:19:30.000Z",
+      "source": "Kompasiana.com",
+      "sourceUrl": "https://www.kompasiana.com"
+    },
+    {
+      "title": "SMKN 1 Kalianget Gelar Spektakuler Teknologi dan Bazar, Tampilkan Inovasi dan Kreativitas Siswa",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObWc5Nl9nYW96ZEJTWF9MX2F4V0hhd0Y5VHgtUU5GYnctekI5dWZCZ2lNSkJqQl9ONDdTNDU3eTI4R2QtUllrSE9KbUd1ODJJRnMxSDBnZnJ6bk9ISnBYNTduZTR5aUNCNVpCczFHVUpKNW1XdmszMGpNOW52M0FOVzhWVW1fb2Z5aXNEa2taVHJLdmFaTVpBLWtlczBUaHFTRlhnTng1bFlnRGl1eG52dTI5NlhpdlJZdVA2aHQyUUtoSTFPTDJBQTJsRQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 10:41:59 GMT",
+      "isoDate": "2026-12-23T10:41:59.000Z",
+      "source": "Website | Kabupaten Sumenep",
+      "sourceUrl": "https://sumenepkab.go.id"
+    },
+    {
+      "title": "Telkom Bekali UMKM Surabaya Keterampilan AI untuk Perkuat Daya Saing Digital",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUFXMlQtVnBBX0M1Tm85MHdDbzdOWEJpd0FfVHpzRWVQQmt1bTctalN0WjJlQzlXQjBTdFFvakd4djFPc1c2dGR4NDZfbXZwbTkxU3NETmozekQxUTc4c21SbU9mRGNfQmYyVEtUNFpydm5ZWExnbHZzMUE0RHZpaEk1SmxPdXBBRjVMTkRUWlpDalNoVWRhM0ZNdE5HVzQ1aTZUcklDeF9VZ19adGQ2TVRMbU9GZw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 09:11:04 GMT",
+      "isoDate": "2026-12-23T09:11:04.000Z",
+      "source": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+      "sourceUrl": "https://kominfo.jatimprov.go.id"
     },
     {
       "title": "OpenAI Hentikan Eksperimen setelah Agen AI Prioritaskan Tujuan Sendiri",
@@ -61,12 +85,12 @@
       "sourceUrl": "https://opini.republika.co.id"
     },
     {
-      "title": "SMKN 1 Kalianget Gelar Spektakuler Teknologi dan Bazar, Tampilkan Inovasi dan Kreativitas Siswa",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObWc5Nl9nYW96ZEJTWF9MX2F4V0hhd0Y5VHgtUU5GYnctekI5dWZCZ2lNSkJqQl9ONDdTNDU3eTI4R2QtUllrSE9KbUd1ODJJRnMxSDBnZnJ6bk9ISnBYNTduZTR5aUNCNVpCczFHVUpKNW1XdmszMGpNOW52M0FOVzhWVW1fb2Z5aXNEa2taVHJLdmFaTVpBLWtlczBUaHFTRlhnTng1bFlnRGl1eG52dTI5NlhpdlJZdVA2aHQyUUtoSTFPTDJBQTJsRQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 09:46:56 GMT",
-      "isoDate": "2026-12-23T09:46:56.000Z",
-      "source": "Website | Kabupaten Sumenep",
-      "sourceUrl": "https://sumenepkab.go.id"
+      "title": "Tim Mahasiswa dan Alumni ITB Rancang Sistem AI untuk Efisiensi Pemeriksaan Klaim JKN, Dahulukan Klaim Berisiko Tanpa Menggantikan Peran Manusia",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSlM4ZVJRWUViSG91VGV6V3g4OGVvWUZyRFRZR3lNZ0hBWmNGeGJTNWozaFpJWjJTTkYyd3VIeS1IMG1FTWR6UzNTd3JINWdNc3NieGJsNDRCR0x4d3ZqQTZ0XzFwWlR6em54MXI2UllTOW5OU2MwX1A2Q2w1c2RZVENSLUFrSzVra0NoR05JTmotdUFxZ0pJM2ZfZE4xWkZhUDRkbTF1WnJpOHZsSlA0REhQaEJqYlA3QThiekp6WFMwOUJsMGFHUnJXc1I3XzRNZ0o3MWRVdWloQ01rU3JKc3IyaUdtRHI4dnlpLVdQUnZWOUdEQkRvcXdwc1VDTFdBaFdv?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 03:06:34 GMT",
+      "isoDate": "2026-12-23T03:06:34.000Z",
+      "source": "Institut Teknologi Bandung",
+      "sourceUrl": "https://itb.ac.id"
     },
     {
       "title": "LG Hadirkan Kulkas Mult Door Fit&Max Berkapasitas 580 Liter dengan Teknologi AI",
@@ -75,14 +99,6 @@
       "isoDate": "2026-12-23T13:30:00.000Z",
       "source": "Koran Jakarta",
       "sourceUrl": "https://koran-jakarta.com"
-    },
-    {
-      "title": "Tim Mahasiswa dan Alumni ITB Rancang Sistem AI untuk Efisiensi Pemeriksaan Klaim JKN, Dahulukan Klaim Berisiko Tanpa Menggantikan Peran Manusia",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSlM4ZVJRWUViSG91VGV6V3g4OGVvWUZyRFRZR3lNZ0hBWmNGeGJTNWozaFpJWjJTTkYyd3VIeS1IMG1FTWR6UzNTd3JINWdNc3NieGJsNDRCR0x4d3ZqQTZ0XzFwWlR6em54MXI2UllTOW5OU2MwX1A2Q2w1c2RZVENSLUFrSzVra0NoR05JTmotdUFxZ0pJM2ZfZE4xWkZhUDRkbTF1WnJpOHZsSlA0REhQaEJqYlA3QThiekp6WFMwOUJsMGFHUnJXc1I3XzRNZ0o3MWRVdWloQ01rU3JKc3IyaUdtRHI4dnlpLVdQUnZWOUdEQkRvcXdwc1VDTFdBaFdv?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 03:06:34 GMT",
-      "isoDate": "2026-12-23T03:06:34.000Z",
-      "source": "Institut Teknologi Bandung",
-      "sourceUrl": "https://itb.ac.id"
     },
     {
       "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
@@ -107,22 +123,6 @@
       "isoDate": "2026-12-23T10:01:54.000Z",
       "source": "detikHealth",
       "sourceUrl": "https://health.detik.com"
-    },
-    {
-      "title": "Tokenisasi Buka Akses ke Saham Perusahaan AI Global Lewat Aset Kripto",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRUJaenQyUDdHdFpUeXBTYUlDZ243LWhBMERsbGR4bXgxT3BYNTgxQXVfMXlpbWtCUmFCYUU4STl2UVdKNkVrVWhBYTVQVDc3VUFEaDJKSEFqd2stdDNkeHdHTk8ycDJpTWloZHdKbW9EN3Vrb0hxMk9JaHMyMVZGd3FJYzA2Zm5UNmt0YkdONk0zeWRMTGZmLTB5UTE2QmVfb3B2YzBNMzBzcmZablBJdmhabThkY1U3RTZWYVZGWkRCS1pLMWpGMWlBQ2xGQ0h3TTdFZFFZYkl6UQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 13:17:00 GMT",
-      "isoDate": "2026-12-23T13:17:00.000Z",
-      "source": "Kompas.com",
-      "sourceUrl": "http://money.kompas.com"
-    },
-    {
-      "title": "China Berangus Konten AI Bermasalah",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qNl9lc3k5eGlxclpKaWU0WkhlV3BMQzNXQVFDTDAwa3VhOFRYbGVWQmsyUjlvNENHLXB1bGxvTlg5STBSZ0lxc1dzRDFHU09uWGZGTmNXRDJ2ekc4WVBMMFVZb3RsbDRYYVBKR2tVVjlkRnM?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 06:24:13 GMT",
-      "isoDate": "2026-12-23T06:24:13.000Z",
-      "source": "Kompas.id",
-      "sourceUrl": "https://www.kompas.id"
     }
   ]
 }
