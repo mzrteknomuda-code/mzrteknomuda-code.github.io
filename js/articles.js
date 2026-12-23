@@ -356,5 +356,55 @@ if (data) {
     author: "Tim Piksel Pop",
     tags: ["desain ui", "pengalaman pengguna", "tips desain", "ux"],
     content: `<p>Pernahkah kamu mencoba menekan tombol di ponsel, tapi malah tidak sengaja membuka tautan lain di sebelahnya? Kejadian ini sangat menjengkelkan. Masalah utamanya bukan pada jarimu, melainkan pada kurangnya <em>padding</em> atau ruang kosong di sekitar tombol tersebut. Ruang kosong, atau sering disebut <em>white space</em>, adalah elemen krusial untuk membuat antarmuka terasa nyaman.</p><h2>Mencegah Kesalahan Klik</h2><p>Ruang kosong berfungsi sebagai zona aman. Pengguna tidak selalu memiliki presisi yang sempurna, terutama saat sedang terburu-buru. Memberikan jarak yang cukup memastikan bahwa aksi yang dilakukan pengguna disengaja. Kamu bisa menerapkan aturan sederhana ini:</p><ul><li>Pastikan area interaksi tombol minimal 44x44 piksel.</li><li>Berikan jarak antar elemen setidaknya 8-16 piksel untuk memisahkan konteks aksi.</li></ul><h2>Memberi Napas pada Visual</h2><p>Desain yang terlalu padat membuat mata cepat lelah. Tanpa ruang kosong, informasi akan terlihat menumpuk dan membingungkan. Tombol yang dikelilingi oleh ruang yang cukup akan terlihat lebih menonjol dan mudah dikenali sebagai elemen yang bisa diklik. Bayangkan ruang kosong sebagai jeda dalam sebuah kalimat; tanpa jeda, pesanmu akan sulit dipahami.</p><blockquote>Ruang kosong adalah elemen desain yang bekerja paling keras, meski ia tidak terlihat secara harfiah.</blockquote><h2>Implementasi Praktis dalam Kode</h2><p>Jika kamu seorang pengembang, jangan hanya mengandalkan ukuran tombol. Gunakan properti <code>margin</code> untuk memberikan ruang antar tombol, dan <code>padding</code> untuk memberikan ruang di dalam tombol itu sendiri. Berikut contoh sederhana menggunakan CSS:</p><pre><code>.tombol-aksi { padding: 12px 24px; margin: 10px; }</code></pre><p>Dengan memberikan ruang, kamu secara tidak langsung berkomunikasi dengan pengguna bahwa mereka berada di tempat yang aman untuk berinteraksi. Jangan takut untuk membiarkan desainmu terlihat sedikit lebih lapang. Pengguna akan berterima kasih karena mereka tidak perlu lagi melakukan klik berulang kali hanya karena desain yang terlalu sempit.</p>`
+  },
+
+  {
+    id: "termux-terminal-linux-di-android-untuk-belajar-dan-bekerja",
+    title: "Termux: Terminal Linux di Android untuk Belajar dan Bekerja",
+    excerpt: "Termux mengubah HP Android jadi lingkungan Linux ringan. Mulai dari perintah dasar, instal paket, sampai otomasi kecil—tanpa root.",
+    category: "Kode",
+    emoji: "📱",
+    colors: ["#10B981", "#0F766E"],
+    date: "2026-12-23",
+    readTime: 7,
+    author: "Tim Piksel Pop",
+    tags: ["termux", "android", "linux", "cli"],
+    content: `<p>Siapa bilang belajar baris perintah harus pakai laptop? Dengan <strong>Termux</strong>, HP Android kamu bisa jadi terminal Linux yang ringan. Cocok untuk belajar perintah dasar, mengelola file, mencoba Git, sampai menjalankan skrip kecil—semuanya dari saku.</p>
+      <h2>Apa itu Termux?</h2>
+      <p>Termux adalah aplikasi terminal dan lingkungan Linux untuk Android. Ia memakai pengelola paket <code>pkg</code> (kompatibel dengan <code>apt</code>) sehingga kamu bisa memasang alat seperti Python, Node.js, Git, atau OpenSSH. Yang penting: <strong>tidak perlu root</strong>.</p>
+      <p>Catatan keamanan: pasang Termux dari sumber tepercaya (misalnya F-Droid). Versi lama di toko aplikasi tertentu bisa tidak lagi diperbarui.</p>
+      <h2>Langkah awal setelah instal</h2>
+      <p>Buka Termux lalu segarkan daftar paket. Jalankan perintah ini satu per satu:</p>
+      <pre><code>pkg update
+pkg upgrade
+pkg install git python</code></pre>
+      <p>Kalau diminta konfirmasi, ketik <code>y</code> lalu Enter. Setelah itu cek versi untuk memastikan pemasangan berhasil:</p>
+      <pre><code>git --version
+python --version</code></pre>
+      <h2>Perintah dasar yang wajib kenal</h2>
+      <ul>
+        <li><strong><code>pwd</code></strong> — lihat kamu sedang di folder mana.</li>
+        <li><strong><code>ls</code></strong> — tampilkan isi folder.</li>
+        <li><strong><code>cd nama-folder</code></strong> — pindah folder.</li>
+        <li><strong><code>mkdir proyek</code></strong> — buat folder baru.</li>
+        <li><strong><code>nano catatan.txt</code></strong> — edit file teks sederhana.</li>
+      </ul>
+      <p>Tip kecil: tombol <code>Tab</code> di keyboard Termux (baris tambahan di atas keyboard) membantu melengkapi nama file otomatis.</p>
+      <h2>Mengakses penyimpanan HP</h2>
+      <p>Secara default Termux punya folder sendiri. Untuk mengakses foto/unduhan, jalankan:</p>
+      <pre><code>termux-setup-storage</code></pre>
+      <p>Izinkan akses saat diminta. Setelah itu folder <code>~/storage</code> akan terhubung ke penyimpanan perangkat. Tetap hati-hati saat memakai perintah hapus seperti <code>rm</code>, karena file yang terhapus tidak masuk tong sampah.</p>
+      <h2>Contoh kecil: otomasi sederhana</h2>
+      <p>Kamu bisa membuat skrip untuk merapikan file. Contoh, buat file bernama <code>halo.sh</code>:</p>
+      <pre><code>#!/usr/bin/env bash
+echo "Halo dari Termux!"
+date</code></pre>
+      <p>Lalu jalankan:</p>
+      <pre><code>chmod +x halo.sh
+./halo.sh</code></pre>
+      <blockquote>Termux bukan pengganti laptop untuk semua pekerjaan, tapi ia cara paling praktis untuk membiasakan diri dengan terminal—kapan saja, di perangkat yang selalu ada di tangan.</blockquote>
+      <h2>Batasan yang perlu diketahui</h2>
+      <p>Karena berjalan di Android, ada beberapa perbedaan: bukan distro Linux penuh, beberapa paket tidak tersedia, dan proses latar bisa dihentikan sistem saat hemat baterai. Untuk belajar, prototipe, dan otomasi ringan, itu sudah lebih dari cukup.</p>
+      <p>Mulailah dari satu tujuan kecil: misalnya membuat folder proyek, menulis catatan dengan <code>nano</code>, atau meng-clone repositori Git. Begitu perintah dasar terasa biasa, terminal jadi alat yang menenangkan, bukan menakutkan.</p>`
   }
 ];
