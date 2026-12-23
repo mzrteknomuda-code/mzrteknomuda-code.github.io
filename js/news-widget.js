@@ -68,7 +68,7 @@
           target.innerHTML = '<p class="muted">Belum ada berita. Coba muat ulang sebentar lagi.</p>';
           return;
         }
-        const shown = isHome ? items.slice(0, 5) : items;
+        const shown = isHome ? items.slice(0, 2) : items;
         target.innerHTML = shown.map(cardHTML).join("");
         target.querySelectorAll(".news-card.reveal").forEach(function (el) {
           el.classList.add("is-visible");
