@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:01:07.420Z",
+  "updatedAt": "2026-12-23T19:03:00.814Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
@@ -69,20 +69,20 @@
       "sourceUrl": "https://www.kompasiana.com"
     },
     {
-      "title": "SMKN 1 Kalianget Gelar Spektakuler Teknologi dan Bazar, Tampilkan Inovasi dan Kreativitas Siswa",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObWc5Nl9nYW96ZEJTWF9MX2F4V0hhd0Y5VHgtUU5GYnctekI5dWZCZ2lNSkJqQl9ONDdTNDU3eTI4R2QtUllrSE9KbUd1ODJJRnMxSDBnZnJ6bk9ISnBYNTduZTR5aUNCNVpCczFHVUpKNW1XdmszMGpNOW52M0FOVzhWVW1fb2Z5aXNEa2taVHJLdmFaTVpBLWtlczBUaHFTRlhnTng1bFlnRGl1eG52dTI5NlhpdlJZdVA2aHQyUUtoSTFPTDJBQTJsRQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 10:41:59 GMT",
-      "isoDate": "2026-12-23T10:41:59.000Z",
-      "source": "Website | Kabupaten Sumenep",
-      "sourceUrl": "https://sumenepkab.go.id"
-    },
-    {
       "title": "Telkom Bekali UMKM Surabaya Keterampilan AI untuk Perkuat Daya Saing Digital",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUFXMlQtVnBBX0M1Tm85MHdDbzdOWEJpd0FfVHpzRWVQQmt1bTctalN0WjJlQzlXQjBTdFFvakd4djFPc1c2dGR4NDZfbXZwbTkxU3NETmozekQxUTc4c21SbU9mRGNfQmYyVEtUNFpydm5ZWExnbHZzMUE0RHZpaEk1SmxPdXBBRjVMTkRUWlpDalNoVWRhM0ZNdE5HVzQ1aTZUcklDeF9VZ19adGQ2TVRMbU9GZw?oc=5",
       "pubDate": "Wed, 23 Dec 2026 09:11:04 GMT",
       "isoDate": "2026-12-23T09:11:04.000Z",
       "source": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
       "sourceUrl": "https://kominfo.jatimprov.go.id"
+    },
+    {
+      "title": "SMKN 1 Kalianget Gelar Spektakuler Teknologi dan Bazar, Tampilkan Inovasi dan Kreativitas Siswa",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObWc5Nl9nYW96ZEJTWF9MX2F4V0hhd0Y5VHgtUU5GYnctekI5dWZCZ2lNSkJqQl9ONDdTNDU3eTI4R2QtUllrSE9KbUd1ODJJRnMxSDBnZnJ6bk9ISnBYNTduZTR5aUNCNVpCczFHVUpKNW1XdmszMGpNOW52M0FOVzhWVW1fb2Z5aXNEa2taVHJLdmFaTVpBLWtlczBUaHFTRlhnTng1bFlnRGl1eG52dTI5NlhpdlJZdVA2aHQyUUtoSTFPTDJBQTJsRQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 10:41:59 GMT",
+      "isoDate": "2026-12-23T10:41:59.000Z",
+      "source": "Website | Kabupaten Sumenep",
+      "sourceUrl": "https://sumenepkab.go.id"
     },
     {
       "title": "Tim Mahasiswa dan Alumni ITB Rancang Sistem AI untuk Efisiensi Pemeriksaan Klaim JKN, Dahulukan Klaim Berisiko Tanpa Menggantikan Peran Manusia",
