@@ -1,9 +1,25 @@
 {
-  "updatedAt": "2026-12-24T05:00:15.926Z",
+  "updatedAt": "2026-12-24T07:03:34.047Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
   "items": [
+    {
+      "title": "Kemenkeu Bakal Manfaatkan AI untuk Percepat Penyusunan Regulasi",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmotSnpPcnNIR3I1RHpHYndZWm9oZUd3M3BaLUZkNEdrVzg1QkhUb0llR0tHQWs4MnRId0xfVjlmNGNMNWIyYm1EaWFtT3pNbkRvdlBPYUhTY1pZWERydDlfRlBZZTVIRDBZZjNNTkpKZ09Gd05JSXIwcnB0TXQtVHhJUzc4NjA4alNqNmdjLVRkcnNjTFE?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 06:20:27 GMT",
+      "isoDate": "2026-12-24T06:20:27.000Z",
+      "source": "Ikatan Konsultan Pajak Indonesia",
+      "sourceUrl": "https://ikpi.or.id"
+    },
+    {
+      "title": "Dari Indonesia untuk Timor-Leste, Teknologi BIB Lembang Dorong Lahirnya Kerbau Perah Unggul",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY0lST2dLSTVPd3JTYmN2V3Z6Mi1fak9UMkJpYk10VlBJSGQ0bHRDcHRzU3NvMjVfZ3pWUWkzanE4UXppTHdwNHRxRlNpTWFuTTVTSUo4MVo2RGZnLVRReDV3Skk1M1cxRDVVcEhMazhfWjhLdjMxeGt2STl1Rk01WENyc3RZLUk1aENyT1p2cnM0c083bjBlanNGWDNGQVM0RElJMDVHczBWTGZoUkZ4ZGxWbW1yaXljRkFOMVJyNmRwWUdfSlQ2djVB?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 07:02:35 GMT",
+      "isoDate": "2026-12-24T07:02:35.000Z",
+      "source": "pertanian.go.id",
+      "sourceUrl": "https://ditjenpkh.pertanian.go.id"
+    },
     {
       "title": "Anggota DPR Dorong RUU AI, Dukung Pembangunan Kecerdasan Buatan Dalam Negeri",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY1Y1NHZOd1RWa1JZZ3VpUmVDNHRvMUZJaHpaNEJmV3dSQWl5STZ1MmstbEJmemZWcjlzcTc4SVNTb1pvenBORFRvNTVCU1E0MnN1SF9Eb3hVZEJaTTd4WUZIeHF4ZHFLMHhzdnlGN3ZxVkdDUF9RdnVTU0dZV1FOQ09fYmwzMXlrUkg2LXR3aGlMdS0xSkltMm8wMW5hUXdEb0YwWFl0WWVTNzNwOHdEV2FCWmpaUmN4c3l2aHh4VUJZalhYS3hJ?oc=5",
@@ -11,14 +27,6 @@
       "isoDate": "2026-12-24T03:21:00.000Z",
       "source": "Kompas.com",
       "sourceUrl": "https://nasional.kompas.com"
-    },
-    {
-      "title": "Dari Indonesia untuk Timor-Leste, Teknologi BIB Lembang Dorong Lahirnya Kerbau Perah Unggul",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY0lST2dLSTVPd3JTYmN2V3Z6Mi1fak9UMkJpYk10VlBJSGQ0bHRDcHRzU3NvMjVfZ3pWUWkzanE4UXppTHdwNHRxRlNpTWFuTTVTSUo4MVo2RGZnLVRReDV3Skk1M1cxRDVVcEhMazhfWjhLdjMxeGt2STl1Rk01WENyc3RZLUk1aENyT1p2cnM0c083bjBlanNGWDNGQVM0RElJMDVHczBWTGZoUkZ4ZGxWbW1yaXljRkFOMVJyNmRwWUdfSlQ2djVB?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 04:02:33 GMT",
-      "isoDate": "2026-12-24T04:02:33.000Z",
-      "source": "pertanian.go.id",
-      "sourceUrl": "https://ditjenpkh.pertanian.go.id"
     },
     {
       "title": "“Our Boss is AI”",
@@ -37,12 +45,36 @@
       "sourceUrl": "https://ekonomi.republika.co.id"
     },
     {
+      "title": "Nvidia Jadi Bankir Reli AI, Tapi Peran Itu Nampaknya Kini Lebih Berisiko",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EVDVST2FlVnY0cWJxWkFrcWVmOVotOHJOR0JqQ2ZFcWJPLVlPcmNqM0JFTVVDMklGZGFMYzZEb25RMnFWMVpnRUlVbElZNUNQalFsdlZxUFBaNHJvRmJjN1d6Vml1dmI1MTVZTU96dlNHUE9McTIw?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 06:42:00 GMT",
+      "isoDate": "2026-12-24T06:42:00.000Z",
+      "source": "BeInCrypto",
+      "sourceUrl": "https://id.beincrypto.com"
+    },
+    {
+      "title": "Nasdaq Hari Ini Menguat 1,14%, Nvidia dan Anthropic Pimpin Reli Teknologi",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMzU5dGg0Ui11aFNsWkw1TlByOXh5YzhEbmN0LUNoWWt4UzFaczV4QUVjOVpDRUhaX2RHTU94cWdPM0hPQi0zc3d5NmsydFNjOTV5SnN1M2k5QW5qU3pLa0dyQlg1bVJFQW54SG81b3ZtSGlqZHk5c0NhU1F6SThQem9UWUQxdmVkbDZRV0x1Smtna0l6cm1V?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 06:49:53 GMT",
+      "isoDate": "2026-12-24T06:49:53.000Z",
+      "source": "Ajaib",
+      "sourceUrl": "https://ajaib.co.id"
+    },
+    {
       "title": "Ketua PWI Jabar Ingatkan Wartawan Tak Bergantung pada AI",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcUJGOTJhX2RTYjZLN3BXTm9ia0c4TXdNcHphUVBNU0g0a1JYdnJidjFJQkp1anI4WVJRUzA5S2JJcGVyT0Q3aDA2Y1liNTBHQnFNVnAtN0tRUkFKMzFaUThMSjBKNDZjenpScklfVlotLVZQTm92WnB1ZXBpX01DeVVBU0tJa1FxWWc?oc=5",
       "pubDate": "Thu, 24 Dec 2026 04:40:00 GMT",
       "isoDate": "2026-12-24T04:40:00.000Z",
       "source": "Kabarindoraya.com",
       "sourceUrl": "https://kabarindoraya.com"
+    },
+    {
+      "title": "Bos OpenAI Sebut AI Makin Pintar, Usul Kecerdasannya Dibatasi",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUFVBZHltMjVqcldyVUZHbzB6X0F4OE5RRXZjUk1CUlZMQXIzSmZnWGRIQkVwSkNaNllWRDdMY1pwQm1jdW5iclU2ZmFVYzZKUVY4MU5ZSE9RdmdZME1rZDc4ZjlKMGZMdXhuLS1QNUg2YTFyYzBMMks4NVJ5cTRQZUdfcVhQcjBLSFNuU0VIQVdkUXBHbFdNdnlkbWNZX3NmNEdnaG5R0gGrAUFVX3lxTFA4U2g0cXdDRTcwdXp3V20yc3lGN0FTM0dRdmtacEhWb3d0UmtPNGhVM2k1RkZwa1czaFZiUzhwRDhZa2tLLXROR3VVV09LYUd5RzYwV3NQVVpIdldERDNpTS1CTEdzSzBMbEstMUhnNmo5aFRReEZET2xUYmliMFRhank4V3lRY1kwc0NxXzF0WUU4aHhHbWR2Q21rNDM5NHVZRFNVZDhhemJwRQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 06:45:01 GMT",
+      "isoDate": "2026-12-24T06:45:01.000Z",
+      "source": "detikInet",
+      "sourceUrl": "https://inet.detik.com"
     },
     {
       "title": "Diskominfo SP Kota Cilegon Imbau Masyarakat Bijak Gunakan AI, Waspadai Penyalahgunaan Konten Digital",
@@ -69,52 +101,20 @@
       "sourceUrl": "https://id.tradingview.com"
     },
     {
-      "title": "SMK N 1 Kalianget Gelar Spektakuler Teknologi dan Bazar, Tampilkan Inovasi dan Kreativitas Siswa",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOemJPRUU0bm1mVEtzcDduOEtMeGR0d3FZWHQ3WktpM2tjSnlqeVdoMmRWUWVDWkpWRjVfX1RNTGtKbDVMUWlTU0loVFpOMmtyZzJDY0Z3TlNNajJDLVNNR25JQVhMTUxzeEZ3QUFXZi1uZVpYUGo5cjlQZ3FJMFZDMGIyaERUWFZVX0ZCMFdWZXNsZ2x2UkEyOElNd0VDb29ZQXpRblpWS3B3NkplX3FIVkpyTnB4N3FvVWcwdzQxVEp4cHo0a2ttYnZUZjNWaGd2WnNMMEdfNUFtcmFM?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 17:56:00 GMT",
-      "isoDate": "2026-12-23T17:56:00.000Z",
-      "source": "InfoPublik",
-      "sourceUrl": "https://infopublik.id"
-    },
-    {
-      "title": "Pendidikan Era AI, UMY Ingatkan Pentingnya Berpikir Kritis dan Kemandirian",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM19KUzBJQm9XNnBSNHE4NnlTZHV2aDYzeGVKN3E1RTg4OUdWSGlMa1d1dkJ0dmFBTFUzdTlHZWpuVWdEbGljSDVvU2J1eWtwQTJ6S3RndnNMSlAwRjlpckU2RDF4T0laZU9CdC1JNlpyNzBuYk1oM0FSWHdQV0ZYMlcycnZQUnRiMWlobDk0eGxPckZKMjRZOUI2c015ZVdLTHpPRjE5eHY1ZnMxVTZEYmZR?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 02:47:38 GMT",
-      "isoDate": "2026-12-24T02:47:38.000Z",
+      "title": "Dekan FT UMY: Insinyur Masa Depan Harus Kuasai Teknologi dan Miliki Etika",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbnRzWmxoaG5BWjlPUHRWNVBrcFo1ZnBjOWtrejAtRXcyYjVXQmJoS0FLOUo4andnaGRJdWx0MjlYMms0OWVrUTgwR1VIRkhVOTRCYV9tVWwtRnp6bGxrdXRZcjhQc2Z5V2l2eEVhZ2gwMWtBVlVUOVQwVTJyQXl3YmlGb3VqM2dES2dyZDIzaGMzTDFvWm9EZ1ZRbUZYbzBYRUhFRUxkeHFoM0ZudTB1Rg?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 03:32:39 GMT",
+      "isoDate": "2026-12-24T03:32:39.000Z",
       "source": "Gerbang Patriot",
       "sourceUrl": "https://gerbangpatriot.com"
     },
     {
-      "title": "Guru Muhammadiyah Jember Raih Best Presenter Riset Gamifikasi AI Internasional",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRFpSdFBVcjVqdkFBNDNZNWYyNU9GTE1aaHA0T1BjT1FzQUFYOUEtNVNkZnI4d1BONVVyZDFTbi1NZEJkT1BGbF91b2Y3ZmNpVTRuY1kyV1ltbHVlSmlYSTRMQ1R0bEJ6SGt2Mkh5NGpNb2Z6Z2JaekR3dGFZTTRNRzRwOFFzVjdlT185VmVUMnlaeXpfY0J2Slpqcw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 04:01:53 GMT",
-      "isoDate": "2026-12-24T04:01:53.000Z",
-      "source": "PWMU.CO",
-      "sourceUrl": "https://pwmu.co"
-    },
-    {
-      "title": "Sukamta Desak Pembentukan UU AI Demi Cegah RI Jadi Pasar Asing",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTGk1ZjRDdG8tTGVNYjRRWks0S2RvWlZuS0k2X1h1Zy1VdzZCNkE3TUREczkyeVFfVDdVYmxMcDBLUWNnV183N3ZPaTQ2a2hDX0Y0RW1aLWwzTmg0R2pUYTExa3VDZGRtYS1kTVpmUElUYXlsMHVNRmRlNG5YLVlmZDhNYm5zaHlPQlIwLTlJVkxuMFRTenpQSzZTc3N4WklrOEJEampfbUJNMVVfTm9oelFhMA?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 01:24:32 GMT",
-      "isoDate": "2026-12-24T01:24:32.000Z",
-      "source": "Panjimas",
-      "sourceUrl": "https://www.panjimas.com"
-    },
-    {
-      "title": "Waka Komisi I DPR Dorong Bentuk UU AI, Sebut RI Jangan Hanya Jadi Konsumen",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUxjdFh3SlFMU29MWS1mM0FLRktrdG5wMk9KOGNVYlBGQnpZdU9CUVZWVGZlY0l5TlRKWXB5OFNRUDZ1SmtPVFcyNGhTSEk5YW1EX0wwMTRZNlJ3bFRKODBxcTkzRlNteVE3QWtDNWZBUlRRdmFOckh3Z3FDNHcwbDFPc3VNVnhTVXVuUDBaZE80WFlaT2hUSWRuR0g3RlNlTlNpZmRERU12UzM0N0t2QjZ1QkZkQmhxZ3Qw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 04:30:00 GMT",
-      "isoDate": "2026-12-24T04:30:00.000Z",
-      "source": "Kumparan.com",
-      "sourceUrl": "https://kumparan.com"
-    },
-    {
-      "title": "Perlukah Kita Fanatik terhadap Platform AI Tertentu?",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUU45ZGczN0VDb3B3TkVYVWxTdnZfR2UtaFBzQ2F5enpzVnVTdEphZ0IzSWVWNWN4VHh0NGVzZVNxRktjelluZmY4Ymp3TW5tdzRUcmdpZHFsckVNWWg3eUZfQkpKWEV5Q3hFSkVRd3BkZGt6cVdVWk9HUEYyTFZsSG00YlFmc0t6aWZNVnlSMVphTmh5RjhJUmlnVVBxUkZi?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 04:02:45 GMT",
-      "isoDate": "2026-12-24T04:02:45.000Z",
-      "source": "Mojok.co",
-      "sourceUrl": "https://mojok.co"
+      "title": "Harga tembaga turun di bawah US$12.000, tertekan isu industri AI",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVpJbFVNZ0IyYWQybGdVSFpRYnVhS1M0b3JCSV85b09vNzVCRXB2eEY0bms5ME9MTUEzQzJ1eEl4Nkx2MHhBaDhRUkN1MGRYR1BmSS0yRUk2N1VkNEJ0UUlMMDJfdjdaSWJXeDFNTlhzZnJLeDJiMm5LRzJiRWNndENlZTY4N00tMVBlM2liNElsbGhxVTZQdnh6TmVUTzhWbXVIc0hVeTZsZw?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 06:00:00 GMT",
+      "isoDate": "2026-12-24T06:00:00.000Z",
+      "source": "IDNFinancials",
+      "sourceUrl": "https://www.idnfinancials.com"
     },
     {
       "title": "Anggota DPR: Jangan Tunggu Bahas RUU AI sampai Persoalan Sulit Dikendalikan",
