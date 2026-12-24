@@ -1,9 +1,17 @@
 {
-  "updatedAt": "2026-12-23T23:01:05.408Z",
+  "updatedAt": "2026-12-24T01:00:02.525Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
   "items": [
+    {
+      "title": "AI Masuk Pasar Modal, Sejauh Mana Bisa Membantu Keputusan Investor?",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbTVUSXc0M3UwVlZuNHQzbWhCZHJXUTFaQ0FnamFZNkNxSW5lZk1wLU1jNDE0LUZkQzRNRjRPNzYzM2dTeFJGNUtvUlFDSjBad0lDdWZmQUhGV1dnemlNOFpXbkYzaXZERHJzc3J6ZEdFbGhuMW05emVtbnEyVHB3dVlIc3RPS1Eyeld3Q3hzNlAxNXVKTkFPQnZTSmFFa0hmd1lYTEYzeXhvZkpiQ3ZHYzU2NDk?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 23:20:10 GMT",
+      "isoDate": "2026-12-23T23:20:10.000Z",
+      "source": "republika.co.id",
+      "sourceUrl": "https://ekonomi.republika.co.id"
+    },
     {
       "title": "Diskominfo SP Kota Cilegon Imbau Masyarakat Bijak Gunakan AI, Waspadai Penyalahgunaan Konten Digital",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSzZiODNGWjJ2SnJ0a2Y3STRWVEdGX0VQQjNLQjJ5dnZORXdSaVpSQ09iS3B0VFBOMEFfVTl0WThVREtRZnZDZDJZY1NSVnpremxOa1U4X2lIS0lZNnZwSTQ0cGZkaWlCV1NZdW5fTlhabGhJdmVNN3cyRzlBSXVCTEgydUxpWExwRGpEeXBYdkIyVnVST2tJOURVNEY4MWRsWDVpXzd5Wi05QjFxWmNNMHdkR29EblA0YUxUZEpBUC16WjdFbDJDYVF6Z2VLNHJQNHQ0UTE4MHlkVmJoTi1NXzFockM5djg?oc=5",
@@ -11,6 +19,22 @@
       "isoDate": "2026-12-23T17:20:17.000Z",
       "source": "Berita Cilegon",
       "sourceUrl": "https://berita.cilegon.go.id"
+    },
+    {
+      "title": "Agen AI Makin Sering Berulah Tanpa Kendali",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2N0Mzb3FULXRIaE5oMnB1dV9TRl8wYko4UDZGcmhjajlBbEhqWDBPTTZNZ29EQmJsZ1kxNTFkZE9aS3l0NUJCMXJITENndG5VamFwMnQyOWFqRllPeXJSUmxYRHBUOTZRZ2RjS0Z5VWZjMFNKdkRaS3BMSEk?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 00:00:18 GMT",
+      "isoDate": "2026-12-24T00:00:18.000Z",
+      "source": "Kompas.id",
+      "sourceUrl": "https://www.kompas.id"
+    },
+    {
+      "title": "SMK N 1 Kalianget Gelar Spektakuler Teknologi dan Bazar, Tampilkan Inovasi dan Kreativitas Siswa",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOemJPRUU0bm1mVEtzcDduOEtMeGR0d3FZWHQ3WktpM2tjSnlqeVdoMmRWUWVDWkpWRjVfX1RNTGtKbDVMUWlTU0loVFpOMmtyZzJDY0Z3TlNNajJDLVNNR25JQVhMTUxzeEZ3QUFXZi1uZVpYUGo5cjlQZ3FJMFZDMGIyaERUWFZVX0ZCMFdWZXNsZ2x2UkEyOElNd0VDb29ZQXpRblpWS3B3NkplX3FIVkpyTnB4N3FvVWcwdzQxVEp4cHo0a2ttYnZUZjNWaGd2WnNMMEdfNUFtcmFM?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 17:56:00 GMT",
+      "isoDate": "2026-12-23T17:56:00.000Z",
+      "source": "InfoPublik",
+      "sourceUrl": "https://infopublik.id"
     },
     {
       "title": "Insinyur Masa Depan Harus Kuasai Teknologi dan Etika",
@@ -21,20 +45,20 @@
       "sourceUrl": "https://www.umy.ac.id"
     },
     {
-      "title": "UMS Health Innovation Hackathon 2026 Matangkan Inovasi AI untuk Layanan Kesehatan",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUENKaTRkTzVudkl6MTlRNHhCYzNicUFLbTZobmpyMHV1YlhkcFpBalpYdnJuV0JDaWF3X2dobGlySnVJVmJmbVZUQ25WNnluZ3FLUEhKZUhodnlnamUwcnRwYmJlZC1lRTlOMlR2clJfSHNfY3oxQTA2Vko2a1JrUUtuazVOaUNWVnFNMjJ0MGxWT2ZSazhXNm5NaDBZREYya2FiaEtBOGlVU1Z5TnhhcGtpdk1QLVJUeDUwZGVFRk5UbzA?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 10:40:24 GMT",
-      "isoDate": "2026-12-23T10:40:24.000Z",
-      "source": "Universitas Muhammadiyah Surakarta",
-      "sourceUrl": "https://www.ums.ac.id"
+      "title": "Mendidik Hati di Era AI: Kolaborasi FKIP UK Petra dan VITA School Halaman 1",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdGNBaEh2RFJpU3BYMHNGSDB4QzlHZXNCQ1VvVzhaejZWZmdlakpvVzc2LUFLeXplZ1Rfcjl3ZmhJQ2JWeTdWQVoyTDhGMzA3NEdTOFlNV1c5dHJNcl94QXJPMm1rM3hnYjdYY2NwM2NOUks1YzJoTWFFcU9IbHpoS0hpbGU4RDVmR1Y2YjFYU092VnkzRkVCejV1ekRwenZub3hVaWE0UVFfU3I3TDIyYkZydHNJVzBfN3U1X2VVNkdPZw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 23:31:41 GMT",
+      "isoDate": "2026-12-23T23:31:41.000Z",
+      "source": "Kompasiana.com",
+      "sourceUrl": "https://www.kompasiana.com"
     },
     {
-      "title": "Perkembangan AI Dorong Inovasi Aset Digital, Investor Perlu Pahami Risiko",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdWxUQ0RQMXFFMkxNR0hrb18tZWliNWk3T3hJNEh3WEdWTjNnWDViSEZNc1VtUlBuWGhYNnVmWjB1Zi1Ka1M4dlRLNUpuMl9Ed2FZaFczUFlBZnF0WnRkUkVyM2NEZWdoUmh1TUdNWDV6MTJxVGFFTVZoZ1hqVzlJM3dwUkxnV0p0b2VMMDFjLVh4c2NiM0NXVl81NkRVNWt3SkpGMG1abmpyNldINkE3ZGtPY1ZveVdUUGVlYUtn?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 15:00:00 GMT",
-      "isoDate": "2026-12-23T15:00:00.000Z",
-      "source": "republika.co.id",
-      "sourceUrl": "https://ekonomi.republika.co.id"
+      "title": "Undang-Undang AI, Abraham Sridjaja: Regulasi Yang Mengatur AI Tidak bisa Ditunda",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMkZtWExTV1VJYWgtd1kycGl0VS1TS29YS2ItdERYSHNydVhITFVJRUE3cS1IS2JBVFo2bmNZSlZoOGJ2bXU5WWxlbVZzclVOLWJ0VGZvT1RTMVEwTTlZa3owR2RLLXIzQmZKTEdrM0t6dVBxRGVzMXduVUdzNUN5cDA4RmN1b3NHc3ZJRWVuWWNPaHQ5MUpTb1p5UGl6U0RudUFhQjBuQ1V5eEs5bjhMX08zZWhwSVRHQVBhSDRSbVhLN3JEWjVvVTM3dVAyc2wzd3RwMEZ0akVuWmV1X0R5NzZoT2V1UGhRSWtlSzRUSVpYR1BYeUxlVGpzektueFRGaDE2VmFYbUc3VlhiQzA3WA?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 00:10:00 GMT",
+      "isoDate": "2026-12-24T00:10:00.000Z",
+      "source": "RM.ID",
+      "sourceUrl": "https://rm.id"
     },
     {
       "title": "Sukamta Dorong Pembentukan UU AI, Indonesia Harus Jadi Pengguna Cerdas dan Menuju Kemandirian Teknologi",
@@ -43,6 +67,14 @@
       "isoDate": "2026-12-23T11:56:25.000Z",
       "source": "Fraksi PKS",
       "sourceUrl": "https://fraksi.pks.id"
+    },
+    {
+      "title": "Natal: Merawat Keagungan Kemanusiaan di Tengah Kemajuan Teknologi -",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTnhuMm9RRVhGRzBRcGFIY041YWlTd29xSjR2QjdabW9EaU5XbUpQZ2p3eVRielA4dTAwbkg0aXdVZjkyVTR2U3k4YlZqZXpTYlZ0T1Bsc2tSY1BsRm9pN3lGNHVraE5Nb0RyVkRCYzEwU3lGRDJ1OHE3WW5vQjdHbXBrcm42YXR5RjRIRFZsaVI4SHpz?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 00:30:55 GMT",
+      "isoDate": "2026-12-24T00:30:55.000Z",
+      "source": "beritabernas.com",
+      "sourceUrl": "https://beritabernas.com"
     },
     {
       "title": "TLKM Bekali UMKM Surabaya Keterampilan AI Pacu Daya Saing Produk Lokal di Pasar Digital",
@@ -61,36 +93,12 @@
       "sourceUrl": "https://kominfo.jatimprov.go.id"
     },
     {
-      "title": "SMKN 1 Kalianget Gelar Spektakuler Teknologi dan Bazar, Tampilkan Inovasi dan Kreativitas Siswa",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObWc5Nl9nYW96ZEJTWF9MX2F4V0hhd0Y5VHgtUU5GYnctekI5dWZCZ2lNSkJqQl9ONDdTNDU3eTI4R2QtUllrSE9KbUd1ODJJRnMxSDBnZnJ6bk9ISnBYNTduZTR5aUNCNVpCczFHVUpKNW1XdmszMGpNOW52M0FOVzhWVW1fb2Z5aXNEa2taVHJLdmFaTVpBLWtlczBUaHFTRlhnTng1bFlnRGl1eG52dTI5NlhpdlJZdVA2aHQyUUtoSTFPTDJBQTJsRQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 10:41:59 GMT",
-      "isoDate": "2026-12-23T10:41:59.000Z",
-      "source": "Website | Kabupaten Sumenep",
-      "sourceUrl": "https://sumenepkab.go.id"
-    },
-    {
-      "title": "Teknologi Bukan Lagi Pilihan, Melainkan Kebutuhan dalam Kehidupan Modern Halaman 1",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRThKckhLTldOcFZhaUZ6WnN6V0Z2aVNxUlJPczhVaXBocXFreHAtRUJBbGxlVEc2MEVXV042YjJYZ2s1RWxNVVZWZElGQklLbHgzZlM2Q0t1blBieW9xbU1zQ1NDYWtFRGlpdmdfZV95MUtxaEZiQWl4cWNNXy1wUUJjTnhDQWZGUlRydUZDUzZWeVlXRTZGbWhPNHBpZU9rOUhDbmZyYlB3T3Z6Ul9CUGpmeDRtMzZHNzZfZXF4dWkxS2ZLd05WeV91QUpHZmY1Z2lxRlBHVW4?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 15:19:30 GMT",
-      "isoDate": "2026-12-23T15:19:30.000Z",
-      "source": "Kompasiana.com",
-      "sourceUrl": "https://www.kompasiana.com"
-    },
-    {
       "title": "LG Gelar AI DD Festival Surabaya, Edukasi Publik soal Teknologi AI untuk Perawatan Pakaian",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZkJpUTdMWHNYRGFzMDFlN0dBc1BJVTFuRVdtUDhTWjdqd2JRa1hhaWJuVzVvanY4bTBIeWpQekRYaFkzajhRX2k2d1NPdFFlQ1c5N0F1dlFQZkNmMjBGalFrdVVVa3NMRW1ZU2dHWTVCLVgxNGt2NGpuTWNvdE5FRTI0REdiVHhQRjNGeWlsWFBKZUJraWx5N0dBTjM5SFd2cU8tcFZvQnZXckUxdjZuaFRpRWoyaTJac29QWWpmY2ZCTzBGWEdkbnBITQ?oc=5",
       "pubDate": "Wed, 23 Dec 2026 22:26:00 GMT",
       "isoDate": "2026-12-23T22:26:00.000Z",
       "source": "kabarbisnis.com",
       "sourceUrl": "https://www.kabarbisnis.com"
-    },
-    {
-      "title": "Menakar Peran AI dalam Peradilan, Ketua Hakim Negara Malaysia Ingatkan Batas Kemampuan Teknologi",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT0E0Uk1oS05GWHFyaHNoZW5QSzZXbFlHWWxpOW9YSlBzQUR4N0dEVnlWeS1wdTVHTjBMRGZRVmpfN2dTX3JxWngwaFRxUkJGU2lGTDV1dnBRbnNnWU1uTnliZk1MOXprVEUtX00zbncwZkVRUW1PUDNkaGpxbG5HeFZOaWtFZzljRG5oazNrYkxHOTlCNUxNY2ZBS1E3RmoxM3VIWW9Td3h0LTNXU0NOcTIzeFRtdTQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 03:45:07 GMT",
-      "isoDate": "2026-12-23T03:45:07.000Z",
-      "source": "Universitas Airlangga",
-      "sourceUrl": "https://unair.ac.id"
     },
     {
       "title": "PRIMA x CEO Summit 2026: Menghubungkan Riset dan Inovasi ITB dengan Industri dan Masyarakat",
@@ -109,20 +117,12 @@
       "sourceUrl": "https://cryptowave.co.id"
     },
     {
-      "title": "BNPB dan Danantara Jajaki Kolaborasi Penguatan Teknologi Kebencanaan",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGQxRU50UzluSjMtVTZoY01WWmJVYmNVMlFWUlFpZ1I1VTVoQnNZdlRFUHdNa2d6Q2hMdFNpVjRzTzVzQlZUa0NERnpNR0ZJZmdYYzJKSjltLTJscFB4ZVpZek81YkxHaHo4LS1TeXFjbzREYU9nblZUcjBZNElYY3dNN1FMdi1JN1dTR3hmRVQybUJWUnplYnJtb0ppckNlSzZvSDU1T2lRSUtuY2NoUmJST3lqV00weUtWUnB1NjgzUzA?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 10:33:06 GMT",
-      "isoDate": "2026-12-23T10:33:06.000Z",
-      "source": "InfoPublik",
-      "sourceUrl": "https://infopublik.id"
-    },
-    {
-      "title": "OpenAI Hentikan Eksperimen setelah Agen AI Prioritaskan Tujuan Sendiri",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kbngyYlppdmZzV1FTaWF3Z2pWWEp3RTRPUEc5R3BmOWhMMnNBOTFmVV95b0ZScUVGa0lTS1RuRXFXeFdLd3E1WDV2VmF1T3YyX2s1WXRDV3J3NGx2dlBTamVzWE9wWmM?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 13:57:42 GMT",
-      "isoDate": "2026-12-23T13:57:42.000Z",
-      "source": "NHKニュース",
-      "sourceUrl": "https://www3.nhk.or.jp"
+      "title": "Pemkot Cilegon Dorong Penguatan Ketangguhan Industri untuk Antisipasi Risiko Bencana Teknologi",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVXhobHNpeFh0cG5CaFpEMHExNmRlSmtCY2hWaDZRQzczbjc4a2tjSmlsU1dGZlhhNUpKRmNXS2ViYm9wT2hvdlBodVJrSkhuYnNRVDlqeUxIU1ZpWEpKQmZBSHV3SEdPQTdYdmhORjlBZ0dIYW94V29TQVJCYXFMUDNwNFE3NnJacVZ5YWNDdUw1QmxVeDRLakp4ZDl1X2pfTEgxYWtNdkIxTjB4QzFXb1I0dEViTVBBVnVuX0FVVzlrWmZSekZ5NFlNV2hfcVkzOXZBaGpFbWNaN3NoSFVZ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 17:08:21 GMT",
+      "isoDate": "2026-12-23T17:08:21.000Z",
+      "source": "Berita Cilegon",
+      "sourceUrl": "https://berita.cilegon.go.id"
     }
   ]
 }
