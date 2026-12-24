@@ -1,16 +1,24 @@
 {
-  "updatedAt": "2026-12-24T04:00:15.936Z",
+  "updatedAt": "2026-12-24T05:00:15.926Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
   "items": [
     {
       "title": "Anggota DPR Dorong RUU AI, Dukung Pembangunan Kecerdasan Buatan Dalam Negeri",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdWVTa3Q5ZzZZVHFZYXFiazIxcTFjQWdsREJrLVIyd3BjSGcyUXBUSGtETkVfUDFwd25BYzBORHhBZ2RBMkdnMmxUM3dfemJ4RlRQanFxRC1lVm4tQUVzdlBub3dxLUZQRDB3ZnpXX0dIdkd4cUVsR2s1S2M1T3dCVlVhTFhOWmlNcmNYbzAwMnBBNkJpMUpmeUJPVzE0SjBLNV9RWmM0T1JrU2xSdksxT3k2Mks4aXlxcE9kNWlOSGdYTHEta012QTFaT3Vwc21HUXF4cEl5ZVV3MUxfY3NxaUhtMkQwUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY1Y1NHZOd1RWa1JZZ3VpUmVDNHRvMUZJaHpaNEJmV3dSQWl5STZ1MmstbEJmemZWcjlzcTc4SVNTb1pvenBORFRvNTVCU1E0MnN1SF9Eb3hVZEJaTTd4WUZIeHF4ZHFLMHhzdnlGN3ZxVkdDUF9RdnVTU0dZV1FOQ09fYmwzMXlrUkg2LXR3aGlMdS0xSkltMm8wMW5hUXdEb0YwWFl0WWVTNzNwOHdEV2FCWmpaUmN4c3l2aHh4VUJZalhYS3hJ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 03:21:00 GMT",
       "isoDate": "2026-12-24T03:21:00.000Z",
       "source": "Kompas.com",
       "sourceUrl": "https://nasional.kompas.com"
+    },
+    {
+      "title": "Dari Indonesia untuk Timor-Leste, Teknologi BIB Lembang Dorong Lahirnya Kerbau Perah Unggul",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY0lST2dLSTVPd3JTYmN2V3Z6Mi1fak9UMkJpYk10VlBJSGQ0bHRDcHRzU3NvMjVfZ3pWUWkzanE4UXppTHdwNHRxRlNpTWFuTTVTSUo4MVo2RGZnLVRReDV3Skk1M1cxRDVVcEhMazhfWjhLdjMxeGt2STl1Rk01WENyc3RZLUk1aENyT1p2cnM0c083bjBlanNGWDNGQVM0RElJMDVHczBWTGZoUkZ4ZGxWbW1yaXljRkFOMVJyNmRwWUdfSlQ2djVB?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 04:02:33 GMT",
+      "isoDate": "2026-12-24T04:02:33.000Z",
+      "source": "pertanian.go.id",
+      "sourceUrl": "https://ditjenpkh.pertanian.go.id"
     },
     {
       "title": "“Our Boss is AI”",
@@ -29,12 +37,12 @@
       "sourceUrl": "https://ekonomi.republika.co.id"
     },
     {
-      "title": "Dari Indonesia untuk Timor-Leste, Teknologi BIB Lembang Dorong Lahirnya Kerbau Perah Unggul",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY0lST2dLSTVPd3JTYmN2V3Z6Mi1fak9UMkJpYk10VlBJSGQ0bHRDcHRzU3NvMjVfZ3pWUWkzanE4UXppTHdwNHRxRlNpTWFuTTVTSUo4MVo2RGZnLVRReDV3Skk1M1cxRDVVcEhMazhfWjhLdjMxeGt2STl1Rk01WENyc3RZLUk1aENyT1p2cnM0c083bjBlanNGWDNGQVM0RElJMDVHczBWTGZoUkZ4ZGxWbW1yaXljRkFOMVJyNmRwWUdfSlQ2djVB?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 02:28:00 GMT",
-      "isoDate": "2026-12-24T02:28:00.000Z",
-      "source": "pertanian.go.id",
-      "sourceUrl": "https://ditjenpkh.pertanian.go.id"
+      "title": "Ketua PWI Jabar Ingatkan Wartawan Tak Bergantung pada AI",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcUJGOTJhX2RTYjZLN3BXTm9ia0c4TXdNcHphUVBNU0g0a1JYdnJidjFJQkp1anI4WVJRUzA5S2JJcGVyT0Q3aDA2Y1liNTBHQnFNVnAtN0tRUkFKMzFaUThMSjBKNDZjenpScklfVlotLVZQTm92WnB1ZXBpX01DeVVBU0tJa1FxWWc?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 04:40:00 GMT",
+      "isoDate": "2026-12-24T04:40:00.000Z",
+      "source": "Kabarindoraya.com",
+      "sourceUrl": "https://kabarindoraya.com"
     },
     {
       "title": "Diskominfo SP Kota Cilegon Imbau Masyarakat Bijak Gunakan AI, Waspadai Penyalahgunaan Konten Digital",
@@ -77,6 +85,14 @@
       "sourceUrl": "https://gerbangpatriot.com"
     },
     {
+      "title": "Guru Muhammadiyah Jember Raih Best Presenter Riset Gamifikasi AI Internasional",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRFpSdFBVcjVqdkFBNDNZNWYyNU9GTE1aaHA0T1BjT1FzQUFYOUEtNVNkZnI4d1BONVVyZDFTbi1NZEJkT1BGbF91b2Y3ZmNpVTRuY1kyV1ltbHVlSmlYSTRMQ1R0bEJ6SGt2Mkh5NGpNb2Z6Z2JaekR3dGFZTTRNRzRwOFFzVjdlT185VmVUMnlaeXpfY0J2Slpqcw?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 04:01:53 GMT",
+      "isoDate": "2026-12-24T04:01:53.000Z",
+      "source": "PWMU.CO",
+      "sourceUrl": "https://pwmu.co"
+    },
+    {
       "title": "Sukamta Desak Pembentukan UU AI Demi Cegah RI Jadi Pasar Asing",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTGk1ZjRDdG8tTGVNYjRRWks0S2RvWlZuS0k2X1h1Zy1VdzZCNkE3TUREczkyeVFfVDdVYmxMcDBLUWNnV183N3ZPaTQ2a2hDX0Y0RW1aLWwzTmg0R2pUYTExa3VDZGRtYS1kTVpmUElUYXlsMHVNRmRlNG5YLVlmZDhNYm5zaHlPQlIwLTlJVkxuMFRTenpQSzZTc3N4WklrOEJEampfbUJNMVVfTm9oelFhMA?oc=5",
       "pubDate": "Thu, 24 Dec 2026 01:24:32 GMT",
@@ -85,28 +101,20 @@
       "sourceUrl": "https://www.panjimas.com"
     },
     {
-      "title": "IPOT X Boyong Tiga Penghargaan Internasional lewat Inovasi AI di Ajang Global Banking & Finance Awards 2026",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNN2lsT2tZdDdxV04tVGpFdzdIcUFaWTlpX055LUU0cDFyZW5oLWo0NW9IWmZIUURmOUF4WFpGbkJZZGp6Zk1DSzgyazhycDFYXzRZb04xRG42RnVUbG51azJjVHJYSFd2UFRBSXM0YjVhXzE5MDVGU242THpRcVp6Zmo2Y3RLOFpFVll6RGpWb2tKMlFKTWpZd1V0RmFBbGlwMFhxUzBfTDFqVU5odjFRNXFUYTRBYm80UXN5aWdydzlaa2VFd3o4LXkxV3U0Q0JrRzU5Q2VtOEZYZ0Q1ZW8wV0JaRjdJR2dyVnlCQWpB?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 02:59:41 GMT",
-      "isoDate": "2026-12-24T02:59:41.000Z",
-      "source": "Bisnis.com - Market",
-      "sourceUrl": "https://market.bisnis.com"
+      "title": "Waka Komisi I DPR Dorong Bentuk UU AI, Sebut RI Jangan Hanya Jadi Konsumen",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUxjdFh3SlFMU29MWS1mM0FLRktrdG5wMk9KOGNVYlBGQnpZdU9CUVZWVGZlY0l5TlRKWXB5OFNRUDZ1SmtPVFcyNGhTSEk5YW1EX0wwMTRZNlJ3bFRKODBxcTkzRlNteVE3QWtDNWZBUlRRdmFOckh3Z3FDNHcwbDFPc3VNVnhTVXVuUDBaZE80WFlaT2hUSWRuR0g3RlNlTlNpZmRERU12UzM0N0t2QjZ1QkZkQmhxZ3Qw?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 04:30:00 GMT",
+      "isoDate": "2026-12-24T04:30:00.000Z",
+      "source": "Kumparan.com",
+      "sourceUrl": "https://kumparan.com"
     },
     {
-      "title": "Sukamta Dorong Pembentukan UU AI, Indonesia Harus Jadi Pengguna...",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLS1tRE9zM1ViNF9aX3pCRDc5UUIyTUJ4UDB0cDBqd2ZOTTNfSDhlS1dhXzRhZ0xiOE9hdG9qMUZZaTF0Vm1lRkhBc2QtTlUtczZ5T0lYZXJoQ2Y2Z25EaXBmdll0N0ppUjgzQmNzSGJGcFViNGtobFBsUVB4Um1lemNEX0NqN01GV1FHQ0hkWC1jMGtUczd2eXBnaVBDX2F0Q2NqNHZhZkVkNU5yWHZsWUw3SldHSDF5aXNBM1YyWmVLTzBIWW9RVkJXNmlVem1GVldmaU95UHpheThJcmfSAeQBQVVfeXFMTVFFZnJHZXB3VDFueVo3aU13Z0RnS2dEaVZGd29WY3I4ZU1Zc2lkWUV4LWN3ZlNlWkdVdjVOM2RObjBEcGw2U2ZCVTlvTUhBTWZwa0tHQ2VBb3RDWWlVUVNMSC10QVEwSDhfU1htYU5PcllfdkJRRXFSSHJHeGJ3UmV6X3pMXzNRSGUza0N5ZTFVb3gwQzJpN3E4cS1ibXI1aTZVanZfS0dDZVRQcVRob29sWjlYenl5QWk4YnFDOThNbFJsZ0p2WTh4bnhDbG43bEc2TXltUkVUbHhCQV93VVM3X2x0?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 02:26:25 GMT",
-      "isoDate": "2026-12-24T02:26:25.000Z",
-      "source": "Langit7.id",
-      "sourceUrl": "https://langit7.id"
-    },
-    {
-      "title": "LPMPP Untad Beri Penguatan Praktis Pemanfaatan AI",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSldxZ001a1hEVmdOdVh3VVdhZWNhMTgwTHRuSDY5Sm1GX1M2Z2lhQ2xPbUZNanZiR01PYjRRdExZVjQxRlFZcW5WcUNvalZ5UFd6VGVFc3NJM19qeW8waUdBRVNWV2lPMEU0RWtBTlpuSFVOV0hNTDQ5eEFqaEkzbzFfYXNqSmI2MVo4THNPVURvbkt4M1IyVV8ybw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 01:02:12 GMT",
-      "isoDate": "2026-12-24T01:02:12.000Z",
-      "source": "harian mercusuar",
-      "sourceUrl": "https://mercusuar.web.id"
+      "title": "Perlukah Kita Fanatik terhadap Platform AI Tertentu?",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUU45ZGczN0VDb3B3TkVYVWxTdnZfR2UtaFBzQ2F5enpzVnVTdEphZ0IzSWVWNWN4VHh0NGVzZVNxRktjelluZmY4Ymp3TW5tdzRUcmdpZHFsckVNWWg3eUZfQkpKWEV5Q3hFSkVRd3BkZGt6cVdVWk9HUEYyTFZsSG00YlFmc0t6aWZNVnlSMVphTmh5RjhJUmlnVVBxUkZi?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 04:02:45 GMT",
+      "isoDate": "2026-12-24T04:02:45.000Z",
+      "source": "Mojok.co",
+      "sourceUrl": "https://mojok.co"
     },
     {
       "title": "Anggota DPR: Jangan Tunggu Bahas RUU AI sampai Persoalan Sulit Dikendalikan",
@@ -115,14 +123,6 @@
       "isoDate": "2026-12-24T03:49:00.000Z",
       "source": "Kompas.com",
       "sourceUrl": "https://nasional.kompas.com"
-    },
-    {
-      "title": "Agen AI Makin Sering Berulah Tanpa Kendali",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2N0Mzb3FULXRIaE5oMnB1dV9TRl8wYko4UDZGcmhjajlBbEhqWDBPTTZNZ29EQmJsZ1kxNTFkZE9aS3l0NUJCMXJITENndG5VamFwMnQyOWFqRllPeXJSUmxYRHBUOTZRZ2RjS0Z5VWZjMFNKdkRaS3BMSEk?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 00:00:18 GMT",
-      "isoDate": "2026-12-24T00:00:18.000Z",
-      "source": "Kompas.id",
-      "sourceUrl": "https://www.kompas.id"
     }
   ]
 }
