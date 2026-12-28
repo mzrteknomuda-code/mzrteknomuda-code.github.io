@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:42:29.442Z",
+  "updatedAt": "2026-12-28T14:44:05.635Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
@@ -53,6 +53,14 @@
       "sourceUrl": "https://news.ddtc.co.id"
     },
     {
+      "title": "Takut Digantikan AI, Anak Muda Mulai Beralih ke Pekerjaan Lapangan",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3BaUkFfd3lVbHFfRVk4QUZuSTNFbU9tUDhGWXRzQmJmZ0t0RVFtakNraWRlWW1qS21pMlA0Vl9XdEd2SXowT2U3eVg1LUtoalRRaXZjLWdfQ2x5b19OX0NIWmNBZzhDbU1IbjlnSG82MTFfQUdKYmlJNExTSzhNQ2dNU09ER2lRTGtQeDd4ZVlydmFranpzQVNPSG01bTVpdzhFbkRXVTRhaUUwMUtiNUFUaEpoZw?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 12:02:00 GMT",
+      "isoDate": "2026-12-28T12:02:00.000Z",
+      "source": "Kompas.com",
+      "sourceUrl": "https://tekno.kompas.com"
+    },
+    {
       "title": "AI Tolak Bayar Klaim Asuransi Pasien, Wakil Rakyat Turun Tangan",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaENFbnBMOEIwb1hvOFV1NFVULUNxMnJIWWg4dnJSVFZhdnNDRzd2dzBFUHNKeEI1U3ZKVXVvLXlFVkpvSGRMRU1DQmZib09yeWJMdmhEbkVXNEMycDFSOE14RFNVdmxwc180SjR3ZVlxaFNkd1ZTYUZMLWs3enlZZHhVUk1lakRPRWNUd2ZlS2xtQ05JUEhaOWdPYnFQVGpwclQwMUJ0SjRuelZfa2t0VE14dFlObmxvTXgyRTVCSQ?oc=5",
       "pubDate": "Mon, 28 Dec 2026 12:45:00 GMT",
@@ -83,14 +91,6 @@
       "isoDate": "2026-12-28T09:18:00.000Z",
       "source": "TVRI News",
       "sourceUrl": "https://nasional.tvrinews.com"
-    },
-    {
-      "title": "Takut Digantikan AI, Anak Muda Mulai Beralih ke Pekerjaan Lapangan",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3BaUkFfd3lVbHFfRVk4QUZuSTNFbU9tUDhGWXRzQmJmZ0t0RVFtakNraWRlWW1qS21pMlA0Vl9XdEd2SXowT2U3eVg1LUtoalRRaXZjLWdfQ2x5b19OX0NIWmNBZzhDbU1IbjlnSG82MTFfQUdKYmlJNExTSzhNQ2dNU09ER2lRTGtQeDd4ZVlydmFranpzQVNPSG01bTVpdzhFbkRXVTRhaUUwMUtiNUFUaEpoZw?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 12:02:00 GMT",
-      "isoDate": "2026-12-28T12:02:00.000Z",
-      "source": "Kompas.com",
-      "sourceUrl": "https://tekno.kompas.com"
     },
     {
       "title": "B300 untuk Pelatihan AI: 8B hingga 70B, dan Berapa Biayanya",
