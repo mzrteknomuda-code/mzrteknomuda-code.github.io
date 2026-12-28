@@ -1,6 +1,17 @@
-# Berkas agent, backup, dan log tidak ikut ke GitHub Pages
-agent/
+# Log, backup, dan berkas kerja agent tidak ikut ke repo
+agent/*
+!agent/lib/
+!agent/lib/*.js
+!agent/auto.js
+!agent/auto.sh
+!agent/deploy.sh
+!agent/deploy-gh.sh
+!agent/news.js
+!agent/cron-guard.sh
+!agent/topics.txt
+!agent/topics-used.txt
 *.bak
 *.bak-*
 *.log
+.news-changed
 .DS_Store

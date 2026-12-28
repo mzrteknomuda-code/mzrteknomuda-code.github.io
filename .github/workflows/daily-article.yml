@@ -1,0 +1,52 @@
+name: Artikel Otomatis Harian
+
+on:
+  schedule:
+    # 1 artikel per hari pukul 22:17 WIB (15:17 UTC).
+    - cron: '17 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: piksel-pop-content
+  cancel-in-progress: false
+
+jobs:
+  generate-article:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sinkronkan dengan main terbaru
+        run: git pull --rebase origin main
+
+      - name: Tulis 1 artikel + halaman SEO statis
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node agent/auto.js --no-deploy
+
+      - name: Segarkan berita teknologi juga
+        run: node .github/scripts/update-news.cjs
+        continue-on-error: true
+
+      - name: Commit & push artikel baru
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add js/articles.js "post-"*.html sitemap.xml robots.txt js/news.json
+          git add -f agent/topics-used.txt
+          git diff --cached --quiet && { echo "Tidak ada perubahan."; exit 0; }
+          git commit -m "feat(content): artikel otomatis harian $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push origin main

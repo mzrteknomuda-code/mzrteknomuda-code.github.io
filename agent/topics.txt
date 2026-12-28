@@ -1,0 +1,67 @@
+# Daftar topik untuk penulisan otomatis.
+# Format: Kategori|Topik
+# Kategori: Desain, Kode, Produktivitas, Kreatif.
+# Topik diambil berurutan; yang slug-nya sudah ada di js/articles.js dilewati.
+# Tambah baris baru kapan saja; baris diawali # diabaikan.
+
+Desain|Membuat sistem jarak yang konsisten di CSS
+Kode|Cara membaca pesan error JavaScript tanpa panik
+Produktivitas|Menyusun daftar tugas yang benar-benar selesai
+Kreatif|Menghasilkan ide dengan membatasi alat
+Desain|Kenapa tombol butuh ruang kosong di sekelilingnya
+Kode|Fetch API: menangani loading, sukses, dan gagal
+Produktivitas|Teknik 45/15 untuk kerja yang butuh fokus dalam
+Kreatif|Menyimpan bank ide yang tidak jadi beban
+Desain|Memilih ilustrasi tanpa merusak konsistensi visual
+Kode|Menulis commit message yang berguna enam bulan kemudian
+Produktivitas|Rapat yang lebih pendek tanpa kehilangan keputusan
+Kreatif|Ritual review karya sendiri tiap bulan
+Desain|Cara membaca tipografi poster dan menerapkannya di web
+Kode|Struktur folder proyek kecil yang tidak berantakan
+Produktivitas|Menutup hari kerja dengan catatan lima menit
+Kreatif|Belajar dari karya yang gagal
+Desain|Warna status yang tetap terbaca oleh semua orang
+Kode|LocalStorage vs IndexedDB: kapan pakai yang mana
+Produktivitas|Satu tab, satu tugas: eksperimen seminggu
+Kreatif|Membuat ulang karya lama dengan alat baru
+
+Desain|Kapan memakai warna aksen dan kapan cukup abu-abu
+Kode|Memahami async dan await lewat analogi antre kopi
+Produktivitas|Memulai pekerjaan sulit dalam lima menit pertama
+Kreatif|Latihan menggambar ulang ikon sederhana dari nol
+Desain|Hierarki tipografi tanpa menambah banyak font
+Kode|Debounce dan throttle dijelaskan dengan contoh sederhana
+Produktivitas|Cara membagi tugas besar jadi langkah 15 menit
+Kreatif|Membuat palet warna dari foto sehari-hari
+Desain|Membuat tombol disabled tetap terlihat jelas
+Kode|Mengatur tanggal dan zona waktu di JavaScript tanpa pusing
+Produktivitas|Menulis README proyek kecil yang enak dibaca
+Kreatif|Menyalin struktur layout bagus untuk latihan mata
+Desain|Kenapa line-height sering lebih penting dari ukuran font
+Kode|Menyimpan state formulir di URL query string
+Produktivitas|Menjaga backlog tetap sehat dengan aturan satu masuk satu keluar
+Kreatif|Tantangan desain satu komponen dalam 20 menit
+Desain|Memakai border dan bayangan secara konsisten
+Kode|Menulis fungsi kecil yang mudah diuji tanpa library
+Produktivitas|Jeda layar lima menit yang benar-benar mengistirahatkan mata
+Kreatif|Mencari referensi visual tanpa terjebak meniru
+Desain|Empty state yang membantu pengguna, bukan cuma tulisan kosong
+Kode|Error boundary dan fallback UI yang ramah pemula
+Produktivitas|Merapikan tab browser jadi sistem kerja yang ringan
+Kreatif|Membuat seri ilustrasi mini dengan satu gaya warna
+Desain|Menata kartu artikel agar judul panjang tetap rapi
+Kode|Cara kerja CORS dijelaskan dengan bahasa sehari-hari
+Produktivitas|Menulis catatan rapat yang bisa langsung dieksekusi
+Kreatif|Mengubah coretan lama jadi komponen desain
+Desain|Kontras warna pada mode gelap yang tidak menyilaukan
+Kode|Validasi input di sisi klien tanpa mengganggu pengguna
+Produktivitas|Aturan dua menit untuk tugas-tugas kecil
+Kreatif|Membuat prompt kreatif untuk brainstorming desain
+Desain|Ikon dan label: kapan perlu keduanya
+Kode|Mengenal optional chaining dan nullish coalescing
+Produktivitas|Ritual Jumat sore: menutup minggu tanpa sisa menggantung
+Kreatif|Belajar tipografi lewat poster film lama
+Desain|Responsive spacing: pakai clamp atau breakpoint
+Kode|Membaca stack trace langkah demi langkah
+Produktivitas|Kotak masuk chat dan email tanpa rasa bersalah
+Kreatif|Latihan menulis judul artikel dalam 10 versi

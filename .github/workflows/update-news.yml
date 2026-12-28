@@ -1,0 +1,47 @@
+name: Update Berita Teknologi
+
+on:
+  schedule:
+    # Tiap jam di menit ke-17 UTC (menghindari antrean padat GitHub di menit 00).
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: piksel-pop-content
+  cancel-in-progress: false
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Ambil berita dari RSS
+        run: node .github/scripts/update-news.cjs
+
+      - name: Commit & push bila berubah
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ "$(cat .news-changed)" = "1" ]; then
+            rm -f .news-changed
+            git add js/news.json
+            git commit -m "chore(news): perbarui berita teknologi otomatis $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase origin main
+            git push origin main
+          else
+            rm -f .news-changed
+            echo "Tidak ada perubahan."
+          fi
