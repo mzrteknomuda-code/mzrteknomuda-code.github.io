@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:10:59.755Z",
+  "updatedAt": "2026-12-29T00:13:29.285Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
@@ -19,6 +19,22 @@
       "isoDate": "2026-12-28T17:16:56.000Z",
       "source": "Berita Cilegon",
       "sourceUrl": "https://berita.cilegon.go.id"
+    },
+    {
+      "title": "Makin Menjamur di Media Sosial, Pakar Umsida Ungkap Fenomena AI Slop",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KUjNLMnZRaVp2eDVHbHQ1aUdYeDQwRUpQUWlKaWdrM0FHaktSS2lpMU91M1lJVW9HYzREVFFQN0IyUHVZdFZkZXp6R010V1dpTE5QUjlQNkdmNW9ycGYwSDlicHhkamY5T1E?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 10:24:30 GMT",
+      "isoDate": "2026-12-28T10:24:30.000Z",
+      "source": "Universitas Muhammadiyah Sidoarjo",
+      "sourceUrl": "https://umsida.ac.id"
+    },
+    {
+      "title": "MacBook Neo hingga iPhone Duo, Ini Deretan Gadget Terbaik 2026",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHQ3bUFlY2d3X1ZiMFBlZVZULUw2YXlxbFMwTE83X0RkSHFwaU9VYWlXTGxfWl91alFQLXYxZE5ULWdLNWNtN1hadUFBR2gyUncxVE1HRlQtSlZGZWdpOUM0ak9tY3BtandnUVB5N1d2ZU40bDQ5Z0pONlIzX0l2bUltNGtBUmR5MDBVbGVhMEg3azV2WVJQNlJTODM0RnPSAaQBQVVfeXFMUDBvWlF0X1ZJZ2t0QXEwd1JSRmRkNkpYZHlKQTRMY0VkRzg4NVMzT0JKYnBWdVZrX0IyQzNoUXBJUlktaS1rdkRYNHJGNzBWVlgwLXA1MzZGYXJIZW9NdHBSSXhaaDVGR2x3aDJlcFdrbExUUlh0R2tNU210aGVyS0lsVlVNbmZtTmhkX3RGOTBBblpYeW1pWjNMZ2xzVmZ1Y2JaSnA?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 22:13:00 GMT",
+      "isoDate": "2026-12-28T22:13:00.000Z",
+      "source": "Koran Jakarta",
+      "sourceUrl": "https://koran-jakarta.com"
     },
     {
       "title": "Huawei MatePad Air Z Meluncur di 8 Januari 2027, Tablet AI Agent Pertama di Dunia",
@@ -69,6 +85,14 @@
       "sourceUrl": "https://geotimes.id"
     },
     {
+      "title": "6 Dosen FEB Universitas Bung Hatta Kompeten dalam Sertifikasi AI",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2pKWWlxU0dlMHRCVm9nY2RzRUVJaGVGbl8yVkdyZDQyS00yQWpiQzFNX1Z3UmZfazVyWXJfSDVLa1daRF9RaTFPWU53S01PN0hfMVVidnRtY1puXzB6QzJTSVR2bENrTVZhZ01FRVZpbnhuVUYycnNkNXR6TXkxSmFHWlNvdy1LU1BCR1FsNDk3WXFVU21Jeg?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 08:24:49 GMT",
+      "isoDate": "2026-12-28T08:24:49.000Z",
+      "source": "Universitas Bung Hatta",
+      "sourceUrl": "https://bunghatta.ac.id"
+    },
+    {
       "title": "Prodi Bisnis Digital UMKU Bekali Mahasiswa Manfaatkan AI untuk Inovasi Model Bisnis",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWUydmx6OWdtdW5lX2tLbHkxNjBxWUZESTRMbXhmREl6RUYyaXBhYmZ0clJLSXlfSTExTlh4bVV4ZXlreUw3LVRkYjlkLVBCUS1YMFV5M0N5X012SUtaRE5JQ2FjRFJFZXpuQTY5RzFkWmJQaU1XeWZ1bkpvRXljVnoxWkVqZENmalZIanZWR1M4bHpnb2MwR0RZQ0hTVWNnMmJ5eWdXUnBoeDg?oc=5",
       "pubDate": "Mon, 28 Dec 2026 08:39:00 GMT",
@@ -99,30 +123,6 @@
       "isoDate": "2026-12-28T14:17:02.000Z",
       "source": "detikNews",
       "sourceUrl": "https://news.detik.com"
-    },
-    {
-      "title": "BRIN Dorong Inovasi Teknologi yang Aplikatif untuk Kebutuhan Industri",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTVNnekN5TTZmMDJabExFTVN4aGt3MlRMSzhTUmxwUE9PNVFHdWtLbE43WkgxTC1TNXBCektlMzJfcThzYkUzanZYNHFsTDB3ZTdtQ3N6WVR6X0JVbFZWT18yTllZekhoQ2d3U0JJMFFYTDBWcFVZV0hTcmJsd0NhZWlCeWFJZ2JVZEgyYjhUdzFEV2U5a3gtVUw2VlBLZGVKMnM0?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 18:55:00 GMT",
-      "isoDate": "2026-12-28T18:55:00.000Z",
-      "source": "Media Nikel Indonesia",
-      "sourceUrl": "https://nikel.co.id"
-    },
-    {
-      "title": "Lansia Mulai Manfaatkan AI untuk Mempermudah Aktivitas Sehari-hari",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGtjbEl1N19jQjVLVXZDenVJVVE2MG1zZm5VRmFvMm82R0J2WXNUWkNIa3JMOFJCMGNST09Qalp0a0NtalRUQWcwOFdueG5lWEVUbVVsM2ZqcjJLbVRnOFl2UGJkdEdQQVhFYWVPX0dKRXpPRXJOSWNocVZWWEl2Nkd3Snp4czBBOVBIVE5EVjZsS0dTMFE?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 00:00:05 GMT",
-      "isoDate": "2026-12-29T00:00:05.000Z",
-      "source": "Keuangan News",
-      "sourceUrl": "https://keuangannews.id"
-    },
-    {
-      "title": "Menilik Peran AI dalam Atasi Ketimpangan Akses terhadap Keadilan",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnRyV3Z5NXVzczF6X0g0RkpULXFVdlpxU3BZR0wzYVFPZUdNSUI2Z2xzZ2NsNVkyeW1jaHFRNHMxTGZuOC1FMy1DNUFMd3puYXJScTJMSFgzRnhBS2tQZ0IxM1l1Y2NBUmJCcXdkRVpURlJweTFuS29Kc24tUXgtWUtjY3ZEZTVtbGdDbEV0bU5xY0dIM29OamozQU9MLThvNS05MU51TEU1YWZYVzdn?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 06:30:00 GMT",
-      "isoDate": "2026-12-28T06:30:00.000Z",
-      "source": "DDTCNews",
-      "sourceUrl": "https://news.ddtc.co.id"
     }
   ]
 }

@@ -5,3 +5,4 @@ Menghasilkan ide dengan membatasi alat
 Kenapa tombol butuh ruang kosong di sekelilingnya
 Fetch API: menangani loading, sukses, dan gagal
 Teknik 45/15 untuk kerja yang butuh fokus dalam
+Menyimpan bank ide yang tidak jadi beban
