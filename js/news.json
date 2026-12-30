@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:05:16.659Z",
+  "updatedAt": "2026-12-30T23:05:33.937Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
@@ -93,6 +93,14 @@
       "sourceUrl": "https://koran-jakarta.com"
     },
     {
+      "title": "Berita & Ringkasan AI Saham BBAI - Hari Ini",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91UDh3M0JoS0FXLUhPRUZlLTJTXzB2M1NZTXhPbkpUakN5T0I5RlhZUDA4QnNOY2JyX2VBeDVDNFVlc3JYY0RmaDM2aDg2UmlaZkp2WVpIM3JCd05vMHRuR0xKM0NMYUk?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 15:56:00 GMT",
+      "isoDate": "2026-12-30T15:56:00.000Z",
+      "source": "Ajaib",
+      "sourceUrl": "https://ajaib.co.id"
+    },
+    {
       "title": "Panduan lengkap Elements of AI, kursus AI dan sertifikatnya",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPck5wa1pTblQ3M2RjbFJaRHRzOW1OMzZVVnRwOGcxQjQxdGxjZmEtbHlNVExqZElVdGc4eTYtWHFvM1Q4Mm8zQ3lMVzJOQTgxLWhybkVkZzVwcGpMNWRzai1hSGVVWjNMX243czhCb3ZKWnhKTGdjRjI4WUVSclAyNlFKMDdlQlF5Rjd0MDdtVzVvZ19HejV0WW5sZ01ZSDVyVW1HRg?oc=5",
       "pubDate": "Wed, 30 Dec 2026 20:30:17 GMT",
@@ -115,14 +123,6 @@
       "isoDate": "2026-12-30T09:06:00.000Z",
       "source": "Pasardana",
       "sourceUrl": "https://pasardana.id"
-    },
-    {
-      "title": "Pemkot Medan Luncurkan Layanan Aduan Warga Berbasis AI via WhatsApp",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTBsYnJfSGctbXRIWmhmbWswcjJONEl6RmtZSkpaUEhoNFJ3el9mLTNnYWJ6bVIzT3lNbFVhbTdjcENuVXR5Z1FjWHFZN2lEZVRPaUFqTlVsNWVaeHlkYkhfWENweVVlRm1nSThONThOVTlFQzF2R1VDdVlXTExWM1F6MHdYNF9DWDV2WHJJalJhVWw3cXdkVV9UOXgwUVZNYWt6c2YxU3VjRkpVWE50amc4a3NlSG5u?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 19:15:13 GMT",
-      "isoDate": "2026-12-30T19:15:13.000Z",
-      "source": "republika.co.id",
-      "sourceUrl": "https://news.republika.co.id"
     }
   ]
 }
