@@ -1,9 +1,25 @@
 {
-  "updatedAt": "2026-12-30T10:39:25.867Z",
+  "updatedAt": "2026-12-30T23:05:16.659Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
   "items": [
+    {
+      "title": "Pemkot Cilegon Jajaki Kerja Sama Ketenagakerjaan dan Teknologi dengan Perusahaan Jepang Kyotsu",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPek9qMHpOTXU5UXFnZnk5Qm1VTmtlNWJFOEd0R0RoMlBDMkhFczRqWWEwYVJyNXRtRGFQRzhzQ1YzdjN0N1kyZklUa3dSRUtKZEgzRnRYWEVDX0ZPYlhsdmpuWDVzUXdSVm1LX2JPSnp1M0NHM2pmRklUdlVTbDhGUjZrZHdXT0ZSV0E5eC0xc1ltODdPSnM4LTROb0RRY3FOY2ZzME1ocUViZ1hvT2V6Mm9HRkJXbnBlUnRNcGVFRTNpYkJkdVZvakZBQUFSTGxZZW13VGhVNzAzckkzam9r?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 17:08:09 GMT",
+      "isoDate": "2026-12-30T17:08:09.000Z",
+      "source": "Berita Cilegon",
+      "sourceUrl": "https://berita.cilegon.go.id"
+    },
+    {
+      "title": "Wall Street Ditutup Melemah: Dow, S&P 500 dan Nasdaq Terseret Ketidakpastian AI",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHZwSWpCOXNyWHJQenJSdVo1ZVo5VFlwNkxnMGdOUVZHTmlDYWlpZjQ2MmM3bUo1ZTRGWkhzQzFxcHlsUHdkSEp5akJRV3FCdnVJVTFETXBGSEJBZWhRcTlZUE81cmhLVTkyRU9INjltckI5ZzEwcjFKUXp5Z1NET3lFdldaVjlIUFhaM0tiTExmWFNKSi1ScDRORlZUMzlzb0VQak1oblpEUjZkdGtnWC1B0gGqAUFVX3lxTE1mNThsQk9hLTBndnd0UFExSG8zUlZzaHFwVWM5NFFhYmtxeHJDc0Vqc3BrZmlSTm1Zclk2MjRnalMwLTlqalFRbnZQNEE5akxFeGItNVpKZjFrZkFQYWs1TmY3THI5Mi1uNTJZcF9NazdRd3VadXNDcnVlc1BHejV3bWhwOGRqVHdEemdDeDZYOEozMmQ3d1FBd2oxR3A1NzVHV2RVZWFpNmxn?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 22:25:05 GMT",
+      "isoDate": "2026-12-30T22:25:05.000Z",
+      "source": "kontan.co.id",
+      "sourceUrl": "https://investasi.kontan.co.id"
+    },
     {
       "title": "OECD Sebut 77% Otoritas Pajak Dunia Telah Gunakan AI",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMmIyNkc2OXZvakRfYmhmQTh0T0ZMSG5nTlBFVlpGR0xZbnhXRk5KRlFUeGRBbDVmdDhKOGhtd1pOMUhHWHNCbHlOQU4zNGZuT3hodEFQaktGVjRWaGVyaldmZm1SNTNSNEV5MmFsQTNrNnVjbkh6Nmt1NkEtZVBSX0dWdTJvdHc?oc=5",
@@ -21,20 +37,44 @@
       "sourceUrl": "https://kemdiktisaintek.go.id"
     },
     {
+      "title": "Haedar Nashir Wanti-Wanti Ketergantungan AI dan Komodifikasi Pendidikan",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORXNMNWR6bzVTQ0c2NFNnTndMRDVoUS1XUjV3S3JGXzh4UGpFdmFMQTdhQUJqSDZSeWI5VlFqMUFQdnRkRUtsX3A3cUVjRGN1WWpzYlVlVEhsbGZFTW41VFZ0M0pZbXpPZjZQMjFmZGpQLUZrYW0ybHhCRXZ4X2JSa3A5elV2Ty1tenpPU3ZHdE4?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 15:52:00 GMT",
+      "isoDate": "2026-12-30T15:52:00.000Z",
+      "source": "tvMu",
+      "sourceUrl": "https://tvmu.tv"
+    },
+    {
       "title": "Teknologi: Google diretas saat Natal, kode model AI tercanggihnya dicuri",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaMFVNNk11Nl9xSmFRcHUySjYtNURGT0I4TTB2SGZQMHNORERDb3V4aXRLNi1xRzZoYlhKMGMyQUFYb0JySVR1UmJwcjdrcXduSUFiOW0yRjRiakpxM2YxYUJ30gFnQVVfeXFMTTV6R3lOY3pYRkhzUnpqQ2d4Q08wdURMZVJ3amc4Sm1Tc2c0cEpxYjJkNUVQb1BhaFlFUG5ySjBZSjg2MDR2UzR0RmpuV3ltMUk5Rm5XU1liMEJCZ3ZMNVgyVm9McWJQcw?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 05:44:22 GMT",
-      "isoDate": "2026-12-30T05:44:22.000Z",
+      "pubDate": "Wed, 30 Dec 2026 05:53:18 GMT",
+      "isoDate": "2026-12-30T05:53:18.000Z",
       "source": "BBC",
       "sourceUrl": "https://www.bbc.com"
     },
     {
-      "title": "BEI-KSEI Gandeng Nasdaq, Siapkan AI untuk Perketat Pengawasan Transaksi Saham dan Cegah Manipulasi Pasar",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWnhfV0JVclhLcjk4Q2MxR1FEaHZycXgyX3VmalJEbmlKUFVsS0FpUzRTSUYxZVFLOWxWUlpWUDZ5V1Q5UjFZMEpkVnNCdm81Y0c1aDJrZWpLZ0xPdElabTBBUjB6bFl0Rm1FbXFhY3ZGaTlva0pKQ1BNMDFHYW5NOThoQmZNQXY2OXdoSVdTcDBkUk8yUHhHUEVoSzdYbEFFZVREdThuUjNudXo2Zm01TFVWV2VpRTFmc0VXQWR0ODg3bmdZV0Jtb1hLUGVYcWFuUVJaZjFwbw?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 09:06:00 GMT",
-      "isoDate": "2026-12-30T09:06:00.000Z",
-      "source": "Pasardana",
-      "sourceUrl": "https://pasardana.id"
+      "title": "Kemdiktisaintek Tetapkan Enam Larangan Penggunaan AI untuk Proposal Riset",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORm1XcTJLLUxnb2lFMU8tZEZiM2xIYVRiYUtRQ2IydjZqYlJLZEs4QktMRFJKTFBPRkctN3NiRmduWUpDaTQ0SDJWMTU3YXZSd2YyNzcxekdBcks1N0VFLXQzUVZFcEVZRHRuSFVwVS1adjVmTm5wcTNsVkgya2Q2RFRuaHZUYnRteHl2VERraWpQMUpnckhfWTRicGxsQXcxdjA3WXdmUnhObkx5QUdjWTNyc3ZxR2Zmb3JxRg?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 14:34:14 GMT",
+      "isoDate": "2026-12-30T14:34:14.000Z",
+      "source": "Suara Surabaya",
+      "sourceUrl": "https://www.suarasurabaya.net"
+    },
+    {
+      "title": "Terminator dan sisi gelap AI",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjNjZhQ0g0OTkyQ0xEbDVXWXZwUFI1Y2h3ZEkyVXF4NzdpZ0N1ZXh1TElJRHBYSHlCS09FbFRBaml3VHIyVXlGNW5XSEN6UkExYWdEemVQS2tNTENYaGd4T1BXeXVXWk9Da3ktdkNhTFJndTlUTkRfLUVB0gF8QVVfeXFMT3lXN3N2SmxtOEp1Qjl3VzhuYVZyN2loNHRYb1B0aUpqNXhSWTZpX1FYbENQaXo3OEdhUFctT2pjMXBWN0FmMFpCV2Y2ZTBibjF0X2VnV1duQ0RUYlU3MTVJWTlfbG85MWM5ZVlUTWR0dWxpN0xNVjFabHIzOA?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 22:46:25 GMT",
+      "isoDate": "2026-12-30T22:46:25.000Z",
+      "source": "ANTARA News",
+      "sourceUrl": "https://www.antaranews.com"
+    },
+    {
+      "title": "Wall Street Ditutup Melemah: Dow, S&P 500 dan Nasdaq Terseret Ketidakpastian AI",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzQk5vay1NQTZpTTZmM255QWNzT0Zfak8zR2plQkNFWXk5TGpKVFhaWTZqS1JIZ3RlcEVFNzRnZDJMeElrdnNaMFlZdjNlaVp0VkhmRTVGdXRTM3ZTdEstZ1hKY25fZw?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 22:25:05 GMT",
+      "isoDate": "2026-12-30T22:25:05.000Z",
+      "source": "TradingView",
+      "sourceUrl": "https://id.tradingview.com"
     },
     {
       "title": "UMJ Bahas Transformasi Pendidikan Tinggi di Era AI Bersama Akademisi India",
@@ -45,84 +85,44 @@
       "sourceUrl": "https://umj.ac.id"
     },
     {
-      "title": "Mahasiswa ITB dan UI Rancang Teknologi Pengurai Limbah Batik dari Sekam Padi, Raih Prestasi Nasional",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS0VsdFJPaXZia1UwVDNmbTEzR1p1SmhiY2pHeWI3cUk0Q0RLa1l3NUdjdzVGc1c3SmJzTTdHVXdoVXNKcnBKUHZpckk3d2FhS2M3N1pUdkNKNGsxY05IQmNKODVBUHBQaGhNYWItVGoybHFwQmNSbTFfZXBCMHRqc21mdHRwX2ktcHI3UlQ3dUI0bFJvZnAyRjlOeFQ3c0tDU3NYZ1FISE0zZWt4ODAyTjdEc0VwWkZYS1dVc05neEtYZW5BcDFySDhB?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 02:25:14 GMT",
-      "isoDate": "2026-12-30T02:25:14.000Z",
-      "source": "Institut Teknologi Bandung",
-      "sourceUrl": "https://itb.ac.id"
+      "title": "Bikin Takjub! Chery Pamer Robot Berteknologi Embodied AI di Jakarta, Seperti Apa Kecanggihannya?",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTmZNM2Y3bUFNa1lmNDBUY3p3M0NKcUdILWJjRTMtcUNReFd3dXVmZ2xTSHVpenpqXy1oZ2h4X2RpQnRqXzZwRUFKSDdBd2lXSElDWXBla0gtenFYQjhteVQ2NVFERVgyV0tGRG1nbEctc3VLSGxLQmtZR2Mwc1NFbXNjU3ktMkRPeC1SVml2VzNOOG5ONXh0RXVyb1dIS1FHMzJrUzFWc1MyYkNsVGJVa1ZxQWVNY09mZTRRcXZMcV92Si1WVHBOVUlB0gHPAUFVX3lxTFBKUFJweFdiQzFuR3R5bVZDSm5rUFlPdU1yaG5kUU5CRFJyTm1LMGVET0pjSUlQanBJbGQzX3ljUkRmVVpTcmI1clpLYXpjTF9vWGZvbk0wWE1iS0NHTi1VazI0NjUzMFNBWm1YSTYxbEFocHpDTkhfSWh3X29KblJ3V0hpQmYyUncwQy1tRzljQUZUckhIUERmVG5jMm42aV84TFhMYWltWU0taTR1ODA4M1p3U1hxLW1EWm9fVzlwNHB6c3l6UzRFak5PcTVGNA?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 21:08:00 GMT",
+      "isoDate": "2026-12-30T21:08:00.000Z",
+      "source": "Koran Jakarta",
+      "sourceUrl": "https://koran-jakarta.com"
     },
     {
-      "title": "Di Balik Duel Kedelai Versus Cip AI AS-China",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xQzZoTF9aSmJieWZGQ1FPMHItZkRrWnB2Q0xiUzNDcWQ2R1FtTnJXNTJGV1preWxCWWRUUTByZVhNZU5KNElJRmRxVFJaSm9IVEhRX1EwZmpXNXlmN3RDODVYczA4MEN3SG4wMUVUN0U1Njh3aVl0NGJneFBxaTg?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 08:15:20 GMT",
-      "isoDate": "2026-12-30T08:15:20.000Z",
+      "title": "Panduan lengkap Elements of AI, kursus AI dan sertifikatnya",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPck5wa1pTblQ3M2RjbFJaRHRzOW1OMzZVVnRwOGcxQjQxdGxjZmEtbHlNVExqZElVdGc4eTYtWHFvM1Q4Mm8zQ3lMVzJOQTgxLWhybkVkZzVwcGpMNWRzai1hSGVVWjNMX243czhCb3ZKWnhKTGdjRjI4WUVSclAyNlFKMDdlQlF5Rjd0MDdtVzVvZ19HejV0WW5sZ01ZSDVyVW1HRg?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 20:30:17 GMT",
+      "isoDate": "2026-12-30T20:30:17.000Z",
+      "source": "Pasquale Pillitteri",
+      "sourceUrl": "https://pasqualepillitteri.it"
+    },
+    {
+      "title": "AI-Powered \"Buzzer\" Network",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNU0xtcS1IZDZueEQ3TUo5YUkweEdsR0JrdXA1MS04Y1VzM0x1OW9pdzBiUmJKeEJFMUgtNllwM2xHTmpLYzVmWVlDSFEzX1pqRTNBZVowelBacnpQb3VYWlFfVQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 11:07:33 GMT",
+      "isoDate": "2026-12-30T11:07:33.000Z",
       "source": "Kompas.id",
       "sourceUrl": "https://www.kompas.id"
     },
     {
-      "title": "Penjahit Teknologi untuk Usaha Segala Ukuran",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xS2tTS3B0cWZKakIzNnpudnZBaW1aYVc4R2F5SFBidUJ1d1dzUjJxT0I3MEpNZlVNOVd5MDdHT0MwbXpzdEV2VXo0Rm8wUnRtRXNJZ1NYSm1RWGxrTUtMOGNZNy1xTDg5WnVPNGJ4VjlJUTk4MmVnRS15NldqUQ?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 06:37:56 GMT",
-      "isoDate": "2026-12-30T06:37:56.000Z",
-      "source": "Universitas Indonesia",
-      "sourceUrl": "https://innovation.ui.ac.id"
+      "title": "BEI-KSEI Gandeng Nasdaq, Siapkan AI untuk Perketat Pengawasan Transaksi Saham dan Cegah Manipulasi Pasar",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWnhfV0JVclhLcjk4Q2MxR1FEaHZycXgyX3VmalJEbmlKUFVsS0FpUzRTSUYxZVFLOWxWUlpWUDZ5V1Q5UjFZMEpkVnNCdm81Y0c1aDJrZWpLZ0xPdElabTBBUjB6bFl0Rm1FbXFhY3ZGaTlva0pKQ1BNMDFHYW5NOThoQmZNQXY2OXdoSVdTcDBkUk8yUHhHUEVoSzdYbEFFZVREdThuUjNudXo2Zm01TFVWV2VpRTFmc0VXQWR0ODg3bmdZV0Jtb1hLUGVYcWFuUVJaZjFwbw?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 09:06:00 GMT",
+      "isoDate": "2026-12-30T09:06:00.000Z",
+      "source": "Pasardana",
+      "sourceUrl": "https://pasardana.id"
     },
     {
-      "title": "WEF: 79 Persen Jenis Pekerjaan Bakal Bersentuhan dengan AI",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRklfVTR3Z2Y4Y2d6VzR0S0NzbWQzVjRRbXFOM3VudE9OcVMtSG1OdGFoNWc2c2RRVXJ3aVp3TnRObmtNeVA4TFBmd01ER3pJOGdpZElYbHl4MDlmN0E5Z2VhUUViLXVrM19NeDhwc3g5dWIyWUJMTDUxX1diaGxYX3d5bm5pOF9iWGtVcGxQM1QyZlVZM0xtSmZYSm9POVY4QlFueHVodGJEaW1UeDRvOE5YM1FUZjEwX0E?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 07:47:00 GMT",
-      "isoDate": "2026-12-30T07:47:00.000Z",
-      "source": "Kompas.com",
-      "sourceUrl": "https://money.kompas.com"
-    },
-    {
-      "title": "UMKM Tak Punya Banyak Karyawan, AI Disiapkan Jadi 'Tim Tambahan'",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDRxaUJDVm9YQ3FaSXd5YS10WW40VUhDczJuSHVLbk95Qzd5ZDJFNndQc3pWRS1PRjNBVmlPVlZuOWZTZDhPN1JKZi1KWUd3OHM0NWg3a0laS2ZBV2RHcmJmR0otZzlnN2llc2NZa3lCVWVfRzRsSXp1YW1XQ2t2bERXdHdqZ3ZnVGlzNmotTGdxSG02dmhuTS1hbG9kOUQ2Z3hKZUxR0gGrAUFVX3lxTE16b2pzdXVtbnYtMGF6M0s5VklyMHRZZ1ZzbGRmVmdhSGQ3c01hVmw2NXJhWkFDVWgzaGpjTzNHWkt3N2duRkdaYlhXMDEyaFlyMkEyYUVDM21EOTUwRXh3RmJxSVVsZDI3b1hfbmpaZjFRa0JrZFN6YkU2ejVTekZJYXc1ZVR1NDc5elhGUkxnY0prN1VXWE1nTk5rU1EtSmp5S0dNUFVmMGJXVQ?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 08:20:09 GMT",
-      "isoDate": "2026-12-30T08:20:09.000Z",
-      "source": "detikInet",
-      "sourceUrl": "https://inet.detik.com"
-    },
-    {
-      "title": "Guru Muhammadiyah Jepara Belajar AI dan Coding, Perkuat Pendidikan Digital Berbasis Islam",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnNVWEl5bHhRbWlfcGlmdXZacXhWXzRYTFlZVTUxb2lOdXliRzNKX1EyM0ZmWE1MX2s3R0owaGtybnhEWl9EaGY0N2daUmdhV0NUck1sZExXNWtsZFFZWjhxNlBZMmJSMUZSQlVGT3YxNERHd28wcVVXUkdVdVV1SWJtR3daME5kOG5LRkMyNFNGQ0pNV25QVFBnd2VjOWhhN1dnd1RmSU85c0xwcl8tSGloOA?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 06:09:40 GMT",
-      "isoDate": "2026-12-30T06:09:40.000Z",
-      "source": "Suara 'Aisyiyah",
-      "sourceUrl": "https://suaraaisyiyah.id"
-    },
-    {
-      "title": "BEI dan KSEI Kaji Fitur dan Penggunaan AI untuk Sistem Pengawasan Transaksi",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM3VyYnJmSHlMRWNGMVVBN2ZHVGRUMEJxblBMcE9zUHgtNk9ZTXRNZzBET1NtbzZNWS16QXE2SmMwQWZoeExNVnExc3p0SXBCMHNxZ2JKcnU4WHBZVkszMlR2bVZJU0l0czBsMjdxZ3RIMElSZWpfcDZqd3BzRHpNTjV1QUx3eXFaLUZxellxanZzcnRlX0dPRGFwNTFYUERqSDIxYVpDQzBBOTFTbktDeEdxcnQ?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 07:40:00 GMT",
-      "isoDate": "2026-12-30T07:40:00.000Z",
-      "source": "TopBusiness.id",
-      "sourceUrl": "https://www.topbusiness.id"
-    },
-    {
-      "title": "Pakai AI, Kemensos Targetkan Kesalahan Data Bansos di Bawah 5%",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaERGYnYtS2ZadjlrLVRITy0tQk5iODZzdnY2cGJlWnEzWTBRNkxkSWs2OW90bE9kS21jN1lLS2pyZXpTNE9fVFlWNlVESVY5YndoNWUwZzVtUE5JTEN3eV9yc1hjbE5YRVVwN3ZhVGZYWG8temVLMnNXVU54bkkxMzZBM3d3OGQwaEVJZ3RqbFk4bjZEb085VTZLQXZiVndNMmtaNFJNWjVsb09wS3R0ZzZJUDFfazM5T0NJ0gHAAUFVX3lxTE1GSHpJRjlRWkd6WkJ0VXJXU2pHc1lLWl9yVnc5QmpTTkdFR0lqN1VmSzlXZkpYYWJCVktGdEJacmxubEtOXzNzS3RmOWR4eWhzeW5BczEwYWsyMmtjS2xZcUxWb00yT21zUTk1X2o3ajlXWmJsX1VxaXM5VmoyWmk3Rkgwck9reFJsYjhDVUlsa24yVmlvQng0SEY2SFRINjZybG1Kc0FZZ250TnBxX0dIY08wQzh0bWI4d2dndVMtNg?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 07:45:25 GMT",
-      "isoDate": "2026-12-30T07:45:25.000Z",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com"
-    },
-    {
-      "title": "Garap AI dan IoT, Tahun Depan IOTF Perluas Pasar ke Segmen Non Kendaraan",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY0RUeUY3UVYyOW1GUXJUWnFoenBpcldsZjQtcHgyYklUTGRUaU9HY2R4VUJzbmZVTzRwdXBvTC15a0VSd2pJak50NElUTG50cG84ZE92dFhSX1B4OEVnQi03dGRJaFRKazVKLTdOQzUzVHdqVUFoT2ctd29VNWpLYWZzVGZOZHM0S0ljTTFJMnRiYUlIVWJYRWZldUlKYV9ucUVUTEViQ3Q?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 07:00:34 GMT",
-      "isoDate": "2026-12-30T07:00:34.000Z",
-      "source": "KONTAN",
-      "sourceUrl": "https://insight.kontan.co.id"
-    },
-    {
-      "title": "Janabadra AI Experience Day: Ratusan Pelajar DIY Belajar Ciptakan Teknologi AI di UJB",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYXdSeEZVcFd2NEt2RnRJQnNNQkxmYklPR0xnejdsS3ZnYnRqeUxHa0J1QjdMY2JUTWEzeFN4cmdmbDZEUXJQWnI0S2x4ZWZua1NXODE5WTNiZTh1MW9uNXU4b1lzQlJRVmNCbk1EMGZJU05UNUVDdnNKR0VyRnhfVmFNR2tsZDdGaWtuc1RJazMwZTRfSFdnT1pILU9RYWRibGlKc3lPd3IxazVXNmtDUmtDcVhFNVZBQXNScFowZE9BRkhnQ2xpR1k2ZDV6U0xxdjJyUjNR?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 06:21:48 GMT",
-      "isoDate": "2026-12-30T06:21:48.000Z",
-      "source": "LLDIKTI Wilayah V",
-      "sourceUrl": "https://lldikti5.kemdiktisaintek.go.id"
+      "title": "Pemkot Medan Luncurkan Layanan Aduan Warga Berbasis AI via WhatsApp",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTBsYnJfSGctbXRIWmhmbWswcjJONEl6RmtZSkpaUEhoNFJ3el9mLTNnYWJ6bVIzT3lNbFVhbTdjcENuVXR5Z1FjWHFZN2lEZVRPaUFqTlVsNWVaeHlkYkhfWENweVVlRm1nSThONThOVTlFQzF2R1VDdVlXTExWM1F6MHdYNF9DWDV2WHJJalJhVWw3cXdkVV9UOXgwUVZNYWt6c2YxU3VjRkpVWE50amc4a3NlSG5u?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 19:15:13 GMT",
+      "isoDate": "2026-12-30T19:15:13.000Z",
+      "source": "republika.co.id",
+      "sourceUrl": "https://news.republika.co.id"
     }
   ]
 }
