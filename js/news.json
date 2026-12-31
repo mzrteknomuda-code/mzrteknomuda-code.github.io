@@ -1,9 +1,65 @@
 {
-  "updatedAt": "2026-12-31T07:55:59.957Z",
+  "updatedAt": "2026-12-31T16:22:41.314Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
   "items": [
+    {
+      "title": "254 Perguruan Tinggi Disiapkan Petakan Kebutuhan Teknologi Pengolahan Sampah di 514 Daerah",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMnoxZHEtREVqZGJhdGtOa0NVWWJSZm94ZVFOY3pvcjd3VTkyNHVyejFpLUJYZVhJQl9XNUNWcEswbHFEclNQSHByNFNGUHhjQjZnbFhkakNkakk2RHZ2OXNBRlVxejMtTU5jSlhJZGc4Qy1ia2ZDUjBrV19fWC1xUzRCWVZBX082RHpiUksyNlVjRk4yckxoQmFCSGN1T3JDdHc3YXNqU0xtaEFoTFNSeklYRmg2TnhqS1AteGlCNnJWWElrWXUycVFGOWM2WUdzOVlYV01hUG5kWVBrVGZNTkZBb3IxSjg?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 12:02:00 GMT",
+      "isoDate": "2026-12-31T12:02:00.000Z",
+      "source": "InfoPublik",
+      "sourceUrl": "https://infopublik.id"
+    },
+    {
+      "title": "Disrupsi AI: Keuntungan Mengalir ke Pemilik Model dan Chip",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41WFhJX3ZZRy15T1I1dVE2Z3dtUUZ0QVoxcGdIcGJ1VTNHUk1iMjF5REhZMEZ6b3hZd1NIdGZBaGRRQVhJaWZQT3Zn?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 11:50:00 GMT",
+      "isoDate": "2026-12-31T11:50:00.000Z",
+      "source": "UMY",
+      "sourceUrl": "https://www.umy.ac.id"
+    },
+    {
+      "title": "Dukung Diseminasi Sains dan Teknologi, Pemkot Depok Raih Penghargaan dari Kemdiktisaintek",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZEtOMWM5cXFYblV3YzNuSTdiMFRvSXo1bmR1UHdvTkJ4Ynh4b2NocEtyb0Q4X2ZOc3JlMm9MNlZXQXh3S0RmVXNnTk13bHFoZm9VbDBxV3RLSTNBYUgxYTJTR3BpUF9OQXE3UkFyTUwwbzB2azVOdjZmMU5uWWtyVkgtZHF0ZGlla3VyTkVZZ1FxYThpVDhCMFFXZVZldWtKM01qSG4yLUYtTU1WRjhmSTZkWkNJdw?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 10:47:23 GMT",
+      "isoDate": "2026-12-31T10:47:23.000Z",
+      "source": "Pemerintah Kota Depok",
+      "sourceUrl": "https://berita.depok.go.id"
+    },
+    {
+      "title": "Kode Model AI Google Gemini Dicuri dalam Serangan Siber",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wTFN5aUpSRUkxTENEOW9vVWloZlA3c1RVc05STFd3TDdtSU5ZOHJZYlhLRkZRZzdicDJUdVlTcE4xdWNTNzh4S1lNNXMzamZ3aFFtc0JZSmplYV8wcXpxbW1vR3c?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 14:15:36 GMT",
+      "isoDate": "2026-12-31T14:15:36.000Z",
+      "source": "NHKニュース",
+      "sourceUrl": "https://www3.nhk.or.jp"
+    },
+    {
+      "title": "Mengapa Ada Orang Begitu Takut pada AI?",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FVHRtVUlkUXRkc1lJRzFHX2h2MEs4NWRFMV8xOG5GcnB5RkZHSXpsWHkxU2VmdXRheGVSejlNMHFjNUZ3QTVyN3BXR201R1ZjeGxNRk1JY3hlSFNqZGhJT2FIZ21KNWVLZEY0d0o3UmdiS0sxSFhv?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 09:39:47 GMT",
+      "isoDate": "2026-12-31T09:39:47.000Z",
+      "source": "Mojok.co",
+      "sourceUrl": "https://mojok.co"
+    },
+    {
+      "title": "Penyalahgunaan AI Generatif dan Ancaman KBGO",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUHpHNDlsOThkbXR0N1lGVGRmeWpqdXBsYmRKcUM3SUYxX0I2dDQ3bE4tM1BsQlc4UzljdktwdUVDa09OZGZQQlBYZzc0bXZsRzMyMWprME5wYXJUSU1wdkVfOC1hUGN0b25QSm9RRGR2TzZXQk9Rb1ZYSWpaeTU1SWM2YXk0ZWo2QUdj?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 09:23:39 GMT",
+      "isoDate": "2026-12-31T09:23:39.000Z",
+      "source": "Pemerintah Kota Cirebon",
+      "sourceUrl": "https://dkis.cirebonkota.go.id"
+    },
+    {
+      "title": "Indeks Wall Street Melemah di Perdagangan Akhir 2026, Terbebani Masa Depan AI",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObFVwUVFjcnUxLVl5MG5OYmx6VzJEbHhOa3RUektLT210dmlIMHNaLU9WNmU1Ry04Y2V0TTdtU2g4UmR4ZWZRVHBWZGExNFBYMzA2SVFkVlk0UzF2bC1jWEVzMjNoNlg5bTc0RVZqaHo2WnFOMi1PVUl0amE5TEhRcWd4aU1zMlRTR19VNjZzQ01BNURiYk54QzBYN1ZKbEV0Q3VkaXF6VFJ0Zi1yc2h2WUZ30gGqAUFVX3lxTFBjbEI3anJYWUxBUFVtcWJ6STVWUkZ4amlqbFhPdXZ3WlpmRms1dFZzZnZrdTB4RWQtdHAyQ1pkOEQ1STFLX1poTE5ScjdmUGk3RnotOEhZbzNKai15cHU3ZU5uanpad0hvMzF0NGpVUTBScWVpWEs1eVI2TEJqeV9tQWNxMmctVWZPRmZ6dWF2TVhtWGkyMzBNSkhQX0VqcVlBQjE0dUJXUG9R?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 14:53:23 GMT",
+      "isoDate": "2026-12-31T14:53:23.000Z",
+      "source": "kontan.co.id",
+      "sourceUrl": "https://investasi.kontan.co.id"
+    },
     {
       "title": "Dosen UGM Bagikan Tips Hindari Penipuan dan Serangan Siber Berbasis AI",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPajZWSTdsd0xqOUk3akZ4Y3NzdnI3RWVtYkJDQ2RaajZySjRUSmo0U08zWWhkOGJzTmR5NG9wSFduZ0liclM0ZEt5djJ4czBGMUM5dzhHNGhNaVBMVVdsNzVNQjJIQ3B4QnlMWGhCeWtfNXhEUGYzYzVvaXI4RlNRcU1DY2ZqSHB5RXllSFZQM082djUyUXhFRGhpY3NqU0o5?oc=5",
@@ -13,20 +69,12 @@
       "sourceUrl": "https://ugm.ac.id"
     },
     {
-      "title": "Airlangga Dorong Penguatan Data Center dan AI untuk Pacu Ekonomi 8%",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd25IRElNQ09iY2R0XzkxMzlENklnNVprTUY1eUwxcjJ4M09OdGlaTFlFMnBRUDdxOGhpVkJKZEFCZ1RwaUlXWVA1TlM3MjAtNlo3ZENqZHF1RGt3bjd1UThiMnRNRHluaml5VVB2RkFSckt4SHpnbm5OWk9MemdnRl9wT2FneFdxM0R2cmRsN3FXS3ktSVBWTzhTQ0RYUENGRC1fMU96VFJIQdIBrwFBVV95cUxOWVBaQmNNZlY1TElkOTdnSEpTV3JBSTlkdWx3U0lidUlmemxtOHdTYVNTZUVrT2hjV3dWd05sM1laYTlxSEtzR0xYbm9Lbzh5RFpFZHFZb3hsbHhUNElTWTAwTFplX1E0RmJYT3U4OXhMdS1rbnV0UXRUNklLdGFqTmxiOGtwc0M0QmRmNWR0UWtGUEdRNUxwdHdyekxEWGk2ejNyN2swRjh3WU5QZDc0?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 07:04:05 GMT",
-      "isoDate": "2026-12-31T07:04:05.000Z",
-      "source": "detikNews",
-      "sourceUrl": "https://news.detik.com"
-    },
-    {
-      "title": "Memanfaatkan AI sebagai Kekuatan untuk Kebaikan",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLNDVtTmRXb2lLZzd0d0h4R0dqZnljMlBReHNmb1hsUXhhY1duYmloeFo3NmdaRDFFTy0yWTdPUHBQN2x5OHNvWEZFSkhMYURjdnI2NVplUnhaVjBxb2dWaVZYR2xxenhmenhmcTJkWFBTMUcyYldLbw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 01:50:28 GMT",
-      "isoDate": "2026-12-31T01:50:28.000Z",
-      "source": "Prohealth.id",
-      "sourceUrl": "https://prohealth.id"
+      "title": "Kemkomdigi Jajaki Kerja Sama ADB, Siapkan Talenta Digital untuk Industri Masa Depan",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSkczMm5SWXRSZ0UtVkpoUWowMlQ2Slk5SjUyaEwxcW1teW5EbU1IdHdRNXFuTEd4ajFqaHh0WmY0UDlWOXpjNEZKVmNYekJySkxRQU9PSjVYUVhLcDhtS2dHalVOdGJkQ3duLU1NdzJKLVZ3UTI5WnFDRmtfSVpwdG9pb0lKSVAyX2t2NnJJV0Y4cjVBNXpKdzRSX0VYUUEwdkVGWFp6QUIzM2o0N0ZleDcxYkhzRVFWeElkN3hwWDM5X0ZOdXlGYmxCMEZhLUU?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 16:00:00 GMT",
+      "isoDate": "2026-12-31T16:00:00.000Z",
+      "source": "Kementerian Komunikasi dan Digital",
+      "sourceUrl": "https://www.komdigi.go.id"
     },
     {
       "title": "Pasar global tertekan akibat ketegangan geopolitik dan risiko AI",
@@ -37,92 +85,44 @@
       "sourceUrl": "https://www.aa.com.tr"
     },
     {
-      "title": "AI Menyarankan, Dosen Memutuskan",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPekVNdGdHRzl2a3ZvaEMtOUh2NGZxQWxlbVR4bk9UZFNqenJMVVJMNkFGOWJ5Z0kyT0FKeHptdkZwb0NnV053SnR0bUpZTkx5N3UweDBnU180OEVlTVhCRFhJVXBHOG9NVzBwT2lkeEZjOHBvTkRFbVY5RHg0R05zTWZUWURIcTg?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 04:26:00 GMT",
-      "isoDate": "2026-12-31T04:26:00.000Z",
-      "source": "republika.co.id",
-      "sourceUrl": "https://rejogja.republika.co.id"
+      "title": "Dari Peta ke Pengambilan Keputusan, Teknologi Geospasial Makin Strategis bagi Organisasi",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaFQ2bW1UOGJWd3lvQXF3NnVwZ3JaeVJwSFJaLU1NUHVRWFFWTG9MNjNMekN2MHFibWhPNWIyZEZxTzNSNWE3X2FHRi1oamliY0RsU01McGtwVFdISzZ1Q3UyN1otRUx6Ump4WGN2UGJ5M2dmMTd0MXFOYUlvS3EybkVfZDQya0g2TS1nNm02UFJYVzk0Um1xRXpqUjVGeVg3YUNaMkxJMGdvci1hNXoxdHdqVUZnOWg1?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 12:00:00 GMT",
+      "isoDate": "2026-12-31T12:00:00.000Z",
+      "source": "SWA.co.id",
+      "sourceUrl": "https://swa.co.id"
     },
     {
-      "title": "Dampak Booming AI terhadap Inflasi AS dan Saham Teknologi",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeFJjVjAtdF90ZG40NHJkaVJmbExIelhQN0g3SG1zMEl3OEhRZ1NaaldBZE5SU3ROdVBGaDlKU05uQzNrc0RTOXh1Q2VMSjdYRklrLWZaQXh6U2lNRkY3ZDR3UFhYa1FDel9wRkpiQjJOOUp1ekVKcmdwVl9HR2lUaF9ZQ09vdzRlRDItbkhPUVltQ18yWmNPT2lSSkU?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 07:08:51 GMT",
-      "isoDate": "2026-12-31T07:08:51.000Z",
-      "source": "XTB.com",
-      "sourceUrl": "https://www.xtb.com"
-    },
-    {
-      "title": "Indonesia Perkuat Ekosistem AI dan Semikonduktor Bersama AS",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1dUUVlEcDBwZVVrU2tuTDZCUG9QRkUxS1JDT3pTWG1kMXhwWDMxRDJrdmZtS2RxNmZ4cm0zN1ltaXdoTmJ6UW9JSUtJTnJweVhja2lKMkRJODg0alN2Z0pBSGZOUC1zOGxMVXFpWXFnSTVDeVgySWVRbUhyQTZDTzNvaHJ1WnlRZ2psalN4UUVUT1pCUVZPRlludU1uZ1VKSEwwZkVyaw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 03:50:01 GMT",
-      "isoDate": "2026-12-31T03:50:01.000Z",
-      "source": "TVRI News",
-      "sourceUrl": "https://nasional.tvrinews.com"
-    },
-    {
-      "title": "Tiga Bom Waktu Dunia: Utang, Perang, dan Serangan AI",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWXNCOFVobWs0alRETWc2MDRDenBrdVg0MnZWNmx4TUdjRzBBa2lGb3ZPQ3dPUThiTGx5cVJCT0JCQUZReEdneGdYX1Q5SENqZ3dZRGp2N0tWd2ZZMlFUS1lMcnY4M1RGTzgza3A2TEpDRkRaWU9TRmJMZXV3elVaMFNJYXdCSEhBQWNQNHUzalBIb1dqZ3JCcHU4d0o3OGdycWtxcU5B?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 07:30:00 GMT",
-      "isoDate": "2026-12-31T07:30:00.000Z",
-      "source": "Kompas.com",
-      "sourceUrl": "https://nasional.kompas.com"
-    },
-    {
-      "title": "Terminator dan sisi gelap AI",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KcHc3ejVZXzRoSkFrUXI0dkg1cHFrdGFNLWtsUEdMN1k5Xy0ybnJ0UnhsZ01rZEI2ZFE1b1R6Y25DZWdCR2ZiOGg2azVNR0pTemZqbVpwSEFROUlVN29nLWdYNEpMRW4wcVY5S2JpTXZ1cElKY2c5YzNRcw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 04:00:00 GMT",
-      "isoDate": "2026-12-31T04:00:00.000Z",
-      "source": "ANTARA News Yogyakarta",
-      "sourceUrl": "https://jogja.antaranews.com"
-    },
-    {
-      "title": "Sektor kesehatan Singapura Jadi Sasaran Para Peretas",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOejYyUjVITjl3bFM3S1RJMUpmLXY3X0dlTmZ1VEhVTGN1VnRHWG9PbWk0WXc4NFpoYWVxN1Ruc1ItWDQ3LV9fa0tBRWpSQnc3QVZOWXhodk9ualBxQVBwNWNDT2JmdFB6MmU1LTY4UlBtQ0pYMTVCei15ZWNjVzFjWHcxaXNuRDRSZVhPakZfbS1qeDhVUEFBWC1KVm9CZHhzWEw0NVNQdw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 07:34:25 GMT",
-      "isoDate": "2026-12-31T07:34:25.000Z",
-      "source": "Bloomberg Technoz",
-      "sourceUrl": "https://www.bloombergtechnoz.com"
-    },
-    {
-      "title": "Video: Pertama Kalinya Big Tech di Silicon Valley Ungkap Pencurian Teknologi AI",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaEhPcGpUQXFOLUNsTnpLRVhvV0xQRkUzT2JSMHNXMk9EX1BuU256cWRXa2I5NTlxMUtRU2RsVFhfZnlJS20zZDZibDlLYjlSNHVNLVdESHJMbjI0NUc1N2FPNkl2YmthbnlySGVTcXRCSS1Mek1hNVNQU0h1YWM1Rm9PMXd5ZnNqSVZ3cVFKX05RVEEzVVNGb01IbEhIblgxM3V1OHJVaWs5ank0SnBVWGVSOGZiVEhWVTZUQ04yRGdaTzI4TXNzcUVn?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 01:56:37 GMT",
-      "isoDate": "2026-12-31T01:56:37.000Z",
-      "source": "20detik",
-      "sourceUrl": "https://20.detik.com"
-    },
-    {
-      "title": "Bos AI Meta sebut AI berpotensi ungguli manusia dalam bisnis",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYXVBZEVUNmhoWUdYa0NFRkE4clV2Z1lDVnhONlRpVDN1eXgyOUVvaTRoSi1aamFBS1FEcGNhUHpCTW5pVzd3a2JraVF1U3pCOHM5bW9xbl9LUTNBcHoxaUs1TUJUZzlDejlfd05GUDZTN0tTdGZnQ2J0SWlyMDB4a0ZVUTJpeWJfQ0NzV29hU1BYYmwxeHg1Z0RGMHRVQlZ3dUEwedIBpwFBVV95cUxPb2FzUGliUkdvZDRyWWZMSWx1UGdNRTRhNERSSy1Lbk1YQzl4Y1Z3UDlTbXRScWJ5Z0V6a2t5T0VzOUNoeGphRjBBZ3oxVUFGWjBuVkJZbnFVR1NZZUFKYWdBTnMtNEVQN3dIMWV6VGdXa2YzYmFkWlNXRmk2MlBBY1BKbkFZd0QtNk5iUHJlUUlqd1p1MFNYd1h2UUkxS3dRc0xrNGxZZw?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 05:20:18 GMT",
-      "isoDate": "2026-12-31T05:20:18.000Z",
+      "title": "PFI ingatkan pentingnya cara pandang AI dalam filantropi",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdkhaNDNiejFhMUt3YlFGUmw5c1NLQTE1NVJ3bUJTR25qV2dpYkgyQU1TLXZhRkJMald0SDVsUmp6dnE0MTdRMThvODAyNXNjc3dFaFRCYnpXY3FyYzFwZEtXTWFVMU1aaXpLTThfX2JVbUxGM0Y4NVVTVUNpaUNoUk5tN01GSFZKMy1XNm44enR0QWJ2UU9PUTBrb0JNOHPSAaIBQVVfeXFMUC1LbXdLcE5rWnBOcVVYQkNQaTQtTlpXWmthUktTald6RjBjMnF5QUVZWVVhSzlPZHRUOWZHNTEyUTU5MEVhTjhLN2ViMHlnVnVMUUgwUGxUVVZ2aW1oYndQRG5IRU9iQmh3dTNqTU91dTZfTDVtbXR1UkU5QVZtQTJMNmZvbnZjMGtQbXZ5eGp0MnpiUlFuZUZFdXFuTDdUbUdB?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 15:39:25 GMT",
+      "isoDate": "2026-12-31T15:39:25.000Z",
       "source": "ANTARA News",
       "sourceUrl": "https://www.antaranews.com"
     },
     {
-      "title": "Model AI Kini Lebih Cerdas dari Manusia, CEO OpenAI: Ini Momen Mendesak",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeEN5cTB3LWY5ZjlDckd1cElWRmZVN1ZxakoxQjJ0VmdFZWw0S3o3U1AxUFlWZWV6X3BpTDVlaWZlcUd1Q05DdWRKOENTRGsxSlFQc2ZRR0JkWkkwUzI4QlV0Qy1ndjVBUnBaVllpZHdfWGdzdEl3cG1GSkUxczl0eDVvVUZrN2dZOTNMZ0I1OGtLU0haVnprMDNjX1NRdlZoT2JOZGNBVUo4VE5sTEQ5WHBDVE56M1Y4cUU2NnJR?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 07:04:00 GMT",
-      "isoDate": "2026-12-31T07:04:00.000Z",
-      "source": "Kompas.com",
-      "sourceUrl": "https://tekno.kompas.com"
+      "title": "Serangan Siber 2026 Makin Mengkhawatirkan, AI Bikin Peretasan Lebih Otomatis",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnlDQURsYW5oc1BKOXkxSjBOc09Sd09HMU1RYTcxMEE1anp3NkZxNlA1UGcyODJKYjdMSWJVMGNKem16b3dQRXBpLVYzZlpyXzVtVEt0VEs2N1ZPaHItOFlWRzZEblhLR3JiV25YY19ZazZyb25yRGZxcnd5a2J3YlRvajdMQ2cxSkxLWjBVUGVFSVpMY2VxNmpCOGF3SXZCSmFHMjk0RklaSl9oRHhWbmx1NUZmT2Q4VzZvdjRXR3UxbldueTFUZVp5bVJOOEdsempDXzBR?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 14:02:00 GMT",
+      "isoDate": "2026-12-31T14:02:00.000Z",
+      "source": "Indo Bali News",
+      "sourceUrl": "https://indobalinews.pikiran-rakyat.com"
     },
     {
-      "title": "Investbanq Perluas Jaringan Mitra Global, Hadirkan Teknologi AI Singapura ke Lebih Banyak Pasar",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdFpvV0pqTHVQVllvS3hlVEFNMUpFdTU3NDJZOFBNYWJwQ2dLUTdxUjdoQnZLMzZNUktWNXczVFdBRzI2SmVGX3FjbFVtWmVWNjhNell5UmY0Yk1VQWRzdHB3UUxZUjJkOTA3ZUtwc25PQjRkOXpxcnVLd0lNY0hob3ZkOUhhZDN4VUJ6SGw2eUg4TkFKc3U2LVE2dzRieHg2akc3MnlkdHJoekRzcG05T2NJNUxyY2Q3eUMxMzBYY3gwM05zektNZTg3bkxfTWt1M0HSAdQBQVVfeXFMUHBBOTNmNmZkMUR5UE80dlZKRkl3ZS11WU1zSVAzQThiZXFxeU1qZzF5UEh4V19KZ0VGOXNLVHlkRDZTMm1BM3FQUUJWV19xQ3hrZXU5S1dFbllzU1J4cHhrTVhMSWhtQVJpZmhpMFg2RVBsQVJNRW04SzdSQ0tVQ1NUT2IzS3Z5VlY2azBVR0ZkbENyVlZ1c0cwYzlRMTJjX05IRDBING1oWkY3UVFQZVNpN0x0aEZNcDNPLXIwYm9ZTnMtRnItTHJvcjdKQnFkTWdXN08?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 06:05:20 GMT",
-      "isoDate": "2026-12-31T06:05:20.000Z",
-      "source": "ANTARA News",
-      "sourceUrl": "https://www.antaranews.com"
-    },
-    {
-      "title": "Balapan AI Makin Panas, Samsung Fokus pada Keamanan",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVVoU04yVjBaZmtmSnRPQnI1eEV5V1NHb2VvYzVaVkJuakdfbEJfM053RVlPbzlaXzBBSVF5TGNoUDlvX05RV0xwV0ZpdTBsZ25tQU80cy0xejUwQkVfVlQ1UV9vWDZsdTdpLWxoY2lrd0s3T1JENXZza1V0X3d0UWJsUGhSVzM1RHJFdkhRX01pcHc3Xzd5Z9IBngFBVV95cUxPLTFucXgzY1huZVB1U093R3h1Qm9ZenMzVDVHY08zdEY0a1dTOC1fWmdHM09lYmJBNE5ZRmN1QU1yZDRMcTVvNk10dnctZkFuWjk1bDg1aUdTWmdYY19xYWtJZWZ1YTlIb2JUa1gyN0NNNVFnTkJ4WnJ3QUdzRXA0TnBTVVZ5VlFfY256T1dSNE4yTmxGVFlET21uUms4UQ?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 07:45:15 GMT",
-      "isoDate": "2026-12-31T07:45:15.000Z",
+      "title": "Siap Meluncur di RI, HUAWEI MatePad Air Z Tablet AI Agent PC-Level Pertama",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2ZsNHh1U09LVUxjZzVHUDJCWlNnQ1NSTlpWREZrQ3REWFM1cUluUjBqWV9hcUdULXptVE1pNTEtWUNBSmZWd2ZMSnlDWFoyVHgwc0lfcGVsY3R3UGhXSkZqV240U3FfdXJDRFRxTG80Rk5qWHVVcHE2MGxBWUFWdzNUcmdsMUF2VjFGRkU5cEFlVmpOU2tFU2Joa3Y4Q2s1RFNSRU1ISG9uSkVKS2FVaHFNT3ZIQQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 15:06:21 GMT",
+      "isoDate": "2026-12-31T15:06:21.000Z",
       "source": "detikInet",
       "sourceUrl": "https://inet.detik.com"
+    },
+    {
+      "title": "Bos Microsoft Prediksi AI Kalahkan Semua Manusia pada Akhir 2027",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQWlfT2FzS3UwNUZwYkY0VVN3dFg4UTNOMmNRcnFucElydl9rWUFERnNUMXdWM1lzbk5HN1hhcjFvVXpGcUVfS3VtSzJPbTAwLW90V255QWFXU2c2VVRUckw4RjBheURmd20zZUExT3NUQ3FtQzR5NC0tMTRYWWc5SWtFWnFyeXBqeUx4WUhSR3FUbkhGVEtwNnNWejFzV3BacWppbGdvd3lZZGRCOWVxWlBENXRrZXV3X2g1Q2RyTHM?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 12:09:00 GMT",
+      "isoDate": "2026-12-31T12:09:00.000Z",
+      "source": "Kompas.com",
+      "sourceUrl": "https://tekno.kompas.com"
     }
   ]
 }
