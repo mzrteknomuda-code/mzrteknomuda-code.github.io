@@ -532,5 +532,19 @@ pwd</code></pre>
 
 - Tambahkan regex agar domain email tidak kosong
 - Hapus pengecekan redundan yang menyebabkan crash pada browser lama</code></pre><h2>Fokus pada Mengapa, Bukan Apa</h2><p>Kode sudah menceritakan <em>apa</em> yang berubah. Kamu bisa melihatnya sendiri melalui <code>git diff</code>. Yang tidak bisa dilihat oleh komputer adalah niatmu. Jelaskan alasan di balik keputusan teknismu. Apakah kamu sedang melakukan optimasi performa? Apakah ada bug spesifik yang harus ditangani? Dengan menuliskan konteks, kamu membantu rekan tim—atau dirimu sendiri—untuk memahami alur berpikir saat itu.</p><h2>Biasakan Menjadi Rutinitas</h2><p>Jangan menunggu sampai akhir hari untuk melakukan commit. Semakin kecil perubahan dalam satu commit, semakin mudah kamu menulis pesannya. Jika kamu merasa kesulitan merangkum perubahan dalam satu kalimat, itu biasanya pertanda bahwa commit yang kamu buat terlalu besar dan perlu dipecah. Mulailah berlatih dengan aturan <em>imperative mood</em>, yaitu menulis pesan seolah-olah kamu memberi perintah, misalnya: <em>"Add feature"</em>, bukan <em>"Added feature"</em>. Kebiasaan kecil ini akan membuat log git-mu terlihat profesional dan sangat mudah untuk dirunut ketika masalah muncul nanti.`
+  },
+
+  {
+    id: "rapat-singkat-hasil-tetap-padat",
+    title: "Rapat Singkat, Hasil Tetap Padat",
+    excerpt: "Bosan dengan rapat berdurasi satu jam yang sebenarnya bisa selesai dalam lima belas menit? Mari kita ubah kebiasaan rapat agar lebih efektif dan tidak membuang waktu.",
+    category: "Produktivitas",
+    emoji: "⏱️",
+    colors: ["#4ECDC4", "#FF9F45"],
+    date: "2026-12-31",
+    readTime: 3,
+    author: "Tim Piksel Pop",
+    tags: ["produktivitas", "rapat", "manajemen waktu", "efisiensi"],
+    content: `<p>Pernahkah kamu merasa terjebak dalam rapat yang terasa tidak ada habisnya? Padahal, tujuan utamanya hanya memutuskan satu hal kecil. Masalahnya sering kali bukan pada topiknya, tapi pada durasi yang kita alokasikan secara otomatis. Kebiasaan memilih durasi satu jam di kalender sering kali menjadi jebakan yang membuat diskusi melantur ke mana-mana.</p><h2>Sederhanakan Agenda, Buang Basa-Basi</h2><p>Rapat yang efektif dimulai sebelum kamu menekan tombol gabung. Jika tidak ada agenda tertulis, jangan adakan rapat. Kirimkan poin-poin yang akan dibahas melalui pesan singkat atau dokumen bersama. Jika peserta sudah tahu apa yang harus diputuskan, mereka bisa datang dengan persiapan matang. Ingat, rapat adalah tempat untuk <strong>mengambil keputusan</strong>, bukan tempat untuk mencari ide dari nol.</p><h2>Aturan Durasi 25 Menit</h2><p>Cobalah bereksperimen dengan durasi 25 menit. Angka ini cukup untuk membahas hal mendesak dan memaksa semua orang untuk langsung ke inti masalah. Jika kamu merasa 25 menit terlalu singkat, itu pertanda kamu mungkin butuh dua rapat terpisah daripada satu rapat panjang yang membosankan.</p><blockquote>Rapat yang baik adalah rapat yang selesai sebelum waktunya habis.</blockquote><h2>Siapkan Mekanisme Tindak Lanjut</h2><p>Rapat akan dianggap sia-sia jika tidak ada eksekusi setelahnya. Jangan tutup sesi sebelum kamu mencatat tiga hal ini:</p><ul><li>Apa keputusan akhirnya?</li><li>Siapa yang bertanggung jawab mengerjakan?</li><li>Kapan tenggat waktunya?</li></ul><p>Tidak perlu notulensi panjang lebar. Cukup tuliskan poin-poin di atas di grup chat tim agar semua orang memiliki pemahaman yang sama. Dengan cara ini, kamu tidak perlu mengadakan rapat lagi hanya untuk menanyakan progres pekerjaan yang belum jelas tanggung jawabnya.</p><p>Mulai besok, cobalah untuk lebih berani memangkas durasi rapatmu. Kamu akan terkejut melihat seberapa banyak waktu luang yang bisa kamu gunakan untuk pekerjaan yang benar-benar produktif.</p>`
   }
 ];
