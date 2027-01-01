@@ -546,5 +546,23 @@ pwd</code></pre>
     author: "Tim Piksel Pop",
     tags: ["produktivitas", "rapat", "manajemen waktu", "efisiensi"],
     content: `<p>Pernahkah kamu merasa terjebak dalam rapat yang terasa tidak ada habisnya? Padahal, tujuan utamanya hanya memutuskan satu hal kecil. Masalahnya sering kali bukan pada topiknya, tapi pada durasi yang kita alokasikan secara otomatis. Kebiasaan memilih durasi satu jam di kalender sering kali menjadi jebakan yang membuat diskusi melantur ke mana-mana.</p><h2>Sederhanakan Agenda, Buang Basa-Basi</h2><p>Rapat yang efektif dimulai sebelum kamu menekan tombol gabung. Jika tidak ada agenda tertulis, jangan adakan rapat. Kirimkan poin-poin yang akan dibahas melalui pesan singkat atau dokumen bersama. Jika peserta sudah tahu apa yang harus diputuskan, mereka bisa datang dengan persiapan matang. Ingat, rapat adalah tempat untuk <strong>mengambil keputusan</strong>, bukan tempat untuk mencari ide dari nol.</p><h2>Aturan Durasi 25 Menit</h2><p>Cobalah bereksperimen dengan durasi 25 menit. Angka ini cukup untuk membahas hal mendesak dan memaksa semua orang untuk langsung ke inti masalah. Jika kamu merasa 25 menit terlalu singkat, itu pertanda kamu mungkin butuh dua rapat terpisah daripada satu rapat panjang yang membosankan.</p><blockquote>Rapat yang baik adalah rapat yang selesai sebelum waktunya habis.</blockquote><h2>Siapkan Mekanisme Tindak Lanjut</h2><p>Rapat akan dianggap sia-sia jika tidak ada eksekusi setelahnya. Jangan tutup sesi sebelum kamu mencatat tiga hal ini:</p><ul><li>Apa keputusan akhirnya?</li><li>Siapa yang bertanggung jawab mengerjakan?</li><li>Kapan tenggat waktunya?</li></ul><p>Tidak perlu notulensi panjang lebar. Cukup tuliskan poin-poin di atas di grup chat tim agar semua orang memiliki pemahaman yang sama. Dengan cara ini, kamu tidak perlu mengadakan rapat lagi hanya untuk menanyakan progres pekerjaan yang belum jelas tanggung jawabnya.</p><p>Mulai besok, cobalah untuk lebih berani memangkas durasi rapatmu. Kamu akan terkejut melihat seberapa banyak waktu luang yang bisa kamu gunakan untuk pekerjaan yang benar-benar produktif.</p>`
+  },
+
+  {
+    id: "ritual-bulanan-untuk-menjaga-kualitas-karya-kamu",
+    title: "Ritual Bulanan untuk Menjaga Kualitas Karya Kamu",
+    excerpt: "Berhenti sejenak dan lihat kembali apa yang sudah kamu buat bulan ini. Ternyata, melakukan review karya sendiri adalah kunci untuk naik kelas dalam berkarya.",
+    category: "Kreatif",
+    emoji: "🎨",
+    colors: ["#7C5CFF", "#4ECDC4"],
+    date: "2027-01-01",
+    readTime: 3,
+    author: "Tim Piksel Pop",
+    tags: ["kreativitas", "evaluasi", "pengembangan diri", "refleksi"],
+    content: `<p>Sering kali kita terlalu sibuk mengejar tenggat waktu berikutnya sampai lupa melihat apa yang sudah kita hasilkan. Padahal, karya-karya yang menumpuk di folder atau buku sketsa adalah guru terbaik kamu. Melakukan review bulanan bukan tentang menghakimi diri sendiri, melainkan mencari pola apa yang berhasil dan mana yang perlu perbaikan.</p><h2>Pilih Waktu yang Tepat</h2><p>Jangan lakukan ini saat kamu lelah. Pilih satu sore di akhir bulan, buat secangkir kopi, dan buka semua arsip kerjamu. Kamu tidak perlu meninjau semuanya secara mendetail. Cukup kumpulkan tiga karya terbaik dan satu karya yang menurutmu 'gagal' atau kurang memuaskan.</p><h2>Ajukan Pertanyaan Kritis</h2><p>Saat melihat karya tersebut, hindari perasaan subjektif seperti 'ini jelek' atau 'ini bagus'. Gunakan pertanyaan yang lebih teknis untuk memicu refleksi:</p><ul><li><strong>Apa masalah teknis yang paling sulit saya pecahkan bulan ini?</strong></li><li><strong>Apakah gaya visual atau tulisan saya sudah konsisten?</strong></li><li><strong>Apa satu hal yang ingin saya coba secara berbeda bulan depan?</strong></li></ul><blockquote>Catat jawabanmu di buku catatan fisik. Menulis dengan tangan membantu otak memproses informasi lebih dalam daripada mengetiknya di layar.</blockquote><h2>Terapkan Perubahan Kecil</h2><p>Setelah melakukan evaluasi, jangan mencoba mengubah segalanya sekaligus. Fokuslah pada satu perbaikan kecil saja. Misalnya, jika kamu merasa desainmu kurang memiliki kontras, berkomitmenlah untuk menggunakan alat bantu seperti <code>contrast checker</code> di setiap proyek berikutnya. Kamu bisa mencoba kode sederhana ini untuk memvalidasi warna secara cepat:</p><pre><code>// Contoh validasi warna sederhana
+const checkContrast = (color1, color2) => {
+  // Logika pengecekan kontras di sini
+  console.log('Memeriksa rasio warna...');
+};</code></pre><p>Ingat, tujuan dari ritual ini adalah progres, bukan kesempurnaan. Dengan melihat ke belakang secara rutin, kamu akan menyadari bahwa sebenarnya kamu sudah melangkah lebih jauh dari yang kamu kira. Selamat berefleksi!`
   }
 ];

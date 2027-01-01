@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:51:04.282Z",
+  "updatedAt": "2027-01-01T21:43:14.911Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
@@ -29,6 +29,14 @@
       "sourceUrl": "https://id.beincrypto.com"
     },
     {
+      "title": "Arcee AI Membuka Akses ke Dua Model Dasar Neo untuk Penyetelan Halus",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV0FkZGVBNFZZLVJ6dzdPU0p1dFh5cEtRaF9qR2ZJcGtLbkxZakxhVHZobDQ2SnlPZjFfekNKQjRfdTEzVEpSRnFxODdKUmNYRHNSWm5MTUJldnRaN29VVkVYcnRZbm4zYnZOdElheGl3aUpJaDUzY1dDRWVJbTlFUWNSa19fMW1iem5QVUNn?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 21:01:04 GMT",
+      "isoDate": "2027-01-01T21:01:04.000Z",
+      "source": "Unite.AI",
+      "sourceUrl": "https://www.unite.ai"
+    },
+    {
       "title": "Aturan Baru Pendanaan Riset Kemendiktisaintek 2027: AI Dilarang Menyusun Substansi Proposal",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdDBCOEM5eXNSeFRuM1phREhNZC1CZjZWOE1XVUxyQXFLUEsyV3Ezd2JWLW1vOVFoU3lvOUtEZ0JZVzQ0dEVHSTg3MHdKTkdUZGt2dUp4b21YSHZnRW1Qb2hTNTA1eklra2E3b1lhZEQ5UTBzdFJ4VTFWUzRFazhGbHZLbzJvcWM0MmZVYkk2NWdqOUFUWWUtRndLaFBXYkpYeGVCbTVjcFpmOTYwQjM1Yk50M19hRmVxLTNWek85Uk1GYzhTVTB3ajk4NNIBygFBVV95cUxPb05mLUhocGZzTW9yWW5nSzBKUXA0anRwTXJ4dkZOemp4Y2RsbkJHdzlldE50WWNkRW50Sk44SEN3WXhDbTNHVTJxQVAyUVpydzVkOGlyYWpuSmxBTjVtWXBhNGNrLTNoNUFQTGVTb2J5bkNEM1NBVXduaFNmZHE3WXpsQUdqSk1JMnRxY2l5M0JVNnBoTWhudDZRclVTU3BtMTR4UFhJaTBlNnFxc2Ryam9Yb2Jwa2RxSHFYbFQxUVpKTksyUjlMRjV3?oc=5",
       "pubDate": "Fri, 01 Jan 2027 15:10:22 GMT",
@@ -43,14 +51,6 @@
       "isoDate": "2027-01-01T18:30:15.000Z",
       "source": "Kompasiana.com",
       "sourceUrl": "https://www.kompasiana.com"
-    },
-    {
-      "title": "Jangan Asal Pakai AI! Data Pribadi dan Isi Rekening Taruhannya",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUQwYUtpcjA0MnVHVnBpWTF4dk1KU2EwTWQ4YUNVVjNRT29OTXBDXzFhNkZhdmp0d25uYmVfWnFzamZzZkMzYlZ4QzE0WFB4VWhVUzZ6NnlFWFFxZmxaSFN4WnBkZTctT3BlVTk1UWFUbm4wTWZCLVZqSnpFU0RveVBNRTk5MjF1WElEOEs3WGdqY2x1QWxZUDdyOU83NHJsc0xlWHlQcF9lblc3QUFNdmdFeEExc2JZTFV2QW9CSWzSAcYBQVVfeXFMT3JpQS1RU3g1X0JvelYtWE5HSWJRWVhpNG9aWkVjdHU2NzVMN3FrcElHQlNQTm5TY1pkVUJicUZ3OVk4YU1GNUkyMzczaGNHaWc0NElGNjMya0ZtLTZHV0ZKbHFzdlJnaE5nWE9aSjJlVzJDc3l1R1VYd3dvOG9aRVVSdzR1SG9abjZ4cGxteklfN3hiM1d2TnNDaC1TREZRbVJnS2tNbnBydDNiQXVvaDBpYkR2cl9USkxzcVBfVTJibHE4NVJR?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 03:50:00 GMT",
-      "isoDate": "2027-01-01T03:50:00.000Z",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com"
     },
     {
       "title": "Kabar Gembira! Pelatihan Gemini Academy – GEMA AI Diperpanjang hingga Januari 2027",
@@ -69,6 +69,22 @@
       "sourceUrl": "https://es.tradingview.com"
     },
     {
+      "title": "Jangan Asal Pakai AI! Data Pribadi dan Isi Rekening Taruhannya",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUQwYUtpcjA0MnVHVnBpWTF4dk1KU2EwTWQ4YUNVVjNRT29OTXBDXzFhNkZhdmp0d25uYmVfWnFzamZzZkMzYlZ4QzE0WFB4VWhVUzZ6NnlFWFFxZmxaSFN4WnBkZTctT3BlVTk1UWFUbm4wTWZCLVZqSnpFU0RveVBNRTk5MjF1WElEOEs3WGdqY2x1QWxZUDdyOU83NHJsc0xlWHlQcF9lblc3QUFNdmdFeEExc2JZTFV2QW9CSWzSAcYBQVVfeXFMT3JpQS1RU3g1X0JvelYtWE5HSWJRWVhpNG9aWkVjdHU2NzVMN3FrcElHQlNQTm5TY1pkVUJicUZ3OVk4YU1GNUkyMzczaGNHaWc0NElGNjMya0ZtLTZHV0ZKbHFzdlJnaE5nWE9aSjJlVzJDc3l1R1VYd3dvOG9aRVVSdzR1SG9abjZ4cGxteklfN3hiM1d2TnNDaC1TREZRbVJnS2tNbnBydDNiQXVvaDBpYkR2cl9USkxzcVBfVTJibHE4NVJR?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 03:50:00 GMT",
+      "isoDate": "2027-01-01T03:50:00.000Z",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com"
+    },
+    {
+      "title": "Ketua DPR AS Jeffries serukan jeda pengembangan AI",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWxaemFGTWxucl9fTzVhZjFJcjBDemVoSzBMWnJUVXJXOF9SQWNaSmJfbkFzTjZBbDdrUTdYQXJMbE9lYmRERWZKeVQ1Z3JKOFNPQmpnczlPUFR0QnFtWE5NYXZEZDBVZTZ2aUhuY3RxWks2MFNaaEFRNU5DcG1DUjhaVEJBNE1kZnVyUENGb01SV0RaLVB2ZWVsQVBReEZIdFF2SmpZQQ?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 20:46:09 GMT",
+      "isoDate": "2027-01-01T20:46:09.000Z",
+      "source": "Investing.com Indonesia",
+      "sourceUrl": "https://id.investing.com"
+    },
+    {
       "title": "Teknologi semakin cerdas, manusia tetap jaga kecerdasan dan empati",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPREFvR1RvUmcxYUEwTjNzaWkxeERUZWlNZ2E0LUJISzhSSjZZY29Qa1NJNlZMNW5IbEx3MnM1RWtYNkYwdTRuZVF4WUs2LTFUUFNYX055OXZSdEkwbnRMdjBWZjhIbUxDUTFOQklNQlJET213ZG9fZ0luczVabDdvS3dpTjdzQzZjcE5aRmdJUlpWZXNVQTZIa1p3?oc=5",
       "pubDate": "Fri, 01 Jan 2027 19:23:25 GMT",
@@ -77,28 +93,12 @@
       "sourceUrl": "https://malutpost.id"
     },
     {
-      "title": "Ketua DPR AS Jeffries serukan jeda pengembangan AI",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWxaemFGTWxucl9fTzVhZjFJcjBDemVoSzBMWnJUVXJXOF9SQWNaSmJfbkFzTjZBbDdrUTdYQXJMbE9lYmRERWZKeVQ1Z3JKOFNPQmpnczlPUFR0QnFtWE5NYXZEZDBVZTZ2aUhuY3RxWks2MFNaaEFRNU5DcG1DUjhaVEJBNE1kZnVyUENGb01SV0RaLVB2ZWVsQVBReEZIdFF2SmpZQQ?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 20:37:30 GMT",
-      "isoDate": "2027-01-01T20:37:30.000Z",
-      "source": "Investing.com Indonesia",
-      "sourceUrl": "https://id.investing.com"
-    },
-    {
       "title": "Bukan Sekadar Menghitung, AI Kini Mampu Melahirkan Gagasan Matematika",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNUQ0eEtwOWRjUnBtT3hVZnFjSDhPU2hYdE15Y1h3Z210VnVXZVNiYXhkUWZhdGF0czlBdzJUYmRMZ2RVYWc4SkhnQ0RZV1NYV0RIZ2NiR0tQZjdJR0JtNzBjQ0Y3ZTNDUzdXMmM2Nkhmel9kNkZ4b1pOWWNGX3VoaVhiT0p1dDVHMUZ2ckhCenZjbmEyMVlXN0phM01mSnJfZVp5b0lCSTN6b19pdjhz?oc=5",
       "pubDate": "Fri, 01 Jan 2027 18:26:00 GMT",
       "isoDate": "2027-01-01T18:26:00.000Z",
       "source": "TIMES Indonesia",
       "sourceUrl": "https://timesindonesia.co.id"
-    },
-    {
-      "title": "New York Berlakukan Aturan Keamanan AI, Pengembang Wajib Laporkan Insiden Kritis",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYy1CeFRUcG9BVHNJc09CcWp6WmNGY3lvOU5pcE50ZFBmVU9zcjh0cEVnYnZPeDRPc1A5cFZtekhiMG5JZUxkNXlMQk5wV0l3SmxtejVRNTVIMl92S01SeHdsOEV4Sk52Y0hfUlFteG1md0kxeHpHbDQ0a3JSX2g1T3VfVE9QS0V4cTdLU0U2ZVpPVlkwSE50dkx0MWd5X3pHRFhDTzkwRG5BMXdGT01Kd2pidFh2YnVvWlpB0gGuAUFVX3lxTE53c3RuVHZWXzVhT29kejl5dUFvYjllOWlPanNveE10NmlObVc1b0Mwd3o3RWs5NmJLOHhBQkpacklVWHFwNUpZem82X0RCTnlmcDlEcFdXS0FaY0lnQ1VFVVZTOWVna192SW1pT0FBN0tpOHljME5ZZmJBNmdwNlpSMll5OGQyZERmaGNOSmJpYVQ0a3luZzRkSEpuTTZ6M3RGUFVDejhGVnF4LWxEZw?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 11:22:19 GMT",
-      "isoDate": "2027-01-01T11:22:19.000Z",
-      "source": "kontan.co.id",
-      "sourceUrl": "https://internasional.kontan.co.id"
     },
     {
       "title": "Dari G20 ke WAICO: Siapa yang Menentukan Aturan Main Teknologi AI Global? Halaman 1",

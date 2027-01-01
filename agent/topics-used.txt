@@ -9,3 +9,4 @@ Menyimpan bank ide yang tidak jadi beban
 Memilih ilustrasi tanpa merusak konsistensi visual
 Menulis commit message yang berguna enam bulan kemudian
 Rapat yang lebih pendek tanpa kehilangan keputusan
+Ritual review karya sendiri tiap bulan
