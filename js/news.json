@@ -1,128 +1,128 @@
 {
-  "updatedAt": "2027-01-02T01:58:33.522Z",
+  "updatedAt": "2027-01-02T09:04:33.785Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
   "items": [
     {
-      "title": "5 Resolusi Menggunakan AI pada 2027, Lebih Bijak Memilih dan Memanfaatkan Kecerdasan Buatan - harian.disway.id",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNEtENlRYWW82TVFCN2N1eUp5aVhQX01ka2NzSU9SRzR1X3ZVSEZnRVBGbG1kd2ROQkVvVlVPdUc3Q0RWaDBpSXA5TFBtZ0VZMjJTTGpZWVpvUTVnZ1FkNDdKZjAxemp3SHFibWxGQ1gxTGtxV3VoWHdEX1RoSzFseWs3d3lTZUQ3d0ZKdExyR1Q1VmNWaW5OUU9aQVdMLTQ1ckFyY01Nb19FTFhwYTdRb1ZqQTVSRThMWVYxNWE0TXVrdTZXQVHSAcQBQVVfeXFMUElkWkVqSGdBZUhPanlpVXN0bERfRTlWTE8wN3pnQklNTDg4cW42N29xM19LMlowa0lNcDh0RHU3ejVYR21EWDlWc3NjLTkxWUlRWlZLRmRUTl9qbW5ZZWFQYU5xSG5kLUlvbUltS1gzNjZRbzE5YXJtWTdFeDJHc0xWQ29aMG5nMVJtRnpWeGl3SHlYVUlKSGEzSGltWUhvRDBtYmxGcHNLMWFPX1VlaDgwcVBJeVZveGVnTjQwU3N1NFNCVA?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 23:20:00 GMT",
-      "isoDate": "2027-01-01T23:20:00.000Z",
-      "source": "HARIAN DISWAY",
-      "sourceUrl": "https://harian.disway.id"
-    },
-    {
-      "title": "Agen AI Digunakan untuk Serangan ”Ransomware”, Bagaimana Dampaknya?",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTG1uV0JEa2JLVXhPUzE0M08yWi1xZ0w4S3cxZkdNdFpaV09ER2dxWFRaRVo1YUxqSHNha3RoLVZpVXFjYVp4bWdsM194WnJaRVpUcGstdUdlS1J3Tl96M0VIV1cyZkVscHZIUk5wUVFpMW1IblNraVJmeHBnZGo3Q1RneEZGZWxfbnRkYV9leXRDS2VjSnM3bg?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 09:52:54 GMT",
-      "isoDate": "2027-01-01T09:52:54.000Z",
-      "source": "Kompas.id",
-      "sourceUrl": "https://www.kompas.id"
-    },
-    {
-      "title": "Grok 5 Meluncur, AI Elon Musk Makin Jago Coding dan Rekayasa Teknik",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSlowZVhfb2xOMXpJY2l1ZGdXamxoYkNCWmI5YWRydWVYSERNamZOalV2M3dQOTg3eW1UTFhrU0YtelVsV0htRFZxNGpjTEYxS3ZyM0J2Tks2TXZqZGNNajFCZHZxd0M5bHJqZlhOZEx6NFpiTnpBUFIxZUJnSGFLd25LMDgxdWtGeHdrbGsyUklEU2dXQXNFNUxicmxvVldjVDFnOF9tZzRtQnVfREI0VW1qUmtVV1U?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 01:02:00 GMT",
-      "isoDate": "2027-01-02T01:02:00.000Z",
-      "source": "Kompas.com",
-      "sourceUrl": "https://tekno.kompas.com"
-    },
-    {
-      "title": "Noah Labs menghadirkan agen pengodean AI offline untuk modernisasi perangkat lunak lama",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16SUVreXNwODhmQkRVRFV4WThBYnZtbTJHTnB6Mno4d2w5TlpwN2tnbjdkRUxDUEg2M3NTMkNXOWZDVmhwXzl3cE9zUGRRWV9wNkVfSTctXy1JcFFuN3E5QnJiaWtqUFg4RmFR?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 00:10:00 GMT",
-      "isoDate": "2027-01-02T00:10:00.000Z",
-      "source": "Unite.AI",
-      "sourceUrl": "https://www.unite.ai"
-    },
-    {
-      "title": "Sony Diam-diam Pakai Data Pengguna PlayStation untuk Latih AI",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU25NMXJjLWtWOUxmWDgtZkFBUEZXRjlZd2RkZE41bXFvTkl5dDQ0dFVvaTJsTDJqVHVIcmxPcS1IRUVrRHplRkx3azUxWmJ2MkdyN19ick1pa0tzWWtSQnZuTGJYMERFQVBieC1lZldoSkJzeWRmUGduNXNHNmhxVkk3MF9Lc0tDbmtMalJJdmdacWt4SUo5NkNNdllsaHFXOW5wejNzYnnSAa4BQVVfeXFMTnhKbFpqQWVtcWVZejhZSFg5LXZOUU9sVXRRNlhlempLMEpjME9TNFVlZ0I1SnRTRHZDTUlSZ2czeFlNNExyMGZfMGpZc0l1NU5wdUNKWjZ1OWRqV2FKSWhHUmhtWUttS2xqNnJGMkN6ODdiRThJdjYwcUZrQmpTX2dod0pjVW92LW9iYjRJTkhqdjZPLU5qUGRpNFFLOWx0cktMeExDbEtmM0k0V1J3?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 00:14:57 GMT",
-      "isoDate": "2027-01-02T00:14:57.000Z",
-      "source": "detikInet",
-      "sourceUrl": "https://inet.detik.com"
-    },
-    {
-      "title": "Perang, Serangan Siber, dan AI Jadi Ancaman Pasar Global 2027",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0FSUEpzaEZGaVRmRndLa280MG9mSnV0ZFdxYm9ma2NmRENsWlRnejZoZHBiZjF5SzlkOUdDa0tiQ0NaYVozTF9hUVNHaWRSWjdvcDA5S1pNTkEwUnotTk03NzVoeVhQYXN2NWNDWlFBU2c0Wm1kR3ZBQkZEd0xMMlUwWkN3SEllMEdjWl9sRFZZd1hBdkdv?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 01:07:30 GMT",
-      "isoDate": "2027-01-02T01:07:30.000Z",
-      "source": "KabarBursa.com",
-      "sourceUrl": "https://www.kabarbursa.com"
-    },
-    {
-      "title": "Langkah Nyata Atasi Volume Sampah, Pemkot Cilegon Jalin Kerja Sama dengan PT Green Eco Teknologi",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM1RnWjBPdU9hbFlSbktDNTQ4WU5Qc3RVTGpZT0FTQlk4Rl9nOTJoVUFyQV9IVVlBZlFRcHhYMkRXdFBHUVVvRWpaOHJGdUVzYjlhclg2MUJ6VW5DWnlrb2FBQmhEaEVmT2hpUGdZdU9fNHVlWF9fd2FUZ3FKTkRoakpSMkUwMnRTNC0xeFM2eElVSnVFQkY2ZTVNNzJFUV8zTHExWV9EZDJVRjF0LTY3ai1iUXJpc3RSZHJpZ1pVOEFaNktiMk1WMzZhWFpwUi1iRGUtMU5mQU9sdGFLRnRZTVln?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 17:13:58 GMT",
-      "isoDate": "2027-01-01T17:13:58.000Z",
-      "source": "Berita Cilegon",
-      "sourceUrl": "https://berita.cilegon.go.id"
-    },
-    {
-      "title": "Demam AI Dongkrak Ekspor Korsel, Pertumbuhan Tertinggi dalam 53 Tahun",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMnZXbWdNd3FId2x4bUU3QkZXOWotTDRnU29Ud0dwMkRqOWFJN04zcWZzTlpzWjdMaDRiRFpfcV9sNUh3dWJGX09STkxkSVA3NXFsQzdsRUlmMGV6TVJCcmkxWS1YblRmaGVJcTdaR3ZUWU4tS0hRV1NXQjJxSUExUlJfZHpNNnhzRi0tY18zOU9aZnU2bnZaR2l2anRrQ2xRX2dEY0hqd1Q5dThXYkQyR3U3QW1rTklWWmJjVkE4NFQtcmFmcUpBUnFLQURxc0l4REVtRw?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 17:00:48 GMT",
-      "isoDate": "2027-01-01T17:00:48.000Z",
-      "source": "CNN Indonesia",
-      "sourceUrl": "https://www.cnnindonesia.com"
-    },
-    {
-      "title": "Kedaulatan Teknologi Jadi Penentu Masa Depan Bangsa, Indonesia Harus Beranjak dari Pengguna Menjadi Pencipta",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaUs5U1BHb3ZCb1M4c2V6Znh1TC01SnY2cjcyMXphNlpucmdhVTBGcXpFNkdER0lWMnZyUXY3RWxSNkdld051MjFtNmZJcF9adWFBQlpFRDQ1dG9PR2pNN3pWNGJqZExWdjk3cHZQLURhQ25wVUM5eHRxdkN6V3o5VHlzTXBydTQ2SmxRb0xkYnFQMmFjNHZRbjc4M0p0aV9ZNlhCU2UxRTllSGw0QlhXSVR3RU1tbktLVk91Ri00OHFRNTkzaWstVUYzWEVMc2FHUGFwVmxmZ08yQQ?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 23:47:36 GMT",
-      "isoDate": "2027-01-01T23:47:36.000Z",
-      "source": "Media Suara Mabes",
-      "sourceUrl": "https://www.mediasuaramabes.co.id"
-    },
-    {
-      "title": "Bukan Sekadar Menghitung, AI Kini Mampu Melahirkan Gagasan Matematika",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNUQ0eEtwOWRjUnBtT3hVZnFjSDhPU2hYdE15Y1h3Z210VnVXZVNiYXhkUWZhdGF0czlBdzJUYmRMZ2RVYWc4SkhnQ0RZV1NYV0RIZ2NiR0tQZjdJR0JtNzBjQ0Y3ZTNDUzdXMmM2Nkhmel9kNkZ4b1pOWWNGX3VoaVhiT0p1dDVHMUZ2ckhCenZjbmEyMVlXN0phM01mSnJfZVp5b0lCSTN6b19pdjhz?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 18:26:00 GMT",
-      "isoDate": "2027-01-01T18:26:00.000Z",
+      "title": "AI Mampu Menulis dalam Hitungan Detik",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVVFsSkpGN0pEQ0U4eXg5M2pabXotYl9yQ2N4a1lVbjIwNWtHcTdLdndQYTl6WnBMdUJOam5zWFo2MWtYQWtFYmI2WGlNOE1hOHRFOWJzZG5oSU9yOEZIWVRjcEpfeklwbU1KLVBnQkpwMlBOeldlN3B5SWR4WjdmSUprSzBlQ1Y4OHFZ?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 05:27:00 GMT",
+      "isoDate": "2027-01-02T05:27:00.000Z",
       "source": "TIMES Indonesia",
       "sourceUrl": "https://timesindonesia.co.id"
     },
     {
-      "title": "Teknologi semakin cerdas, manusia tetap jaga kecerdasan dan empati",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPREFvR1RvUmcxYUEwTjNzaWkxeERUZWlNZ2E0LUJISzhSSjZZY29Qa1NJNlZMNW5IbEx3MnM1RWtYNkYwdTRuZVF4WUs2LTFUUFNYX055OXZSdEkwbnRMdjBWZjhIbUxDUTFOQklNQlJET213ZG9fZ0luczVabDdvS3dpTjdzQzZjcE5aRmdJUlpWZXNVQTZIa1p3?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 19:23:25 GMT",
-      "isoDate": "2027-01-01T19:23:25.000Z",
-      "source": "Malutpost",
-      "sourceUrl": "https://malutpost.id"
+      "title": "China Siapkan RUU AI, Perusahaan Wajib Pastikan Sistem Tetap dalam Kendali Manusia",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vbTdZWkZvWDhhZTBFRnJoWFJNWFpXNmtNeWxkTTNNanNHTWlNdWVOT1N1dEthUU1tTk51dFZSRkVyT1hCNC1PanpId1RtZzVmZVZLQnAwb0hPQi1mcVl3TnZ0R2dpdw?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 08:24:25 GMT",
+      "isoDate": "2027-01-02T08:24:25.000Z",
+      "source": "TradingView",
+      "sourceUrl": "https://id.tradingview.com"
     },
     {
-      "title": "Kisah Mantan Kajati Jatim Mia Amiati Diangkat ke Film AI, dari Perjuangan Hukum hingga Hati Nurani",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWNhRFgxSHhhV01wMzNHcjJnc2VqU21BN0NZdkFpT0d3U2t4dmhfWlFPbEJEellaSDdWeE1mUnlNVjZHZWRQODZHUzlEMFZFUmE0VjJsbUdoZS1VY1F0bkg3Q1Z0Q3p6b0JpOHNTcVJHR3RzX0J4VVhOZ2lqYjI2aEotcmN2aHpNRm5sZHRNSks2UkdPWk1OSjV2QkxJUFNIZ2h3b3lKMlZHTVdTMjhVUEQ5c3Nta3ZSdEwxWVUzN1dCSDVrNnJMSmRxMW5MbHZ50gHPAUFVX3lxTE12V3l5TW9FeFdqRVVndkJGSUIyRXVDbVRWM0hJODVRUGNESnBybkpXVUF0TWduS2VlVG01UGdGSFlkSk5kSWl6bk82blhOM3ItVUJqbUphdkhmYXVsZlRTWjZ4d0JPY2lSYXJsQ1p0MHowMDlNaFY4VFpZQW9SWDRaZXlScDlmMm5KM1dBZzg1WmtCUmNZcUJyMl9JRkdBZGdXUm9NQTlBdlJIRkhsLTJhOFhtb3JqZHhCV0FxYk1lXy1PRlRSd19sY1h6U041MA?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 01:05:04 GMT",
-      "isoDate": "2027-01-02T01:05:04.000Z",
-      "source": "iNews.ID",
-      "sourceUrl": "https://surabaya.inews.id"
+      "title": "China Siapkan RUU AI, Perusahaan Wajib Pastikan Sistem Tetap dalam Kendali Manusia",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVZtbDk4N0l2VEF6NlZkWmFvWFZTWmd4MkRHay1yUGpXNHBjY2trbzROdlBQUHAxT1EzUEktQUJVOXBMUFZTcW5JTnhHalFweTkzRURoOFFYbFJ0bWFNdnBxMFVqZ3dQM0ZwemhlMjhDaVMzQUJyRWVkdXF3dWJNS2FTT1ZHTFY0SWpwT3NCT2FmSjRDTV92ZUg4VHd5TVkwN0FLWE1aQXVrQzJTcjBzSnpNb1U3Y2YtNkNJU1ZB0gGwAUFVX3lxTE5RTTdMUmxKVnpuVF9VdjN0VTloNGNxQWRTckxWeGgxMkFkSWV4QUJscUpkZ243TnFJWUZHT3NVdGRxX1pCSXp2eVl0V05zYkZJZ2N2S2hmNmF2NlJwVl9jRW14WVQ5MGpJbkVLTTNENW9rSEc2cThObU5kNmJsOHhPcnNKQ1FsQ1BodXlKd2tGdUxDYzU0RnJLOEJOdUgxUXhQbTlmVHhaX1llMkQ3MGlt?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 08:24:25 GMT",
+      "isoDate": "2027-01-02T08:24:25.000Z",
+      "source": "kontan.co.id",
+      "sourceUrl": "https://internasional.kontan.co.id"
     },
     {
-      "title": "Bisakah AI Pecahkan Misteri Tertua Bitcoin pada 2027? Franklin Crypto Bilang Ya",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13QzF6SmRqYlhEa1RIcDhZM2prWlhUQ2lkcXlCNnMtc1p6b1N6UmRHb2x2YWREUEttenVoUWxUODF5UnZHTU5MZ2t4SWM1OUZHZGpvNUdaLWdXV1o2MTB6UmxyVTRPVjMzZVZGR3ZTUDhwTlhH?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 04:47:00 GMT",
-      "isoDate": "2027-01-01T04:47:00.000Z",
+      "title": "2027, Robot Humanoid Jadi Tren, Akankah Ada ”Terminator” AI?",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNHBxWVV2dmxiYVN5eldYdDVRcVdCTW1BeWk2S0dUeUNwOE9KeUdxazgzNTlWWHRlZ0dMV3Z0emI2ak95MXdzNUlQRkNfcGZCcUZIRG5JMUMwNkRvZmFJLVM5dnJ6M2Ezd1JGS2pfN0hBZk1VUmxmRldNQlJ3MHN0ZmMwZmp4LVRibHJ4WmRB?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 02:38:36 GMT",
+      "isoDate": "2027-01-02T02:38:36.000Z",
+      "source": "Kompas.id",
+      "sourceUrl": "https://www.kompas.id"
+    },
+    {
+      "title": "Drone AI Temukan 2.500 Ukiran Batu Kuno Berusia 50 Ribu Tahun",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS2pBc0pVTnBBRjFDSVNVSDM1d2dQb0hVUUh2d01UZFgyWkRUdDZLcDMzMGV4NFQta3lVSFMtR0hxVjBGY0dya2Nla2I0QVF1LVk3ZWVnNWljdlVzOENLZjV4VS01Q0gxakVHRDYzaWtUa2JqeWZsSHlDQzhSUTVFVXkteEE0aEI1R29uZGZhMUUxMW1jV3hwOHRSZThwci1EWEI0TtIBqgFBVV95cUxQcWN3SVZWT3dfWExxaDJEY051S2JlajI0SmFhRnBsdHJHMktVcS1rU2V3NUdkbm5uRTN1Qm8xVVN0clJ3X3RIeUFHOHdxd0YzeDNfMVVsSzR5QUZVNFFnY1l6Q2VtSVd3Z1NWXy1HNDQ2bkxKYW5EMFlRcS1NbXJ5Njhkc3NoekI2M2tPaGlUdlRVc01QSzZpcGlaNkRfVGU1XzhWNEJIYWdsdw?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 04:17:07 GMT",
+      "isoDate": "2027-01-02T04:17:07.000Z",
+      "source": "detikInet",
+      "sourceUrl": "https://inet.detik.com"
+    },
+    {
+      "title": "Akankah The Fed Pecahkan Bubble AI? Tom Lee Pilih Akhir yang Berbeda",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40bEFXc3k2dFBxSTVWYWc1UWV0SWV6bkMwNmdVbzF2NndqSE8zYlB4alp0NWJRQmtKdHpmcFJQcXNwbkpHUWJXbGl1cDdQN2ZHdGFpbk9VbXp4VU1lenVjdjY5N1hZaHNMV0E?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 04:32:00 GMT",
+      "isoDate": "2027-01-02T04:32:00.000Z",
       "source": "BeInCrypto",
       "sourceUrl": "https://id.beincrypto.com"
     },
     {
-      "title": "Industri Otomotif China Ekspansi ke Robotika, Pasar AI Fisik Melonjak",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdkl0UGJBbGpKNXNOS2JhTVFQMHB2OVc4bDZpQnpIaTU0eW9UZlZvMGNhUkExN3dzZm9BR0s2dm80aDhoYzhEUmhPVjFJRzExTXJWMXpyU3lzQ09VVlo1SmV0dWptUGY1X1NfZ0lIdmlkWmY5dlhRR00ycE50R1dwQzFkeEkzdDNTR2R4OWkyVmJxSjFTd2JBeHJfSnpjNWhWZFJ6TEdsZw?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 23:51:00 GMT",
-      "isoDate": "2027-01-01T23:51:00.000Z",
-      "source": "KabarBursa.com",
-      "sourceUrl": "https://www.kabarbursa.com"
+      "title": "PewDiePie Rilis Ajax, AI Tanpa Sensor yang Berjalan di PC Anda",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWjdZd1hCdklzSkczSEZrSUNlVFFoR1ZMN1ZGT1JKb3lIdlhSMmpjTm9jdnVPSFFLSlJHUjVXcUdOVC0wd3VVa2Q1elhPLVhzcno4MmRwZzZwaVpXT29GYTZSSC1ERkd4bXg4OEpWeG1XWk1FVnhxMHdpRE9qRWkybnRCSnZCVmtKVkw1TnNRVXp0d0x6OC1LM3lKTTFvckMtRW1mNFVXa0k?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 08:20:50 GMT",
+      "isoDate": "2027-01-02T08:20:50.000Z",
+      "source": "Pasquale Pillitteri",
+      "sourceUrl": "https://pasqualepillitteri.it"
     },
     {
-      "title": "Cheng Yu Pilihan Wakil Presiden Indonesia Andi Amran Sulaiman: Jie Ji Ai Ren - harian.disway.id",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSnhLVWJhUzdFa082RTdfMVJBUF9MZk8zejRvWUxha0lKQndna2pReHU1Ti16S2hYZF9CdDZyMFJuX3RvX2ZrM3N5Ykt5X0VWVDh5ZmlONE9oMW11MDZEdnZKV0NnY2VJcHdlUzBIMzZDT2dHc0FqMXZ6VzRWNE5EWGZ5YWR1UTFfMWpBaTlMQUdvQzFiMGg0ZzgwNGpBWkpXYXA2UWc2V3FEQlJRU09pQkR30gGwAUFVX3lxTFBOaERwR3hZaFBGSldWTXVtOFVubjFQWDZHUEpQSzY0RE5NbzM3RExoUExSdl90Ml8wY3BYMWRyZmhzWjNHUThRR3h4TlRwSS1yQTRzaUVEVGhBRC1XdzhMUjhrRGNIOTkweW00ck5WNGhJb3c4S2x6QkpGTVdtZ1VrOEd3aDd6RXl3NGY0RW42T1JSNjQxUWhFcDMxWGt6ZVQ3SXRxTGljS3I3c1VpbTNh?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 00:54:00 GMT",
-      "isoDate": "2027-01-02T00:54:00.000Z",
-      "source": "HARIAN DISWAY",
-      "sourceUrl": "https://harian.disway.id"
+      "title": "Hacker Serang Google, Dunia di Ambang Kiamat Internet",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObXE3ZFY3WWtPV0hVQlZPcG9OTkdjeUpvdGt1cXNac2lLR2pWQ1AwejNLQjd3VUQ5UG5JWVNidWljVTRDam1zZ01GRjhqUTl1Ung0cm9Jd2RqXzQ3akZkQnoyVEJrb2p2VGZxSkFCNk9yOThxTkJMWXRkb1V3dUszblpaa2FJQnkyd1JralVWeDlPaFctR2JycTNaT0hmV04tdTZpWkdia2E3UDJ2ZUZpTWxn?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 08:15:00 GMT",
+      "isoDate": "2027-01-02T08:15:00.000Z",
+      "source": "CNBC Indonesia",
+      "sourceUrl": "https://www.cnbcindonesia.com"
+    },
+    {
+      "title": "Wamentan Dorong BRIN Kembangkan AI untuk Perkirakan Harga Kambing dan Domba",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFFxWV9OTEVkSlNSWnFBN2k2ZUpkdkI2ZUVidDVUdEo3QUdVcHBLUG9WQ0VvQ2Y2RXNJa0JzQVk1a3o5Z0owNGhMRVhfazBlSUxDOUtDbTlwX3F4d1dKaU1yWVhKb0E4QS1yMGlLakxKTC1yemh4a0lfdFdKNURTdENBUVZSTjVsb21feWdDdVJtdmdIY2VXTGJRRVF3V1BrbnRneVo1VFg?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 06:04:05 GMT",
+      "isoDate": "2027-01-02T06:04:05.000Z",
+      "source": "Jurnal Kalimantan",
+      "sourceUrl": "https://jurnalkalimantan.com"
+    },
+    {
+      "title": "103 Trainer Disiapkan Percepat Adopsi AI UMKM",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSmdjSnFvbk5rM1dYdk9YVVhiMjNxYUh0MmNPblJtNGVyWGZaTnZmVG51ZVVBcXNMcjRUYVhhajZrVll2X0czNXN4eXlFU3diNzAzQnFSbTFsYnc4RVpBZjFsSkhnbkVrZV9hSU1UZTZ6WHlvd3hieFdSWlR4TmNNLTR3aUhFYV91MDV3Y2VSMGE?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 08:30:00 GMT",
+      "isoDate": "2027-01-02T08:30:00.000Z",
+      "source": "RM.ID",
+      "sourceUrl": "https://rm.id"
+    },
+    {
+      "title": "Didukung Ledakan AI, Ekspor Korea Selatan Cetak Rekor Tertinggi dalam 53 Tahun",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMjBMemVjWTNXbHRvaUhOY1Q3UEhha1FXQkdPWWZJR1RWREVFM2hhZG4yVHJ5Uy1nOWV6dVVncFhNSVBuSmN2MG0wcGc2RVJJS0hzTzhmYmpjcjlkRkFkTEh5LW9lSjhnN0NtQlBaVFRPVkhId09KVlNfY1ZDOXVYbUUzdFNUbFNWSXZIQkRDR0huLXdNNHI2WHEtdm9Cai1WY2Y5Zk5jMGFlc3RtMU9uRzl6ZmplcWU0TExvZW5oNE00NzdfVVJfWnVB?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 03:57:59 GMT",
+      "isoDate": "2027-01-02T03:57:59.000Z",
+      "source": "Bisnis.com - Ekonomi",
+      "sourceUrl": "https://ekonomi.bisnis.com"
+    },
+    {
+      "title": "Mengenal FOBO, Fenomena Baru Kekhawatiran Anak Muda di Era AI",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejQxUXdySFlYWTR3dG9tSWJEWjZVZ1Eyc0JtNm93Wi1YeUJsUnhSVDJobGR1ekJfWEdFTWp3TThIZGhPX0I5dGhyVGpPODZYSnVXOEdSLUVrUjAtYlNUdHF6ZkJ3TlZRakU3Ui1PWmhKeThJd2VYN25YNWMwTW1fV01ycFRuYTlxODB2dkt6LWZkM2dyUzZWSW1HSGdtd2JwT3JhRTJpSnNLSzM2RzZlMW9IOHRFN29INVRj?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 03:01:00 GMT",
+      "isoDate": "2027-01-02T03:01:00.000Z",
+      "source": "Kompas.com",
+      "sourceUrl": "https://tekno.kompas.com"
+    },
+    {
+      "title": "Enam Larangan Penggunaan AI dalam Penyusunan Proposal Riset Kemdiktisaintek",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNjBfUUhhNnVZYkxWbTNQbTNaTEFTTHNSeVJJMTlaRTRwZjBaRUxBVktqNl8xLXMwMHRFazFUeGxYMDAwSEF4dmdMdWRIY0czWjZjcjZFejM4aXc4UjBQelVfeF8zUVJHUGUzcExQcGh3VUw0dmlRRXh1NlNscTA2dUNHQXlwSl9wd2s0U2Voem1FbGZ1OXBNaUhpV1JVT2RE?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 06:55:19 GMT",
+      "isoDate": "2027-01-02T06:55:19.000Z",
+      "source": "eduinsights.id",
+      "sourceUrl": "https://eduinsights.id"
+    },
+    {
+      "title": "50 AI Tools Terbaik Menyambut 2027 Lengkap dengan Status Gratis dan Uji Coba - Koran Gala",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdi1XelIzV3l0OGdhTDJkQ1lLYTVUR0ItbGxRV3pNYUF0M09zTzhwS3BPdGYtWnZWeE1lT3hVXzJwaElfbnRfZW5YX3h3dmZ0cmYyYUVhRU56ZU9vcGJDc2IzZDZZa0RkZmtaMUpXTE1ScG9XejEyVVFYbWstLWJIOE5XRmc1b1lfdGh5V3RJZjFON01lb3hFSHlhOUFRMXpoN2ZKVlNVVUF2TTV4Rlc3eWUxZFhIdmdoNFE0a1ZZM1JmR1XSAcgBQVVfeXFMUHdhU2h4dG1UUDFRbk9GN1JXa3dkNnJWMlJNdG9tRzFreXA0dF8tNmlSSUt5T1NpREdwTUJHTWhQT2VhZjVCUDBzOEpHRkRtdDRtYXR3Q3JjMDdrSTZlVW9uTVdwdkU3ektBOVFvdHhwYUhkYUxTZnJINGY1Zm9ycTRJamdZaE5VakJNYWF3RFBERDN5ZkFFYXRUQUNNNXlJUUFkdk5MckVRY2k3aUZfOWN4bDRVZjdaajVFNG44VlFuVng2YTFiS24?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 04:00:00 GMT",
+      "isoDate": "2027-01-02T04:00:00.000Z",
+      "source": "Koran Gala",
+      "sourceUrl": "https://www.koran-gala.id"
+    },
+    {
+      "title": "20 Tahun PERKINDO, Perkuat Daya Saing Konsultan Indonesia di Tengah Disrupsi AI dan Regulasi",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON3hDZUR0RG5UTUpYZFVaVThVZnI1am82bGxlS3REc3dzVFltMG5nS3pSMGFyTXZhdjQ0T1BfbU05bDU1U3VPWVhickl5YzM5WFJGaVdpNm5Vc1VmbkpscG84aGFScWY1bjlNWlNMampBbUhMOW95Q3dBOXpBZjFDclY3UlJBZUlka1h6Nm9FQTh4ZEVqREdoOUJGVUJFRV9aclFrUkJyaTBTeGtJT2pkWm5EWnJza0hQNXY4Vw?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 05:05:36 GMT",
+      "isoDate": "2027-01-02T05:05:36.000Z",
+      "source": "konstruksimedia.com",
+      "sourceUrl": "https://konstruksimedia.com"
     }
   ]
 }
