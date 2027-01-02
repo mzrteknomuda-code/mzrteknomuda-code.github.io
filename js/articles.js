@@ -564,5 +564,19 @@ const checkContrast = (color1, color2) => {
   // Logika pengecekan kontras di sini
   console.log('Memeriksa rasio warna...');
 };</code></pre><p>Ingat, tujuan dari ritual ini adalah progres, bukan kesempurnaan. Dengan melihat ke belakang secara rutin, kamu akan menyadari bahwa sebenarnya kamu sudah melangkah lebih jauh dari yang kamu kira. Selamat berefleksi!`
+  },
+
+  {
+    id: "menerjemahkan-tipografi-poster-ke-layar-web",
+    title: "Menerjemahkan Tipografi Poster ke Layar Web",
+    excerpt: "Belajar dari poster cetak untuk membuat desain web yang lebih berani. Simak cara adaptasi hierarki visual dan tipografi eksperimental ke dalam proyek digitalmu.",
+    category: "Desain",
+    emoji: "🎨",
+    colors: ["#7C5CFF", "#FFD93D"],
+    date: "2027-01-02",
+    readTime: 3,
+    author: "Tim Piksel Pop",
+    tags: ["desain web", "tipografi", "belajar desain"],
+    content: `<p>Melihat poster konser atau pameran seni sering kali membuat saya iri. Tipografinya berani, berantakan tapi masuk akal, dan punya karakter yang kuat. Masalahnya, layar web sering kali terasa terlalu kaku karena batasan teknis. Padahal, kita bisa mencuri teknik dari poster untuk membuat situs web yang lebih hidup.</p><h2>Pahami Hierarki dari Jarak Jauh</h2><p>Poster didesain untuk dibaca dari jarak tiga meter. Desainernya menggunakan kontras ukuran yang ekstrem. Dalam web, kita sering terjebak membuat ukuran teks yang seragam. Coba terapkan teknik <strong>kontras ekstrem</strong> ini:</p><ul><li>Gunakan ukuran <code>h1</code> yang sangat besar untuk judul utama.</li><li>Buat teks pendukung jauh lebih kecil namun dengan <em>font-weight</em> yang tegas.</li><li>Jangan takut memotong teks jika itu membantu komposisi visual.</li></ul><h2>Memainkan Ruang Negatif</h2><p>Dalam poster, elemen grafis sering kali bertumpuk atau justru diberi ruang kosong yang sangat luas. Di web, kita sering takut akan <em>whitespace</em>. Padahal, ruang kosong adalah elemen desain itu sendiri. Jika kamu merasa desain webmu membosankan, coba berikan ruang napas dua kali lebih besar dari yang biasa kamu berikan. Biarkan tipografimu bernapas di antara elemen lain.</p><h2>Adaptasi Tipografi Eksperimental</h2><p>Kamu mungkin berpikir font eksperimental tidak cocok untuk web karena masalah keterbacaan. Kuncinya adalah penempatan. Gunakan font yang unik hanya untuk elemen dekoratif atau judul besar. Untuk isi teks, tetap gunakan font yang mudah dibaca. Berikut adalah cara sederhana menerapkannya dengan CSS:</p><pre><code>h1 { font-family: 'Display-Font', serif; font-size: 8rem; line-height: 0.9; } p { font-family: 'System-Sans', sans-serif; max-width: 60ch; }</code></pre><h2>Eksperimen dengan Tata Letak</h2><p>Poster tidak harus mengikuti grid yang simetris. Di web, kita bisa menggunakan <em>CSS Grid</em> atau <em>Flexbox</em> untuk menempatkan elemen secara asimetris. Cobalah untuk menempatkan judul di luar grid utama atau membiarkan elemen teks tumpang tindih dengan gambar. Selama alur baca tetap jelas, eksperimen visual seperti ini justru akan membuat karyamu lebih diingat oleh pengunjung. Ingat, layar web bukan sekadar dokumen teks, ia adalah kanvas untuk bercerita.</p>`
   }
 ];

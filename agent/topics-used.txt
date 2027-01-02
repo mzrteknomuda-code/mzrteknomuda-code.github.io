@@ -10,3 +10,4 @@ Memilih ilustrasi tanpa merusak konsistensi visual
 Menulis commit message yang berguna enam bulan kemudian
 Rapat yang lebih pendek tanpa kehilangan keputusan
 Ritual review karya sendiri tiap bulan
+Cara membaca tipografi poster dan menerapkannya di web

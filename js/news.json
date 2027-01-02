@@ -1,9 +1,33 @@
 {
-  "updatedAt": "2027-01-02T16:14:34.757Z",
+  "updatedAt": "2027-01-02T20:06:49.385Z",
   "source": "Google News RSS (teknologi, Indonesia)",
   "feedUrl": "https://news.google.com/rss/search?q=teknologi+OR+AI+OR+gadget+when:2d&hl=id&gl=ID&ceid=ID:id",
   "count": 15,
   "items": [
+    {
+      "title": "Pemkot Cilegon Jajaki Kerja Sama Ketenagakerjaan dan Teknologi dengan Perusahaan Jepang Kyotsu",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSHpnV1Jqa01KQTJXM01JQ1g2clNONGlEZDljMnBrZE1Rc1Rza2NKOUpIRVR6amtGLTdaYUlOYnAwQjZSVkZDZVM4UEtIUUJHcnJLek9oaUtHS01xalc1TUJUXzIwMGRDbzJLLVlmWjdNeFUyaUI1d0VrQWhHTm5IYnQ5NHNOVEkxcFFlbldydVhFTmlEcmdvWVFMZ0xQZEU4WWtjb0ZSY0ZBclRxN3gweHdJU0V6VktLTFdsNGoyS2Myd1AxZ2ZHNjFSV0lKWnpwVUVOSjJ0ajNWaVVKM1E4?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 17:56:11 GMT",
+      "isoDate": "2027-01-02T17:56:11.000Z",
+      "source": "Berita Cilegon",
+      "sourceUrl": "https://berita.cilegon.go.id"
+    },
+    {
+      "title": "Kurangi Ketergantungan Gadget, Wonderfest Ajak Anak Bandung Kembali Bermain dan Membaca",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaG1lYklmdHdBdHpFN3liN0gwLTJ6T2RVMlRQQm95clBpb3dWdzd0eTZuTDBWRUQ0Tk01TWxJZXFrY0ZaaTBPSXF2a1h4YmM2bUZKZ2RYcmIxcnRKRFJtV3ZabldEeDNnQkJXby15X3JaUUhydC04NkRSNmR1UWtuc003M3cwcDRzdzc3T0RMQmJsVTBlRTA0MGQ1VlJpeGJjQlBVTG5LWjMxXzdNYlZnQw?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 10:43:00 GMT",
+      "isoDate": "2027-01-02T10:43:00.000Z",
+      "source": "Website Resmi Kota Bandung",
+      "sourceUrl": "https://www.bandung.go.id"
+    },
+    {
+      "title": "Situs Web yang Bisa Dibaca Semua Orang, Mengapa Aksesibilitas Menjadi Kualitas Teknologi",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORlNPVHhONER6UENHYWlNdld2dEJBb3d5RU5PYVRLT1YtTFVYZzlneHF2LUhPQ3pxZ2NEbklRYy14LWhSS01Rc3c5NkZZbHRXdUxKRm9LWUVsaDNzTUVxVDJocy1TNFM2Zy1HR3J5Q19FTXFqNnR6WjdJVGNjc3diaFFUWGRJSUk2bFhqYTFhalV0MVdiZGJJSzdOSWNOQk8wbHJpOXpOZFJBNE1jUXRhZXBWcFZlSElGOWhkUUpuODZDVkRiclcyZUhPdHNOZw?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 18:35:00 GMT",
+      "isoDate": "2027-01-02T18:35:00.000Z",
+      "source": "TIMES Indonesia",
+      "sourceUrl": "https://timesindonesia.co.id"
+    },
     {
       "title": "China Peringatkan Serangan Siber AI: Rekening Perusahaan Terancam Dikuras",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGdCWWRielp0RFhjcUQzMXBKR2p2SldDLWtzN0VOd0p2Z0owNGNhOHlrNDBsUDBGNEdSd0hlY2hfSVN3cHRXbjRuMk56NjhaTlhQOUZ0WUpPU01SYmc3OU9nbDJQTVR1ZUI5T0pIcDh0QjFNV3lERV9ldWJzMzIxRTNSM2s0Zktqa1JndnQ2emx4LWhwRG9ZQTN5dzZQcUZmdVZZV3NKUmlYODV1Nmd2bElUUGHSAboBQVVfeXFMT09ySHVsSWVPUERLMkVLaE5DZ1Z0dDdnb0hONEFTQ3lqclBubDY4b3lQaWxIS3k1aUp6eG1scUpwYjkxNzh4TmM4Y25yV1I4akIySklOdW90VDFwNG1uU2R1R1ZMSjFFdEtwckxpS0JnVDRkMWV0VXFjUDhSeGQzUHFCTGQwLVBiU1NjM0ZqbUcybnl6MnNnVnpMM3d1aFpzejFyR2RqZTJoQVZaOVpBeC1nUFFTRS1rN3Bn?oc=5",
@@ -11,6 +35,14 @@
       "isoDate": "2027-01-02T12:05:06.000Z",
       "source": "detikInet",
       "sourceUrl": "https://inet.detik.com"
+    },
+    {
+      "title": "Amodei Menilai Undang-Undang Baru tentang Ekspor Chip Membuat Aturan Keselamatan AI Lebih Mudah Diterapkan",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS29sdk1UbkZCS05ZdmVVX2gzcU9sNVVJdElWWmpPTEFhQ0tndnMxMjlPRUJNc296MzNqYU02NEVYVXdHX2xYaVVHTm04VE9XZktnb0Faam1XMV8xX0U1UGI5YXNBUE1DRktNaFFUWDRPVmNnVmpfdUhTa1NYQTRVLTBONk9XUmZkQlRCUEpaLU9TRWxqT1Zr?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 19:21:02 GMT",
+      "isoDate": "2027-01-02T19:21:02.000Z",
+      "source": "Unite.AI",
+      "sourceUrl": "https://www.unite.ai"
     },
     {
       "title": "10 Kata Bijak Paus Leo XIV tentang AI, Panduan Menyikapi Teknologi di 2027",
@@ -21,12 +53,12 @@
       "sourceUrl": "https://www.hidupkatolik.com"
     },
     {
-      "title": "AI Mampu Menulis dalam Hitungan Detik",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVVFsSkpGN0pEQ0U4eXg5M2pabXotYl9yQ2N4a1lVbjIwNWtHcTdLdndQYTl6WnBMdUJOam5zWFo2MWtYQWtFYmI2WGlNOE1hOHRFOWJzZG5oSU9yOEZIWVRjcEpfeklwbU1KLVBnQkpwMlBOeldlN3B5SWR4WjdmSUprSzBlQ1Y4OHFZ?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 05:27:00 GMT",
-      "isoDate": "2027-01-02T05:27:00.000Z",
-      "source": "TIMES Indonesia",
-      "sourceUrl": "https://timesindonesia.co.id"
+      "title": "CEO Anthropic Dukung Pembatasan Baru Ekspor Chip ke China, sementara Calon Ketua DPR AS Serukan Jeda Pengembangan AI Canggih",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeExBZDJncnktN0tIQ3B4NU82MTNONWlxalRmYVlYYWU4NmRCNjIwTnp5M1RCYUpxS01BQlFfT1BTcnBSSkt5b2Vjam5CeFJ5cC05Vi1yakFKaWNfaGZSdnRxTnYyZXdITTFFOXNTQ0lxSUl0d3ZxUk02YTNVdERkWldhczdSbl9hVnRWSDlBWTNLcnNXYTYxWmpQNUJRMkZHeEgyRk1icmNjd21QZE00Sko4N0xvNnBkZGRGcHJSRHNDZUtLcEgyZUd0LXplVE5hLTFmY21LREdPaktK?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 18:57:00 GMT",
+      "isoDate": "2027-01-02T18:57:00.000Z",
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com"
     },
     {
       "title": "Dunia Digital Kian Pelik oleh AI Agentik",
@@ -37,10 +69,18 @@
       "sourceUrl": "https://www.tempo.co"
     },
     {
-      "title": "HP Integrasikan AI ke PC, Printer, hingga Sistem Keamanan Perusahaan",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcjlVeU9ZdUJudXJjRllWRld2bXhVOGhEUEVzVHNzaGpFd25hWHo0Wl9yM3VVUzNKWk1CUWRneW9LNURsRWpocmRDSnNsTDBrUVozUHJBVjJqdnhxQUYwS0hTTDd2ZHNnbGRfWkNXT2VTZjVmUG12eVFhUzdfTjV3Qi1oSlNyVTJaNGRmRGhrMTFPQUttckxZVU4wdkE5bm5qTDBKVTln0gGrAUFVX3lxTE1wc3liSTFfd2NQT0EtbWN5LVdxbnUwMGFYMUF4WXBtOGRxbXhNV2s5aml2YnN0OEdFLU9NRndpeVB6NEU0MDcxQmdERWpkTHQ3SFA3QTFUUExxSmZpZ29hQnAxaF9LRjBJMWdZNmhsaGRObndLcmRaMmRZalRHcnR6U3h3ZFFHaFdmci15bVJJRmx6dm1OdTRidHVsdmZNTnpSdE0wQmxoWGRzWQ?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 14:43:00 GMT",
-      "isoDate": "2027-01-02T14:43:00.000Z",
+      "title": "Serangan agen AI curi 23.900 token WhatsApp Business",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWkdZbC05MEhVSnRXQjBKRFpZdk5lekQyWmhyc2pCYXRNX3d0cXhleEpHWm5GZk9NOFk1c0paMThvN1BRdmgzZVlHUUQwR0ZwTmM0ajNNMVc0dkxKMVB0WW9aQXZhU3dFZmxkTi1BSXBNSHV6RWU0Y0xCaHJNVlkzTHpjUnMzLU0xaGc?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 16:57:19 GMT",
+      "isoDate": "2027-01-02T16:57:19.000Z",
+      "source": "Pasquale Pillitteri",
+      "sourceUrl": "https://pasqualepillitteri.it"
+    },
+    {
+      "title": "Perempuan Muda Kembangkan Solusi Berbasis AI untuk Ketahanan Iklim dan Sosial",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTjNKNGRtQXJZZUZpQTA3bmRmNmxyUnQtdllZcjhmRTZOcng4aVU5VFJzaGVpc1FVZVVZOWRIdXNZUWh0S1dDR1R6bXFXWm53N21iX0JYZURqUHdSY1hiZklmVXZuamRqX1dpNFBESW9kaGVXSm1qeGppdnkza0tITnNPc01NRGZqQTNZQ0FjZ2VaLVZFNkx0cHdYN25PQ2tKNjFoYTVHVXE3RGtxMDV2OEdNMVpSRnpyemfSAboBQVVfeXFMUE4zSjRkbUFyWWVGaUEwN25kZjZsclJ0LXZZWXI4ZkU2TnJ4OGlVOVRSc2hlaXNRVWVVWTlkSHVzWVFodEtXQ0dUem1xV1pudzdtYl9CWGVEalB3UmNYYmZJZlV2bmpkal9XaTRQRElvZGhlV0ptanhqaXZ5M2tLSE5zT3NNTURmakEzWUNBY2dlWi1WRTZMdHB3WDduT0NrSjYxaGE1R1VxN0RrcTA1djhHTTFaUkZ6cnpn?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 15:15:00 GMT",
+      "isoDate": "2027-01-02T15:15:00.000Z",
       "source": "Koran Jakarta",
       "sourceUrl": "https://koran-jakarta.com"
     },
@@ -53,12 +93,20 @@
       "sourceUrl": "https://id.tradingview.com"
     },
     {
-      "title": "Apa itu Cloudflare Computer dan cara memberi agen AI sebuah komputer",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ0dqZGpZRUVXQnFDcWhOWXNvZXZZY0V6X2pmUkJTWGY2UUhHeFJvamtpeDZMbEdibzlZOTV3a2ZfTHVHZTNHbDVOWEJ0THF2aXNqdDN2U0phbFlsOHAzVVV4RGF4aGt3cWRUMGFnZ3EtQ2cycGFjS3I4Y1BkemZydEFtQnJ0MFowOHlmUzlmZDZJNzZYR2JheGFLdDI?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 14:41:04 GMT",
-      "isoDate": "2027-01-02T14:41:04.000Z",
-      "source": "Pasquale Pillitteri",
-      "sourceUrl": "https://pasqualepillitteri.it"
+      "title": "4 Saham Membuat Berkshire Hathaway Raup US$29 Miliar Tahun Lalu",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSmNrdS1OQzEzNlptQ0ZRNWdVdzIwdG5FSVFPWUtCT2xDc2Npc1A0ZUY2Q1IxeHcyaEhKM1g2OHFiYWRSSGQtbW9XYS1qcXJ3VVVNSEhDT0VzaGdkeGJ5YjFjVFNfMm11c2VIa2lvT2RLaERNNWRmcjUyTjJvWjhac1RJbHE4dFU?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 19:46:00 GMT",
+      "isoDate": "2027-01-02T19:46:00.000Z",
+      "source": "BeInCrypto",
+      "sourceUrl": "https://id.beincrypto.com"
+    },
+    {
+      "title": "Gadget Terbaik 2026 Untuk Kerja, Bisnis, Dan UMKM",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TcU5XYy1DUW1wWW1vYUlQeUJ5RkhJcU5zbDk2TEFXYUVsS3lGaWRuWVJXZDhESjN6M1FGZzkzeHRKNkJPdU1WcF90em9EYm5LNkM3Y0JYYjdWak9RR3N0YWFGX3B6bEthWlpsT0dXeWE3Wl8wdDJDcXpldm8?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 18:46:32 GMT",
+      "isoDate": "2027-01-02T18:46:32.000Z",
+      "source": "yangcanggih.com",
+      "sourceUrl": "https://www.yangcanggih.com"
     },
     {
       "title": "China Siapkan RUU AI, Perusahaan Wajib Pastikan Sistem Tetap dalam Kendali Manusia",
@@ -69,60 +117,12 @@
       "sourceUrl": "https://internasional.kontan.co.id"
     },
     {
-      "title": "Video: Cara Kampus Manfaatan Teknologi & Riset Untuk Kemajuan Industri",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaE8yOXg0ZkFWZnR4eHB2djdUdklvaTZJOTg3Q01uS1ZrU2w2SGNpTXlHX2x5alA0aWpONG9vd1VsRE03QjJaTnc4cTdiT0tRN1BQUFF3a2ZxX1p5elZvUWN4TFpwSXJyM252Wllub3NyMWZjSkRCM2dwRzFNWE51TUVwaElQdjZaVmRiaE44dkpRYWliOUoxQ21UcjI5R1dfaGJnY3cxZ0tEcjV6T2lHX3VzaU9oemZRX1RicndrWWw2SzMz?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 10:00:42 GMT",
-      "isoDate": "2027-01-02T10:00:42.000Z",
-      "source": "CNBC Indonesia",
-      "sourceUrl": "https://www.cnbcindonesia.com"
-    },
-    {
       "title": "ROGUE AI: Ketika Kecerdasan Buatan Berpotensi Lepas dari Kendali Manusia Halaman 1",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZzRaeWhqUm9xVjVGeDVJSUtWOTJQWXNFQ25yMzV4NTJ1UWF2M2hFX2pjN1ZPTUhmekNIVC1HX0NydDM5dy1wRDd6ZUhDMDQ3REhrYmJ0UzhoRUFaN0FWa2Vyc1k3aXdhTXNkVjduWDEzLUFFdlVBNWNjdndSV3E3Q0RUUXo4ZEd1b3F1RW16V1ItM3dxZ0JuVDVtaXQ3aDlPangtTDMzaHRNa1ZsQ2RwOF9acEszbFd6RjRLR1NHcmNUQlJ4VWdlTG9rSmZZTUk?oc=5",
       "pubDate": "Sat, 02 Jan 2027 14:44:00 GMT",
       "isoDate": "2027-01-02T14:44:00.000Z",
       "source": "Kompasiana.com",
       "sourceUrl": "https://www.kompasiana.com"
-    },
-    {
-      "title": "Pusat Data AI Boros Listrik dan Air, Bioenergi Jadi Alternatif Energi Hijau",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVEV0MDB1NlRDb3p4cnNmeW52ajJxd29GWkNzYXJIY19EVUJSaTBrbzRReUpnM0twdnlqV1NyUHU1MEFxM0hCZHNXU3JicE5HU2NHY3I4dWxVMmVnTDJKRkRfak9IdGZITERxSUtQTkllWWdna3RkQWZaQV9OTkduQkJHUEt6RHBpamo0eGVHa0VNMlhKMEpjWEhBbklnbnJabngyM1ZmVnhGMEEtU2VTRUhlcGktcHltRTdvQ2JoVkxpZ9IBxwFBVV95cUxPQVNHOGxiSTVzbVhRRUNwRUtZUkpzbEtEMG9lN01DY18zZktuOF9yM09MR3ZwQzVhTGZXYzJXQW5EbGhRXzJkZklIUTVjRFhzTzhEY0M4ZDZnSzJRSkQ0TUg5b2pXSEZFbDl1T0hrb2Fzb3pmSl95ZUw2Y0p6RDNmTzJxcUhzckRzY05GTGczemZGQnlhc2tpRWZ2cGI1Rm1idkltMFJTaWNsTEZyT3hwWTFOOGc1RjFncFRwOWN5aE9SV1FRajZz?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 15:00:08 GMT",
-      "isoDate": "2027-01-02T15:00:08.000Z",
-      "source": "Jawa Pos",
-      "sourceUrl": "https://batampos.jawapos.com"
-    },
-    {
-      "title": "Polda Sulteng Maksimalkan Teknologi Udara dan K-9 untuk Cari Korban Banjir Parimo",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEdvUXhmUVdHZ1gyZnVwUFBvSlZLeUZsYXdOWkVoNWtIdFYzZDRSOUJ4ck11alFLU0JQTkdhTmtZZjRVNGVLd01uYlJKUFRBcWNma2F4Y0Qyb2RnN0k1ZUJWaHJoakplTHNsUXVvemMxTHhlS3JHNk1CVE5DckN0eFZNcThzWjNvMW14LUpPSWEtVW5TLVphNmV4QWc2eXFEUnNUMGx0UzFNenNFci1SZW9MUlNhaTJGN1c5RFJ6VlFTT0FS?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 09:56:00 GMT",
-      "isoDate": "2027-01-02T09:56:00.000Z",
-      "source": "TVRI News",
-      "sourceUrl": "https://nasional.tvrinews.com"
-    },
-    {
-      "title": "TRANSFORMASI PENDIDIKAN MELALUI AI: \"KITA NAIK KELAS, TAPI AI ADALAH ALAT BUKAN SEGALA-GALANYA\"",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVFdTcC1YVHh0VnBLWVU0bV90akR2UHptT1NYSUtOVTlxdWFYMGp2OHI3QlR5Mm5NVGtLRlVkTmZlMUlBX09Qd0piOEhFbldEOTgtTTE3Y1Yyall2aWlnV0lMWHQ4TU4yelJieG5RTVM3bXBlcWxLS0ZuQUVKSTZTUWJ1UldkbnJVMzAyNHVsR0lXLTN1dmpwazhaR3puT2JlUVRiVW1jUS1mRlkxMU1NWnlNWkFKdw?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 14:15:41 GMT",
-      "isoDate": "2027-01-02T14:15:41.000Z",
-      "source": "Sinar5News",
-      "sourceUrl": "https://sinar5news.com"
-    },
-    {
-      "title": "AS Beri Izin Pembangunan 88 Ribu Pusat Data AI Di Luar Angkasa",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcmJwYUVmYmNBejFRWlZYejNlWklJSDNuTjlnLXo5NWQzb1NtZTllczNWbUZsZnhsODM3bk1uU192NDVydHhhU01zVUpHU3ZSc0hEbXc3cktjaEJibFZXNU9UQndjVjMwQ1RKWVVZd2xrdHFTaDA3clJlZm5LWWJoY3E0Qms4endXVTFvTGtMaHBZUmFYQjRFUnQybTZ5bElhc01lMi1uUFV2NmJDdkNUNmJ3?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 10:13:00 GMT",
-      "isoDate": "2027-01-02T10:13:00.000Z",
-      "source": "Validnews.id",
-      "sourceUrl": "https://validnews.id"
-    },
-    {
-      "title": "Berusia 50 Ribu Tahun, Ribuan Ukiran Batu Terungkap Berkat AI",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcXJvWGtSMjRUdkF5RDZmazlHREhzRnVSX3hZSGhJaHVaMnFWcmdqRHBxZldXUVRMZHV2b2ZuVHEybWhmaERNczRHdXBfaDBuYWR2c2p6WXZ5LUd1VmJ3OXZFQnYtT3Q1bzFadU9zdm1CUmEycDY0VWJiZ1A4eExXWUFJTzdmeW9VcHFmeFBNOHlUSXdnVzNjb190WVJrRE9wYkg4YTlRRnTSAa4BQVVfeXFMT1Q2X0pxT2N0SzBuVnZMdmIxbklkN1ZveW13Unc5REtSVlZFakh4eVBMdE5xaDBtdDNyb0Q0cEtSc0UtS1gxWl9WLUY1TTgxdS1GMkV3LWhwM1R5MHE3RzNZZ1RZOFRTQi1hMTNYcUxMeUE0dmtRcU4yaDNtN1IwVzdIemMzN29LeXFhcGN0aVVBNGFPbDNnc1NOMlRyMFZaXzJ4OHJRMmItRGNnWTVR?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 13:00:14 GMT",
-      "isoDate": "2027-01-02T13:00:14.000Z",
-      "source": "detikcom",
-      "sourceUrl": "https://www.detik.com"
     }
   ]
 }
